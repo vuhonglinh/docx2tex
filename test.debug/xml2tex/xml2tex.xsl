@@ -6,7 +6,7 @@
                 xmlns:xs="http://www.w3.org/2001/XMLSchema"
                 xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
                 xmlns:xso="tobereplaced"
-                xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/xml2tex/xsl/xml2tex.xsl"
+                xml:base="file:/D:/CT/docx2tex/xml2tex/xsl/xml2tex.xsl"
                 version="2.0">
    <xsl:import href="http://transpect.io/xslt-util/functx/xsl/functx.xsl"/>
    <xsl:import href="functions.xsl"/>

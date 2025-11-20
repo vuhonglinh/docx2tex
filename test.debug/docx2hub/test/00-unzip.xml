@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <c:files xmlns:c="http://www.w3.org/ns/xproc-step"
-         xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/">
+         xml:base="file:/D:/CT/docx2tex/test.docx.tmp/">
    <c:file name="[Content_Types].xml"/>
    <c:file name="_rels/.rels"/>
    <c:file name="word/document.xml"/>

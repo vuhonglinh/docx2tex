@@ -4,7 +4,7 @@
                 xmlns:tr="http://transpect.io"
                 xmlns:xs="http://www.w3.org/2001/XMLSchema"
                 xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
-                xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/mml2tex/xsl/invoke-mml2tex.xsl"
+                xml:base="file:/D:/CT/docx2tex/mml2tex/xsl/invoke-mml2tex.xsl"
                 version="3.0"
                 exclude-result-prefixes="tr fn mml xs">
    <xsl:import href="mml2tex.xsl"/>

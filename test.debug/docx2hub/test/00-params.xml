@@ -13,14 +13,12 @@
    <c:param name="fail-on-error" namespace="" value="no"/>
    <c:param name="debug-dir-uri"
             namespace=""
-            value="file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex//test.debug"/>
+            value="file:///D:/CT/docx2tex//test.debug"/>
    <c:param name="unwrap-tooltip-links" namespace="" value="no"/>
    <c:param name="no-srcpaths-for-text-runs-threshold"
             namespace=""
             value="40000"/>
-   <c:param name="docx"
-            namespace=""
-            value="file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx"/>
+   <c:param name="docx" namespace="" value="file:///D:/CT/docx2tex/test.docx"/>
    <c:param xmlns:cx="http://xmlcalabash.com/ns/extensions"
             xmlns:dbk="http://docbook.org/ns/docbook"
             xmlns:docx2hub="http://transpect.io/docx2hub"
@@ -32,7 +30,7 @@
             xmlns:xs="http://www.w3.org/2001/XMLSchema"
             xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
             name="error-msg-file-path"
-            value="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/docx2hub/xpl"/>
+            value="file:/D:/CT/docx2tex/docx2hub/xpl"/>
    <c:param xmlns:cx="http://xmlcalabash.com/ns/extensions"
             xmlns:dbk="http://docbook.org/ns/docbook"
             xmlns:docx2hub="http://transpect.io/docx2hub"
@@ -44,7 +42,7 @@
             xmlns:xs="http://www.w3.org/2001/XMLSchema"
             xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
             name="extract-dir-uri"
-            value="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/"/>
+            value="file:/D:/CT/docx2tex/test.docx.tmp/"/>
    <c:param xmlns:cx="http://xmlcalabash.com/ns/extensions"
             xmlns:dbk="http://docbook.org/ns/docbook"
             xmlns:docx2hub="http://transpect.io/docx2hub"
@@ -56,7 +54,7 @@
             xmlns:xs="http://www.w3.org/2001/XMLSchema"
             xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
             name="local-href"
-            value="file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx"/>
+            value="file:///D:/CT/docx2tex/test.docx"/>
    <c:param xmlns:cx="http://xmlcalabash.com/ns/extensions"
             xmlns:dbk="http://docbook.org/ns/docbook"
             xmlns:docx2hub="http://transpect.io/docx2hub"

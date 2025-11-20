@@ -4,7 +4,7 @@
    <c:param name="preprocessing" namespace="" value="yes"/>
    <c:param name="status-dir-uri"
             namespace=""
-            value="file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex//test.debug/status"/>
+            value="file:///D:/CT/docx2tex//test.debug/status"/>
    <c:param name="prefix" namespace="" value="xml2tex/"/>
    <c:param name="table-model" namespace="" value="tabularx"/>
    <c:param name="table-grid" namespace="" value="yes"/>
@@ -13,7 +13,7 @@
    <c:param name="fail-on-error" namespace="" value="yes"/>
    <c:param name="debug-dir-uri"
             namespace=""
-            value="file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex//test.debug"/>
+            value="file:///D:/CT/docx2tex//test.debug"/>
    <c:param name="collect-all-xsl-var" namespace="" value="no"/>
    <c:param name="no-table-grid-style" namespace="" value="blind-table"/>
    <c:param name="only-tex-body" namespace="" value="no"/>

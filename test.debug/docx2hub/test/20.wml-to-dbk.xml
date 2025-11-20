@@ -46,10 +46,10 @@
       <keywordset role="hub">
          <keyword role="formatting-deviations-only">true</keyword>
          <keyword role="source-type">docx</keyword>
-         <keyword role="source-dir-uri">file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/</keyword>
-         <keyword role="archive-dir-uri">file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/</keyword>
-         <keyword role="archive-uri">file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx</keyword>
-         <keyword role="archive-uri-local">file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx</keyword>
+         <keyword role="source-dir-uri">file:/D:/CT/docx2tex/test.docx.tmp/</keyword>
+         <keyword role="archive-dir-uri">file:/D:/CT/docx2tex/</keyword>
+         <keyword role="archive-uri">file:///D:/CT/docx2tex/test.docx</keyword>
+         <keyword role="archive-uri-local">file:///D:/CT/docx2tex/test.docx</keyword>
          <keyword role="source-basename">test</keyword>
          <keyword role="source-application">Microsoft Office Word</keyword>
          <keyword role="mathtype2mml">ole</keyword>

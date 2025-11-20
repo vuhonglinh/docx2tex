@@ -44,10 +44,10 @@
       <keywordset role="hub">
          <keyword role="formatting-deviations-only">true</keyword>
          <keyword role="source-type">docx</keyword>
-         <keyword role="source-dir-uri">file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/</keyword>
-         <keyword role="archive-dir-uri">file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/</keyword>
-         <keyword role="archive-uri">file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx</keyword>
-         <keyword role="archive-uri-local">file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx</keyword>
+         <keyword role="source-dir-uri">file:/D:/CT/docx2tex/test.docx.tmp/</keyword>
+         <keyword role="archive-dir-uri">file:/D:/CT/docx2tex/</keyword>
+         <keyword role="archive-uri">file:///D:/CT/docx2tex/test.docx</keyword>
+         <keyword role="archive-uri-local">file:///D:/CT/docx2tex/test.docx</keyword>
          <keyword role="source-basename">test</keyword>
          <keyword role="source-application">Microsoft Office Word</keyword>
          <keyword role="mathtype2mml">ole</keyword>
@@ -107,7 +107,7 @@
    </info>
    <w:docRels>
       <Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"
-                     xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/word/_rels/document.xml.rels">
+                     xml:base="file:/D:/CT/docx2tex/test.docx.tmp/word/_rels/document.xml.rels">
          <Relationship Id="rId3"
                        Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/customXml"
                        Target="../customXml/item3.xml"/>
@@ -139,7 +139,7 @@
             xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du"
             xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash"
             xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock"
-            xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/word/fontTable.xml"
+            xml:base="file:/D:/CT/docx2tex/test.docx.tmp/word/fontTable.xml"
             mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du">
       <w:font w:name="Arial">
          <w:panose1 w:val="020B0604020202020204"/>
@@ -166,7 +166,7 @@
                 w:csb1="00000000"/>
       </w:font>
    </w:fonts>
-   <w:settings xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/word/settings.xml"
+   <w:settings xml:base="file:/D:/CT/docx2tex/test.docx.tmp/word/settings.xml"
                mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du">
       <w:zoom w:percent="100"/>
       <w:doNotDisplayPageBoundaries/>

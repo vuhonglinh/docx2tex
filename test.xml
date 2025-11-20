@@ -1,14 +1,14 @@
 <?xml-model href="http://www.le-tex.de/resource/schema/hub/1.2/hub.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="http://www.le-tex.de/resource/schema/hub/1.2/hub.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<hub xmlns="http://docbook.org/ns/docbook" xmlns:css="http://www.w3.org/1996/css" xml:lang="vi-VN" version="5.1-variant le-tex_Hub-1.2" css:version="3.0-variant le-tex_Hub-1.2" css:rule-selection-attribute="role" xml:base="file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.hub.xml">
+<hub xmlns="http://docbook.org/ns/docbook" xmlns:css="http://www.w3.org/1996/css" xml:lang="vi-VN" version="5.1-variant le-tex_Hub-1.2" css:version="3.0-variant le-tex_Hub-1.2" css:rule-selection-attribute="role" xml:base="file:///D:/CT/docx2tex/test.hub.xml">
   <info>
     <keywordset role="hub">
       <keyword role="formatting-deviations-only">true</keyword>
       <keyword role="source-type">docx</keyword>
-      <keyword role="source-dir-uri">file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/</keyword>
-      <keyword role="archive-dir-uri">file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/</keyword>
-      <keyword role="archive-uri">file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx</keyword>
-      <keyword role="archive-uri-local">file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx</keyword>
+      <keyword role="source-dir-uri">file:/D:/CT/docx2tex/test.docx.tmp/</keyword>
+      <keyword role="archive-dir-uri">file:/D:/CT/docx2tex/</keyword>
+      <keyword role="archive-uri">file:///D:/CT/docx2tex/test.docx</keyword>
+      <keyword role="archive-uri-local">file:///D:/CT/docx2tex/test.docx</keyword>
       <keyword role="source-basename">test</keyword>
       <keyword role="source-application">Microsoft Office Word</keyword>
       <keyword role="mathtype2mml">ole</keyword>

@@ -2,7 +2,7 @@
 <set xmlns="http://transpect.io/xml2tex"
      xmlns:tr="http://transpect.io"
      xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
-     xml:base="file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex//conf/conf.xml">
+     xml:base="file:///D:/CT/docx2tex//conf/conf.xml">
    <xsl:param name="table-model" as="xs:string"/>
    <xsl:param name="a11y" as="xs:boolean" select="false()">
     <!-- if true() add paragraph structures -->

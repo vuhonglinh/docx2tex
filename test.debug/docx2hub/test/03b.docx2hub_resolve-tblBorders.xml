@@ -20,11 +20,11 @@
         xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk"
         xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape"
         xmlns:xs="http://www.w3.org/2001/XMLSchema"
-        extract-dir-uri="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/"
-        local-href="file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx"
-        xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/"
-        archive-uri-local="file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx"
-        archive-uri="file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx">
+        extract-dir-uri="file:/D:/CT/docx2tex/test.docx.tmp/"
+        local-href="file:///D:/CT/docx2tex/test.docx"
+        xml:base="file:/D:/CT/docx2tex/test.docx.tmp/"
+        archive-uri-local="file:///D:/CT/docx2tex/test.docx"
+        archive-uri="file:///D:/CT/docx2tex/test.docx">
    <w:styles xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
              xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"
              xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml"
@@ -33,7 +33,7 @@
              xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash"
              xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock"
              xml:lang="vi-VN"
-             xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/word/styles.xml"
+             xml:base="file:/D:/CT/docx2tex/test.docx.tmp/word/styles.xml"
              mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du">
       <w:docDefaults>
          <w:rPrDefault>
@@ -681,7 +681,7 @@
                xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du"
                xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash"
                xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock"
-               xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/word/settings.xml"
+               xml:base="file:/D:/CT/docx2tex/test.docx.tmp/word/settings.xml"
                mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du">
       <w:zoom w:percent="100"/>
       <w:doNotDisplayPageBoundaries/>
@@ -853,7 +853,7 @@
             xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du"
             xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash"
             xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock"
-            xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/word/fontTable.xml"
+            xml:base="file:/D:/CT/docx2tex/test.docx.tmp/word/fontTable.xml"
             mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du">
       <w:font w:name="Arial">
          <w:panose1 w:val="020B0604020202020204"/>
@@ -882,7 +882,7 @@
    </w:fonts>
    <w:docTypes>
       <Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"
-             xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/%5BContent_Types%5D.xml">
+             xml:base="file:/D:/CT/docx2tex/test.docx.tmp/%5BContent_Types%5D.xml">
          <Default Extension="bin"
                   ContentType="application/vnd.openxmlformats-officedocument.oleObject"/>
          <Default Extension="rels"
@@ -917,7 +917,7 @@
    </w:docTypes>
    <w:containerRels>
       <Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"
-                     xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/_rels/.rels">
+                     xml:base="file:/D:/CT/docx2tex/test.docx.tmp/_rels/.rels">
          <Relationship Id="rId3"
                        Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/extended-properties"
                        Target="docProps/app.xml"/>
@@ -935,7 +935,7 @@
    <w:containerProps>
       <Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties"
                   xmlns:vt="http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes"
-                  xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/docProps/app.xml">
+                  xml:base="file:/D:/CT/docx2tex/test.docx.tmp/docProps/app.xml">
          <Template>Normal.dotm</Template>
          <TotalTime>179</TotalTime>
          <Pages>1</Pages>
@@ -958,7 +958,7 @@
                          xmlns:dcmitype="http://purl.org/dc/dcmitype/"
                          xmlns:dcterms="http://purl.org/dc/terms/"
                          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-                         xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/docProps/core.xml">
+                         xml:base="file:/D:/CT/docx2tex/test.docx.tmp/docProps/core.xml">
          <dc:title/>
          <dc:subject/>
          <dc:creator>Hoang Tien Son 20227065</dc:creator>
@@ -993,7 +993,7 @@
    </w:containerProps>
    <w:docRels>
       <Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"
-                     xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/word/_rels/document.xml.rels">
+                     xml:base="file:/D:/CT/docx2tex/test.docx.tmp/word/_rels/document.xml.rels">
          <Relationship Id="rId3"
                        Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/customXml"
                        Target="../customXml/item3.xml"/>
@@ -1041,7 +1041,7 @@
                xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du"
                xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash"
                xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock"
-               xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/word/document.xml"
+               xml:base="file:/D:/CT/docx2tex/test.docx.tmp/word/document.xml"
                mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du wp14">
       <w:body>
          <w:p w14:paraId="03452936"

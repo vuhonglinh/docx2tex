@@ -4,7 +4,7 @@
                 xmlns:mml2tex="http://transpect.io/mml2tex"
                 xmlns:xs="http://www.w3.org/2001/XMLSchema"
                 xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
-                xml:base="file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/mml-normalize/xsl/mml-normalize.xsl"
+                xml:base="file:///D:/CT/docx2tex/mml-normalize/xsl/mml-normalize.xsl"
                 version="2.0"
                 exclude-result-prefixes="#all"
                 xpath-default-namespace="http://www.w3.org/1998/Math/MathML">
