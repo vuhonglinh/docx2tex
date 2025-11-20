@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+   <mi xmlns:tr="http://transpect.io">T</mi>
+   <mi xmlns:tr="http://transpect.io">o</mi>
+   <mi xmlns:tr="http://transpect.io">t</mi>
+   <mi xmlns:tr="http://transpect.io">a</mi>
+   <mi xmlns:tr="http://transpect.io">l</mi>
+   <mn xmlns:tr="http://transpect.io"> </mn>
+   <mo xmlns:tr="http://transpect.io">=</mo>
+   <mn xmlns:tr="http://transpect.io"> 7</mn>
+   <mo xmlns:tr="http://transpect.io">+</mo>
+   <mi xmlns:tr="http://transpect.io">x</mi>
+   <mn xmlns:tr="http://transpect.io"> </mn>
+   <mo xmlns:tr="http://transpect.io">≥</mo>
+   <mn xmlns:tr="http://transpect.io"> 17</mn>
+</math>

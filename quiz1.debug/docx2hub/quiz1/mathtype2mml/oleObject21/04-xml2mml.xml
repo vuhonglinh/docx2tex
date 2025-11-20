@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" xmlns:tr="http://transpect.io">
+   <mrow>
+      <mi mathvariant="italic"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%">V</mi>
+      <mn mathvariant="normal"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%"> </mn>
+      <mo mathvariant="normal"
+          font-position="003D"
+          fontfamily="Symbol"
+          default-font=""
+          mathsize="100%">=</mo>
+      <mn mathvariant="normal"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%"> </mn>
+      <mn mathvariant="normal"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%">7</mn>
+      <mn mathvariant="normal"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%">5</mn>
+      <mfenced separators="" open="(" close=")">
+         <mrow>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">2</mn>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">.</mn>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">2</mn>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">0</mn>
+         </mrow>
+      </mfenced>
+      <msup>
+         <mrow>
+            <mi mathvariant="italic" fontfamily="Times New Roman" default-font="">t</mi>
+            <mn mathvariant="normal" fontfamily="Times New Roman" default-font="">/</mn>
+            <mn mathvariant="normal" fontfamily="Times New Roman" default-font="">3</mn>
+            <mn mathvariant="normal" fontfamily="Times New Roman" default-font="">0</mn>
+         </mrow>
+      </msup>
+   </mrow>
+</math>

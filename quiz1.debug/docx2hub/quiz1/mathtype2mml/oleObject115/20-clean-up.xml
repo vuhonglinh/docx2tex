@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+   <mtext xmlns:tr="http://transpect.io">f</mtext>
+   <mfenced xmlns:tr="http://transpect.io" close=")" open="(" separators="">
+      <mtext>x</mtext>
+   </mfenced>
+   <mtext xmlns:tr="http://transpect.io"> </mtext>
+   <mo xmlns:tr="http://transpect.io">=</mo>
+   <mtext xmlns:tr="http://transpect.io"> </mtext>
+   <mfrac xmlns:tr="http://transpect.io">
+      <mrow>
+         <mtext>ax</mtext>
+         <mo>+</mo>
+         <mtext>bx</mtext>
+      </mrow>
+      <mrow>
+         <mtext>c</mtext>
+         <mo>+</mo>
+         <mtext>k</mtext>
+      </mrow>
+   </mfrac>
+</math>

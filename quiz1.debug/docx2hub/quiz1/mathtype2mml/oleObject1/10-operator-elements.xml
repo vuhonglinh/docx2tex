@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" xmlns:tr="http://transpect.io">
+   <mrow>
+      <mn mathsize="100%" mathvariant="normal">1</mn>
+      <mn mathsize="100%" mathvariant="normal">0</mn>
+      <msqrt>
+         <mrow>
+            <mn mathsize="100%" mathvariant="normal">1</mn>
+            <mn mathsize="100%" mathvariant="normal">2</mn>
+            <mn mathsize="100%" mathvariant="normal">7</mn>
+            <mo mathsize="100%" mathvariant="normal">.</mo>
+            <mn mathsize="100%" mathvariant="normal">2</mn>
+            <mn mathsize="100%" mathvariant="normal">5</mn>
+         </mrow>
+      </msqrt>
+      <mtext mathsize="100%">​</mtext>
+   </mrow>
+</math>

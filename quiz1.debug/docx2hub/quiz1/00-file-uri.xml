@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<c:result xmlns:c="http://www.w3.org/ns/xproc-step"
+          xmlns:cat="urn:oasis:names:tc:entity:xmlns:xml:catalog"
+          xmlns:cx="http://xmlcalabash.com/ns/extensions"
+          xmlns:pos="http://exproc.org/proposed/steps/os"
+          xmlns:tr="http://transpect.io"
+          xmlns:xs="http://www.w3.org/2001/XMLSchema"
+          xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
+          href="file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/quiz1.docx"
+          cwd="C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/"
+          local-href="file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/quiz1.docx"
+          os-path="C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/quiz1.docx"
+          lastpath="quiz1.docx"
+          lastpath-os="quiz1.docx"
+          rel-path="quiz1.docx"/>

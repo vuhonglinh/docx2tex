@@ -1,0 +1,1832 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<w:root xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"
+        xmlns:ct="http://schemas.openxmlformats.org/package/2006/content-types"
+        xmlns:extendedProps="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties"
+        xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math"
+        xmlns:o="urn:schemas-microsoft-com:office:office"
+        xmlns:rel="http://schemas.openxmlformats.org/package/2006/relationships"
+        xmlns:v="urn:schemas-microsoft-com:vml"
+        xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"
+        xmlns:w10="urn:schemas-microsoft-com:office:word"
+        xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml"
+        xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml"
+        xmlns:w16cid="http://schemas.microsoft.com/office/word/2016/wordml/cid"
+        xmlns:w16se="http://schemas.microsoft.com/office/word/2015/wordml/symex"
+        xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml"
+        xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"
+        xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing"
+        xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas"
+        xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup"
+        xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk"
+        xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape"
+        xmlns:xs="http://www.w3.org/2001/XMLSchema"
+        extract-dir-uri="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/"
+        local-href="file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx"
+        xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/"
+        archive-uri-local="file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx"
+        archive-uri="file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx">
+   <w:styles xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+             xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml"
+             xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex"
+             xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du"
+             xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash"
+             xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock"
+             xml:lang="vi-VN"
+             xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/word/styles.xml"
+             mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du">
+      <w:docDefaults>
+         <w:rPrDefault>
+            <w:rPr>
+               <w:rFonts w:asciiTheme="minorHAnsi"
+                         w:eastAsiaTheme="minorHAnsi"
+                         w:hAnsiTheme="minorHAnsi"
+                         w:cstheme="minorBidi"/>
+               <w:kern w:val="2"/>
+               <w:sz w:val="24"/>
+               <w:szCs w:val="24"/>
+               <w:lang w:val="vi-VN" w:eastAsia="en-US" w:bidi="ar-SA"/>
+               <w14:ligatures w14:val="standardContextual"/>
+            </w:rPr>
+         </w:rPrDefault>
+         <w:pPrDefault>
+            <w:pPr>
+               <w:spacing w:after="160" w:line="278" w:lineRule="auto"/>
+            </w:pPr>
+         </w:pPrDefault>
+      </w:docDefaults>
+      <w:style w:type="paragraph" w:default="1" w:styleId="Binhthng">
+         <w:name w:val="Normal"/>
+         <w:qFormat/>
+         <w:rsid w:val="002A6CA5"/>
+         <w:rPr>
+            <w:sz w:val="20"/>
+            <w:rFonts w:ascii="Aptos"/>
+            <w:lang w:val="vi-VN"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="paragraph" w:styleId="Heading1">
+         <w:name w:val="heading 1"/>
+         <w:basedOn w:val="Binhthng"/>
+         <w:next w:val="Binhthng"/>
+         <w:link w:val="u1Char"/>
+         <w:uiPriority w:val="9"/>
+         <w:qFormat/>
+         <w:rsid w:val="00526795"/>
+         <w:pPr>
+            <w:keepNext/>
+            <w:keepLines/>
+            <w:spacing w:before="360" w:after="80"/>
+            <w:outlineLvl w:val="0"/>
+         </w:pPr>
+         <w:rPr>
+            <w:rFonts w:asciiTheme="majorHAnsi"
+                      w:eastAsiaTheme="majorEastAsia"
+                      w:hAnsiTheme="majorHAnsi"
+                      w:cstheme="majorBidi"/>
+            <w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF"/>
+            <w:sz w:val="40"/>
+            <w:szCs w:val="40"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="paragraph" w:styleId="Heading2">
+         <w:name w:val="heading 2"/>
+         <w:basedOn w:val="Binhthng"/>
+         <w:next w:val="Binhthng"/>
+         <w:link w:val="u2Char"/>
+         <w:uiPriority w:val="9"/>
+         <w:semiHidden/>
+         <w:unhideWhenUsed/>
+         <w:qFormat/>
+         <w:rsid w:val="00526795"/>
+         <w:pPr>
+            <w:keepNext/>
+            <w:keepLines/>
+            <w:spacing w:before="160" w:after="80"/>
+            <w:outlineLvl w:val="1"/>
+         </w:pPr>
+         <w:rPr>
+            <w:rFonts w:asciiTheme="majorHAnsi"
+                      w:eastAsiaTheme="majorEastAsia"
+                      w:hAnsiTheme="majorHAnsi"
+                      w:cstheme="majorBidi"/>
+            <w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF"/>
+            <w:sz w:val="32"/>
+            <w:szCs w:val="32"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="paragraph" w:styleId="Heading3">
+         <w:name w:val="heading 3"/>
+         <w:basedOn w:val="Binhthng"/>
+         <w:next w:val="Binhthng"/>
+         <w:link w:val="u3Char"/>
+         <w:uiPriority w:val="9"/>
+         <w:semiHidden/>
+         <w:unhideWhenUsed/>
+         <w:qFormat/>
+         <w:rsid w:val="00526795"/>
+         <w:pPr>
+            <w:keepNext/>
+            <w:keepLines/>
+            <w:spacing w:before="160" w:after="80"/>
+            <w:outlineLvl w:val="2"/>
+         </w:pPr>
+         <w:rPr>
+            <w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi"/>
+            <w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF"/>
+            <w:sz w:val="28"/>
+            <w:szCs w:val="28"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="paragraph" w:styleId="Heading4">
+         <w:name w:val="heading 4"/>
+         <w:basedOn w:val="Binhthng"/>
+         <w:next w:val="Binhthng"/>
+         <w:link w:val="u4Char"/>
+         <w:uiPriority w:val="9"/>
+         <w:semiHidden/>
+         <w:unhideWhenUsed/>
+         <w:qFormat/>
+         <w:rsid w:val="00526795"/>
+         <w:pPr>
+            <w:keepNext/>
+            <w:keepLines/>
+            <w:spacing w:before="80" w:after="40"/>
+            <w:outlineLvl w:val="3"/>
+         </w:pPr>
+         <w:rPr>
+            <w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi"/>
+            <w:i/>
+            <w:iCs/>
+            <w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="paragraph" w:styleId="Heading5">
+         <w:name w:val="heading 5"/>
+         <w:basedOn w:val="Binhthng"/>
+         <w:next w:val="Binhthng"/>
+         <w:link w:val="u5Char"/>
+         <w:uiPriority w:val="9"/>
+         <w:semiHidden/>
+         <w:unhideWhenUsed/>
+         <w:qFormat/>
+         <w:rsid w:val="00526795"/>
+         <w:pPr>
+            <w:keepNext/>
+            <w:keepLines/>
+            <w:spacing w:before="80" w:after="40"/>
+            <w:outlineLvl w:val="4"/>
+         </w:pPr>
+         <w:rPr>
+            <w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi"/>
+            <w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="paragraph" w:styleId="Heading6">
+         <w:name w:val="heading 6"/>
+         <w:basedOn w:val="Binhthng"/>
+         <w:next w:val="Binhthng"/>
+         <w:link w:val="u6Char"/>
+         <w:uiPriority w:val="9"/>
+         <w:semiHidden/>
+         <w:unhideWhenUsed/>
+         <w:qFormat/>
+         <w:rsid w:val="00526795"/>
+         <w:pPr>
+            <w:keepNext/>
+            <w:keepLines/>
+            <w:spacing w:before="40" w:after="0"/>
+            <w:outlineLvl w:val="5"/>
+         </w:pPr>
+         <w:rPr>
+            <w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi"/>
+            <w:i/>
+            <w:iCs/>
+            <w:color w:val="595959" w:themeColor="text1" w:themeTint="A6"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="paragraph" w:styleId="Heading7">
+         <w:name w:val="heading 7"/>
+         <w:basedOn w:val="Binhthng"/>
+         <w:next w:val="Binhthng"/>
+         <w:link w:val="u7Char"/>
+         <w:uiPriority w:val="9"/>
+         <w:semiHidden/>
+         <w:unhideWhenUsed/>
+         <w:qFormat/>
+         <w:rsid w:val="00526795"/>
+         <w:pPr>
+            <w:keepNext/>
+            <w:keepLines/>
+            <w:spacing w:before="40" w:after="0"/>
+            <w:outlineLvl w:val="6"/>
+         </w:pPr>
+         <w:rPr>
+            <w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi"/>
+            <w:color w:val="595959" w:themeColor="text1" w:themeTint="A6"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="paragraph" w:styleId="Heading8">
+         <w:name w:val="heading 8"/>
+         <w:basedOn w:val="Binhthng"/>
+         <w:next w:val="Binhthng"/>
+         <w:link w:val="u8Char"/>
+         <w:uiPriority w:val="9"/>
+         <w:semiHidden/>
+         <w:unhideWhenUsed/>
+         <w:qFormat/>
+         <w:rsid w:val="00526795"/>
+         <w:pPr>
+            <w:keepNext/>
+            <w:keepLines/>
+            <w:spacing w:after="0"/>
+            <w:outlineLvl w:val="7"/>
+         </w:pPr>
+         <w:rPr>
+            <w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi"/>
+            <w:i/>
+            <w:iCs/>
+            <w:color w:val="272727" w:themeColor="text1" w:themeTint="D8"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="paragraph" w:styleId="Heading9">
+         <w:name w:val="heading 9"/>
+         <w:basedOn w:val="Binhthng"/>
+         <w:next w:val="Binhthng"/>
+         <w:link w:val="u9Char"/>
+         <w:uiPriority w:val="9"/>
+         <w:semiHidden/>
+         <w:unhideWhenUsed/>
+         <w:qFormat/>
+         <w:rsid w:val="00526795"/>
+         <w:pPr>
+            <w:keepNext/>
+            <w:keepLines/>
+            <w:spacing w:after="0"/>
+            <w:outlineLvl w:val="8"/>
+         </w:pPr>
+         <w:rPr>
+            <w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi"/>
+            <w:color w:val="272727" w:themeColor="text1" w:themeTint="D8"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="character" w:default="1" w:styleId="Phngmcinhcuaoanvn">
+         <w:name w:val="Default Paragraph Font"/>
+         <w:uiPriority w:val="1"/>
+         <w:semiHidden/>
+         <w:unhideWhenUsed/>
+      </w:style>
+      <w:style w:type="table" w:default="1" w:styleId="BangThngthng">
+         <w:name w:val="Normal Table"/>
+         <w:uiPriority w:val="99"/>
+         <w:semiHidden/>
+         <w:unhideWhenUsed/>
+         <w:tblPr>
+            <w:tblInd w:w="0" w:type="dxa"/>
+            <w:tblCellMar>
+               <w:top w:w="0" w:type="dxa"/>
+               <w:left w:w="108" w:type="dxa"/>
+               <w:bottom w:w="0" w:type="dxa"/>
+               <w:right w:w="108" w:type="dxa"/>
+            </w:tblCellMar>
+         </w:tblPr>
+      </w:style>
+      <w:style w:type="numbering" w:default="1" w:styleId="Khngco">
+         <w:name w:val="No List"/>
+         <w:uiPriority w:val="99"/>
+         <w:semiHidden/>
+         <w:unhideWhenUsed/>
+      </w:style>
+      <w:style w:type="character" w:customStyle="1" w:styleId="u1Char">
+         <w:name w:val="Đầu đề 1 Char"/>
+         <w:basedOn w:val="Phngmcinhcuaoanvn"/>
+         <w:link w:val="u1"/>
+         <w:uiPriority w:val="9"/>
+         <w:rsid w:val="00526795"/>
+         <w:rPr>
+            <w:rFonts w:asciiTheme="majorHAnsi"
+                      w:eastAsiaTheme="majorEastAsia"
+                      w:hAnsiTheme="majorHAnsi"
+                      w:cstheme="majorBidi"/>
+            <w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF"/>
+            <w:sz w:val="40"/>
+            <w:szCs w:val="40"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="character" w:customStyle="1" w:styleId="u2Char">
+         <w:name w:val="Đầu đề 2 Char"/>
+         <w:basedOn w:val="Phngmcinhcuaoanvn"/>
+         <w:link w:val="u2"/>
+         <w:uiPriority w:val="9"/>
+         <w:semiHidden/>
+         <w:rsid w:val="00526795"/>
+         <w:rPr>
+            <w:rFonts w:asciiTheme="majorHAnsi"
+                      w:eastAsiaTheme="majorEastAsia"
+                      w:hAnsiTheme="majorHAnsi"
+                      w:cstheme="majorBidi"/>
+            <w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF"/>
+            <w:sz w:val="32"/>
+            <w:szCs w:val="32"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="character" w:customStyle="1" w:styleId="u3Char">
+         <w:name w:val="Đầu đề 3 Char"/>
+         <w:basedOn w:val="Phngmcinhcuaoanvn"/>
+         <w:link w:val="u3"/>
+         <w:uiPriority w:val="9"/>
+         <w:semiHidden/>
+         <w:rsid w:val="00526795"/>
+         <w:rPr>
+            <w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi"/>
+            <w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF"/>
+            <w:sz w:val="28"/>
+            <w:szCs w:val="28"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="character" w:customStyle="1" w:styleId="u4Char">
+         <w:name w:val="Đầu đề 4 Char"/>
+         <w:basedOn w:val="Phngmcinhcuaoanvn"/>
+         <w:link w:val="u4"/>
+         <w:uiPriority w:val="9"/>
+         <w:semiHidden/>
+         <w:rsid w:val="00526795"/>
+         <w:rPr>
+            <w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi"/>
+            <w:i/>
+            <w:iCs/>
+            <w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="character" w:customStyle="1" w:styleId="u5Char">
+         <w:name w:val="Đầu đề 5 Char"/>
+         <w:basedOn w:val="Phngmcinhcuaoanvn"/>
+         <w:link w:val="u5"/>
+         <w:uiPriority w:val="9"/>
+         <w:semiHidden/>
+         <w:rsid w:val="00526795"/>
+         <w:rPr>
+            <w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi"/>
+            <w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="character" w:customStyle="1" w:styleId="u6Char">
+         <w:name w:val="Đầu đề 6 Char"/>
+         <w:basedOn w:val="Phngmcinhcuaoanvn"/>
+         <w:link w:val="u6"/>
+         <w:uiPriority w:val="9"/>
+         <w:semiHidden/>
+         <w:rsid w:val="00526795"/>
+         <w:rPr>
+            <w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi"/>
+            <w:i/>
+            <w:iCs/>
+            <w:color w:val="595959" w:themeColor="text1" w:themeTint="A6"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="character" w:customStyle="1" w:styleId="u7Char">
+         <w:name w:val="Đầu đề 7 Char"/>
+         <w:basedOn w:val="Phngmcinhcuaoanvn"/>
+         <w:link w:val="u7"/>
+         <w:uiPriority w:val="9"/>
+         <w:semiHidden/>
+         <w:rsid w:val="00526795"/>
+         <w:rPr>
+            <w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi"/>
+            <w:color w:val="595959" w:themeColor="text1" w:themeTint="A6"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="character" w:customStyle="1" w:styleId="u8Char">
+         <w:name w:val="Đầu đề 8 Char"/>
+         <w:basedOn w:val="Phngmcinhcuaoanvn"/>
+         <w:link w:val="u8"/>
+         <w:uiPriority w:val="9"/>
+         <w:semiHidden/>
+         <w:rsid w:val="00526795"/>
+         <w:rPr>
+            <w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi"/>
+            <w:i/>
+            <w:iCs/>
+            <w:color w:val="272727" w:themeColor="text1" w:themeTint="D8"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="character" w:customStyle="1" w:styleId="u9Char">
+         <w:name w:val="Đầu đề 9 Char"/>
+         <w:basedOn w:val="Phngmcinhcuaoanvn"/>
+         <w:link w:val="u9"/>
+         <w:uiPriority w:val="9"/>
+         <w:semiHidden/>
+         <w:rsid w:val="00526795"/>
+         <w:rPr>
+            <w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi"/>
+            <w:color w:val="272727" w:themeColor="text1" w:themeTint="D8"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="paragraph" w:styleId="Tiu">
+         <w:name w:val="Title"/>
+         <w:basedOn w:val="Binhthng"/>
+         <w:next w:val="Binhthng"/>
+         <w:link w:val="TiuChar"/>
+         <w:uiPriority w:val="10"/>
+         <w:qFormat/>
+         <w:rsid w:val="00526795"/>
+         <w:pPr>
+            <w:spacing w:after="80" w:line="240" w:lineRule="auto"/>
+            <w:contextualSpacing/>
+         </w:pPr>
+         <w:rPr>
+            <w:rFonts w:asciiTheme="majorHAnsi"
+                      w:eastAsiaTheme="majorEastAsia"
+                      w:hAnsiTheme="majorHAnsi"
+                      w:cstheme="majorBidi"/>
+            <w:spacing w:val="-10"/>
+            <w:kern w:val="28"/>
+            <w:sz w:val="56"/>
+            <w:szCs w:val="56"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="character" w:customStyle="1" w:styleId="TiuChar">
+         <w:name w:val="Tiêu đề Char"/>
+         <w:basedOn w:val="Phngmcinhcuaoanvn"/>
+         <w:link w:val="Tiu"/>
+         <w:uiPriority w:val="10"/>
+         <w:rsid w:val="00526795"/>
+         <w:rPr>
+            <w:rFonts w:asciiTheme="majorHAnsi"
+                      w:eastAsiaTheme="majorEastAsia"
+                      w:hAnsiTheme="majorHAnsi"
+                      w:cstheme="majorBidi"/>
+            <w:spacing w:val="-10"/>
+            <w:kern w:val="28"/>
+            <w:sz w:val="56"/>
+            <w:szCs w:val="56"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="paragraph" w:styleId="Tiuphu">
+         <w:name w:val="Subtitle"/>
+         <w:basedOn w:val="Binhthng"/>
+         <w:next w:val="Binhthng"/>
+         <w:link w:val="TiuphuChar"/>
+         <w:uiPriority w:val="11"/>
+         <w:qFormat/>
+         <w:rsid w:val="00526795"/>
+         <w:pPr>
+            <w:numPr>
+               <w:ilvl w:val="1"/>
+            </w:numPr>
+         </w:pPr>
+         <w:rPr>
+            <w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi"/>
+            <w:color w:val="595959" w:themeColor="text1" w:themeTint="A6"/>
+            <w:spacing w:val="15"/>
+            <w:sz w:val="28"/>
+            <w:szCs w:val="28"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="character" w:customStyle="1" w:styleId="TiuphuChar">
+         <w:name w:val="Tiêu đề phụ Char"/>
+         <w:basedOn w:val="Phngmcinhcuaoanvn"/>
+         <w:link w:val="Tiuphu"/>
+         <w:uiPriority w:val="11"/>
+         <w:rsid w:val="00526795"/>
+         <w:rPr>
+            <w:rFonts w:eastAsiaTheme="majorEastAsia" w:cstheme="majorBidi"/>
+            <w:color w:val="595959" w:themeColor="text1" w:themeTint="A6"/>
+            <w:spacing w:val="15"/>
+            <w:sz w:val="28"/>
+            <w:szCs w:val="28"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="paragraph" w:styleId="Litrichdn">
+         <w:name w:val="Quote"/>
+         <w:basedOn w:val="Binhthng"/>
+         <w:next w:val="Binhthng"/>
+         <w:link w:val="LitrichdnChar"/>
+         <w:uiPriority w:val="29"/>
+         <w:qFormat/>
+         <w:rsid w:val="00526795"/>
+         <w:pPr>
+            <w:spacing w:before="160"/>
+            <w:jc w:val="center"/>
+         </w:pPr>
+         <w:rPr>
+            <w:i/>
+            <w:iCs/>
+            <w:color w:val="404040" w:themeColor="text1" w:themeTint="BF"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="character" w:customStyle="1" w:styleId="LitrichdnChar">
+         <w:name w:val="Lời trích dẫn Char"/>
+         <w:basedOn w:val="Phngmcinhcuaoanvn"/>
+         <w:link w:val="Litrichdn"/>
+         <w:uiPriority w:val="29"/>
+         <w:rsid w:val="00526795"/>
+         <w:rPr>
+            <w:i/>
+            <w:iCs/>
+            <w:color w:val="404040" w:themeColor="text1" w:themeTint="BF"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="paragraph" w:styleId="oancuaDanhsach">
+         <w:name w:val="List Paragraph"/>
+         <w:basedOn w:val="Binhthng"/>
+         <w:uiPriority w:val="34"/>
+         <w:qFormat/>
+         <w:rsid w:val="00526795"/>
+         <w:pPr>
+            <w:ind w:left="720"/>
+            <w:contextualSpacing/>
+         </w:pPr>
+      </w:style>
+      <w:style w:type="character" w:styleId="NhnmnhThm">
+         <w:name w:val="Intense Emphasis"/>
+         <w:basedOn w:val="Phngmcinhcuaoanvn"/>
+         <w:uiPriority w:val="21"/>
+         <w:qFormat/>
+         <w:rsid w:val="00526795"/>
+         <w:rPr>
+            <w:i/>
+            <w:iCs/>
+            <w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="paragraph" w:styleId="Nhaykepm">
+         <w:name w:val="Intense Quote"/>
+         <w:basedOn w:val="Binhthng"/>
+         <w:next w:val="Binhthng"/>
+         <w:link w:val="NhaykepmChar"/>
+         <w:uiPriority w:val="30"/>
+         <w:qFormat/>
+         <w:rsid w:val="00526795"/>
+         <w:pPr>
+            <w:pBdr>
+               <w:top w:val="single"
+                      w:sz="4"
+                      w:space="10"
+                      w:color="0F4761"
+                      w:themeColor="accent1"
+                      w:themeShade="BF"/>
+               <w:bottom w:val="single"
+                         w:sz="4"
+                         w:space="10"
+                         w:color="0F4761"
+                         w:themeColor="accent1"
+                         w:themeShade="BF"/>
+            </w:pBdr>
+            <w:spacing w:before="360" w:after="360"/>
+            <w:ind w:left="864" w:right="864"/>
+            <w:jc w:val="center"/>
+         </w:pPr>
+         <w:rPr>
+            <w:i/>
+            <w:iCs/>
+            <w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="character" w:customStyle="1" w:styleId="NhaykepmChar">
+         <w:name w:val="Nháy kép Đậm Char"/>
+         <w:basedOn w:val="Phngmcinhcuaoanvn"/>
+         <w:link w:val="Nhaykepm"/>
+         <w:uiPriority w:val="30"/>
+         <w:rsid w:val="00526795"/>
+         <w:rPr>
+            <w:i/>
+            <w:iCs/>
+            <w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="character" w:styleId="ThamchiuNhnmnh">
+         <w:name w:val="Intense Reference"/>
+         <w:basedOn w:val="Phngmcinhcuaoanvn"/>
+         <w:uiPriority w:val="32"/>
+         <w:qFormat/>
+         <w:rsid w:val="00526795"/>
+         <w:rPr>
+            <w:b/>
+            <w:bCs/>
+            <w:smallCaps/>
+            <w:color w:val="0F4761" w:themeColor="accent1" w:themeShade="BF"/>
+            <w:spacing w:val="5"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="paragraph" w:styleId="ThngthngWeb">
+         <w:name w:val="Normal (Web)"/>
+         <w:basedOn w:val="Binhthng"/>
+         <w:uiPriority w:val="99"/>
+         <w:unhideWhenUsed/>
+         <w:qFormat/>
+         <w:rsid w:val="00526795"/>
+         <w:pPr>
+            <w:spacing w:before="100"
+                       w:beforeAutospacing="1"
+                       w:after="100"
+                       w:afterAutospacing="1"
+                       w:line="240"
+                       w:lineRule="auto"/>
+         </w:pPr>
+         <w:rPr>
+            <w:rFonts w:ascii="Times New Roman"
+                      w:eastAsia="Times New Roman"
+                      w:hAnsi="Times New Roman"
+                      w:cs="Times New Roman"/>
+            <w:kern w:val="0"/>
+            <w:lang w:eastAsia="vi-VN"/>
+            <w14:ligatures w14:val="none"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="character"
+               w:customStyle="1"
+               w:styleId="MTConvertedEquation">
+         <w:name w:val="MTConvertedEquation"/>
+         <w:basedOn w:val="Phngmcinhcuaoanvn"/>
+         <w:rsid w:val="00D10627"/>
+         <w:rPr>
+            <w:rFonts w:ascii="Times New Roman"
+                      w:hAnsi="Times New Roman"
+                      w:cs="Times New Roman"/>
+            <w:b/>
+            <w:bCs/>
+            <w:sz w:val="26"/>
+            <w:szCs w:val="26"/>
+         </w:rPr>
+      </w:style>
+      <w:style w:type="paragraph" w:customStyle="1" w:styleId="MTDisplayEquation">
+         <w:name w:val="MTDisplayEquation"/>
+         <w:basedOn w:val="Binhthng"/>
+         <w:next w:val="Binhthng"/>
+         <w:link w:val="MTDisplayEquationChar"/>
+         <w:rsid w:val="00D10627"/>
+         <w:pPr>
+            <w:tabs>
+               <w:tab w:val="center" w:pos="4520"/>
+               <w:tab w:val="right" w:pos="9020"/>
+            </w:tabs>
+            <w:spacing w:after="0"/>
+         </w:pPr>
+      </w:style>
+      <w:style w:type="character"
+               w:customStyle="1"
+               w:styleId="MTDisplayEquationChar">
+         <w:name w:val="MTDisplayEquation Char"/>
+         <w:basedOn w:val="Phngmcinhcuaoanvn"/>
+         <w:link w:val="MTDisplayEquation"/>
+         <w:rsid w:val="00D10627"/>
+      </w:style>
+   </w:styles>
+   <w:settings xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+               xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+               xmlns:sl="http://schemas.openxmlformats.org/schemaLibrary/2006/main"
+               xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml"
+               xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex"
+               xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du"
+               xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash"
+               xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock"
+               xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/word/settings.xml"
+               mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du">
+      <w:zoom w:percent="100"/>
+      <w:doNotDisplayPageBoundaries/>
+      <w:proofState w:grammar="clean"/>
+      <w:defaultTabStop w:val="720"/>
+      <w:characterSpacingControl w:val="doNotCompress"/>
+      <w:compat>
+         <w:compatSetting w:name="compatibilityMode"
+                          w:uri="http://schemas.microsoft.com/office/word"
+                          w:val="15"/>
+         <w:compatSetting w:name="overrideTableStyleFontSizeAndJustification"
+                          w:uri="http://schemas.microsoft.com/office/word"
+                          w:val="1"/>
+         <w:compatSetting w:name="enableOpenTypeFeatures"
+                          w:uri="http://schemas.microsoft.com/office/word"
+                          w:val="1"/>
+         <w:compatSetting w:name="doNotFlipMirrorIndents"
+                          w:uri="http://schemas.microsoft.com/office/word"
+                          w:val="1"/>
+         <w:compatSetting w:name="differentiateMultirowTableHeaders"
+                          w:uri="http://schemas.microsoft.com/office/word"
+                          w:val="1"/>
+         <w:compatSetting w:name="useWord2013TrackBottomHyphenation"
+                          w:uri="http://schemas.microsoft.com/office/word"
+                          w:val="0"/>
+      </w:compat>
+      <w:rsids>
+         <w:rsidRoot w:val="00526795"/>
+         <w:rsid w:val="00022A2A"/>
+         <w:rsid w:val="0007726E"/>
+         <w:rsid w:val="000B02E1"/>
+         <w:rsid w:val="000E0261"/>
+         <w:rsid w:val="000E4375"/>
+         <w:rsid w:val="000E5693"/>
+         <w:rsid w:val="00157129"/>
+         <w:rsid w:val="00170E07"/>
+         <w:rsid w:val="001D2E99"/>
+         <w:rsid w:val="001E63D4"/>
+         <w:rsid w:val="002312FF"/>
+         <w:rsid w:val="0024791D"/>
+         <w:rsid w:val="00266FC6"/>
+         <w:rsid w:val="0027428C"/>
+         <w:rsid w:val="002A6CA5"/>
+         <w:rsid w:val="002E3E15"/>
+         <w:rsid w:val="003002B4"/>
+         <w:rsid w:val="00391511"/>
+         <w:rsid w:val="00394840"/>
+         <w:rsid w:val="003B4D84"/>
+         <w:rsid w:val="003D1C7B"/>
+         <w:rsid w:val="003D3D57"/>
+         <w:rsid w:val="00425B98"/>
+         <w:rsid w:val="00426C93"/>
+         <w:rsid w:val="004302AE"/>
+         <w:rsid w:val="0043235F"/>
+         <w:rsid w:val="004418C8"/>
+         <w:rsid w:val="004451A5"/>
+         <w:rsid w:val="00467B68"/>
+         <w:rsid w:val="00472BD1"/>
+         <w:rsid w:val="004B538B"/>
+         <w:rsid w:val="004C6F8A"/>
+         <w:rsid w:val="004D413D"/>
+         <w:rsid w:val="004F34F1"/>
+         <w:rsid w:val="00526795"/>
+         <w:rsid w:val="005526E5"/>
+         <w:rsid w:val="00554745"/>
+         <w:rsid w:val="005B3D9D"/>
+         <w:rsid w:val="005D149D"/>
+         <w:rsid w:val="005E6DBB"/>
+         <w:rsid w:val="005E7FA0"/>
+         <w:rsid w:val="00635573"/>
+         <w:rsid w:val="0063768B"/>
+         <w:rsid w:val="00687C14"/>
+         <w:rsid w:val="00701662"/>
+         <w:rsid w:val="00726A09"/>
+         <w:rsid w:val="007513FB"/>
+         <w:rsid w:val="00765090"/>
+         <w:rsid w:val="007D26F4"/>
+         <w:rsid w:val="00803AC4"/>
+         <w:rsid w:val="00831CEB"/>
+         <w:rsid w:val="00850FED"/>
+         <w:rsid w:val="00917951"/>
+         <w:rsid w:val="00935262"/>
+         <w:rsid w:val="00942165"/>
+         <w:rsid w:val="00956BE2"/>
+         <w:rsid w:val="0096006E"/>
+         <w:rsid w:val="00966D55"/>
+         <w:rsid w:val="009A7510"/>
+         <w:rsid w:val="009D55E3"/>
+         <w:rsid w:val="00A27B8C"/>
+         <w:rsid w:val="00A405B0"/>
+         <w:rsid w:val="00A745CF"/>
+         <w:rsid w:val="00A86B5E"/>
+         <w:rsid w:val="00AA343F"/>
+         <w:rsid w:val="00B218B6"/>
+         <w:rsid w:val="00B220BC"/>
+         <w:rsid w:val="00B35D9E"/>
+         <w:rsid w:val="00B54001"/>
+         <w:rsid w:val="00B85CF5"/>
+         <w:rsid w:val="00B87355"/>
+         <w:rsid w:val="00BA5C4E"/>
+         <w:rsid w:val="00BB0750"/>
+         <w:rsid w:val="00BF2F8E"/>
+         <w:rsid w:val="00BF476C"/>
+         <w:rsid w:val="00C97FC3"/>
+         <w:rsid w:val="00CA594C"/>
+         <w:rsid w:val="00CB1BAF"/>
+         <w:rsid w:val="00CC337C"/>
+         <w:rsid w:val="00D10627"/>
+         <w:rsid w:val="00D34AC6"/>
+         <w:rsid w:val="00D7636D"/>
+         <w:rsid w:val="00D80878"/>
+         <w:rsid w:val="00DC3760"/>
+         <w:rsid w:val="00E11584"/>
+         <w:rsid w:val="00E32A5B"/>
+         <w:rsid w:val="00E4284B"/>
+         <w:rsid w:val="00E45FF3"/>
+         <w:rsid w:val="00E60F60"/>
+         <w:rsid w:val="00EF2350"/>
+         <w:rsid w:val="00F13AEE"/>
+         <w:rsid w:val="00F279E6"/>
+         <w:rsid w:val="00F5384C"/>
+         <w:rsid w:val="00F909E8"/>
+         <w:rsid w:val="00F90EA6"/>
+         <w:rsid w:val="00FB38AA"/>
+         <w:rsid w:val="00FF3512"/>
+      </w:rsids>
+      <m:mathPr>
+         <m:mathFont m:val="Cambria Math"/>
+         <m:brkBin m:val="before"/>
+         <m:brkBinSub m:val="--"/>
+         <m:smallFrac m:val="0"/>
+         <m:dispDef/>
+         <m:lMargin m:val="0"/>
+         <m:rMargin m:val="0"/>
+         <m:defJc m:val="centerGroup"/>
+         <m:wrapIndent m:val="1440"/>
+         <m:intLim m:val="subSup"/>
+         <m:naryLim m:val="undOvr"/>
+      </m:mathPr>
+      <w:themeFontLang w:val="vi-VN"/>
+      <w:clrSchemeMapping w:bg1="light1"
+                          w:t1="dark1"
+                          w:bg2="light2"
+                          w:t2="dark2"
+                          w:accent1="accent1"
+                          w:accent2="accent2"
+                          w:accent3="accent3"
+                          w:accent4="accent4"
+                          w:accent5="accent5"
+                          w:accent6="accent6"
+                          w:hyperlink="hyperlink"
+                          w:followedHyperlink="followedHyperlink"/>
+      <w:shapeDefaults>
+         <o:shapedefaults v:ext="edit" spidmax="1026"/>
+         <o:shapelayout v:ext="edit">
+            <o:idmap v:ext="edit" data="1"/>
+         </o:shapelayout>
+      </w:shapeDefaults>
+      <w:decimalSymbol w:val="."/>
+      <w:listSeparator w:val=","/>
+      <w14:docId w14:val="222D0082"/>
+      <w15:chartTrackingRefBased/>
+      <w15:docId w15:val="{1155C73E-281E-4745-B921-2B0E0BBB0C5F}"/>
+   </w:settings>
+   <w:fonts xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+            xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+            xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml"
+            xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex"
+            xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du"
+            xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash"
+            xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock"
+            xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/word/fontTable.xml"
+            mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du">
+      <w:font w:name="Arial">
+         <w:panose1 w:val="020B0604020202020204"/>
+         <w:charset w:val="A3"/>
+         <w:family w:val="swiss"/>
+         <w:pitch w:val="variable"/>
+         <w:sig w:usb0="E0002EFF"
+                w:usb1="C000785B"
+                w:usb2="00000009"
+                w:usb3="00000000"
+                w:csb0="000001FF"
+                w:csb1="00000000"/>
+      </w:font>
+      <w:font w:name="Times New Roman">
+         <w:panose1 w:val="02020603050405020304"/>
+         <w:charset w:val="A3"/>
+         <w:family w:val="roman"/>
+         <w:pitch w:val="variable"/>
+         <w:sig w:usb0="E0002EFF"
+                w:usb1="C000785B"
+                w:usb2="00000009"
+                w:usb3="00000000"
+                w:csb0="000001FF"
+                w:csb1="00000000"/>
+      </w:font>
+   </w:fonts>
+   <w:docTypes>
+      <Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"
+             xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/%5BContent_Types%5D.xml">
+         <Default Extension="bin"
+                  ContentType="application/vnd.openxmlformats-officedocument.oleObject"/>
+         <Default Extension="rels"
+                  ContentType="application/vnd.openxmlformats-package.relationships+xml"/>
+         <Default Extension="wmf" ContentType="image/x-wmf"/>
+         <Default Extension="xml" ContentType="application/xml"/>
+         <Override PartName="/word/document.xml"
+                   ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/>
+         <Override PartName="/customXml/itemProps1.xml"
+                   ContentType="application/vnd.openxmlformats-officedocument.customXmlProperties+xml"/>
+         <Override PartName="/customXml/itemProps2.xml"
+                   ContentType="application/vnd.openxmlformats-officedocument.customXmlProperties+xml"/>
+         <Override PartName="/customXml/itemProps3.xml"
+                   ContentType="application/vnd.openxmlformats-officedocument.customXmlProperties+xml"/>
+         <Override PartName="/word/styles.xml"
+                   ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml"/>
+         <Override PartName="/word/settings.xml"
+                   ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.settings+xml"/>
+         <Override PartName="/word/webSettings.xml"
+                   ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.webSettings+xml"/>
+         <Override PartName="/word/fontTable.xml"
+                   ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.fontTable+xml"/>
+         <Override PartName="/word/theme/theme1.xml"
+                   ContentType="application/vnd.openxmlformats-officedocument.theme+xml"/>
+         <Override PartName="/docProps/core.xml"
+                   ContentType="application/vnd.openxmlformats-package.core-properties+xml"/>
+         <Override PartName="/docProps/app.xml"
+                   ContentType="application/vnd.openxmlformats-officedocument.extended-properties+xml"/>
+         <Override PartName="/docProps/custom.xml"
+                   ContentType="application/vnd.openxmlformats-officedocument.custom-properties+xml"/>
+      </Types>
+   </w:docTypes>
+   <w:containerRels>
+      <Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"
+                     xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/_rels/.rels">
+         <Relationship Id="rId3"
+                       Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/extended-properties"
+                       Target="docProps/app.xml"/>
+         <Relationship Id="rId2"
+                       Type="http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties"
+                       Target="docProps/core.xml"/>
+         <Relationship Id="rId1"
+                       Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument"
+                       Target="word/document.xml"/>
+         <Relationship Id="rId4"
+                       Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/custom-properties"
+                       Target="docProps/custom.xml"/>
+      </Relationships>
+   </w:containerRels>
+   <w:containerProps>
+      <Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties"
+                  xmlns:vt="http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes"
+                  xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/docProps/app.xml">
+         <Template>Normal.dotm</Template>
+         <TotalTime>179</TotalTime>
+         <Pages>1</Pages>
+         <Words>34</Words>
+         <Characters>198</Characters>
+         <Application>Microsoft Office Word</Application>
+         <DocSecurity>0</DocSecurity>
+         <Lines>1</Lines>
+         <Paragraphs>1</Paragraphs>
+         <ScaleCrop>false</ScaleCrop>
+         <Company/>
+         <LinksUpToDate>false</LinksUpToDate>
+         <CharactersWithSpaces>231</CharactersWithSpaces>
+         <SharedDoc>false</SharedDoc>
+         <HyperlinksChanged>false</HyperlinksChanged>
+         <AppVersion>16.0000</AppVersion>
+      </Properties>
+      <cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties"
+                         xmlns:dc="http://purl.org/dc/elements/1.1/"
+                         xmlns:dcmitype="http://purl.org/dc/dcmitype/"
+                         xmlns:dcterms="http://purl.org/dc/terms/"
+                         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                         xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/docProps/core.xml">
+         <dc:title/>
+         <dc:subject/>
+         <dc:creator>Hoang Tien Son 20227065</dc:creator>
+         <cp:keywords/>
+         <dc:description/>
+         <cp:lastModifiedBy>Lĩnh Vũ Hồng</cp:lastModifiedBy>
+         <cp:revision>58</cp:revision>
+         <dcterms:created xsi:type="dcterms:W3CDTF">2025-11-13T04:33:00Z</dcterms:created>
+         <dcterms:modified xsi:type="dcterms:W3CDTF">2025-11-19T04:00:00Z</dcterms:modified>
+      </cp:coreProperties>
+      <Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/custom-properties"
+                  xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties"
+                  xmlns:customProps="http://schemas.openxmlformats.org/officeDocument/2006/custom-properties"
+                  xmlns:mml="http://www.w3.org/1998/Math/MathML"
+                  xmlns:pkg="http://schemas.microsoft.com/office/2006/xmlPackage"
+                  xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+                  xmlns:tr="http://transpect.io"
+                  xmlns:vt="http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes"
+                  xmlns:word200x="http://schemas.microsoft.com/office/word/2003/wordml"
+                  xmlns:wx="http://schemas.microsoft.com/office/word/2003/auxHint">
+         <property fmtid="{D5CDD505-2E9C-101B-9397-08002B2CF9AE}"
+                   pid="2"
+                   name="ContentTypeId">
+            <vt:lpwstr>0x01010058204C4178FE984FA67573495BBC3FF6</vt:lpwstr>
+         </property>
+         <property fmtid="{D5CDD505-2E9C-101B-9397-08002B2CF9AE}"
+                   pid="3"
+                   name="MTWinEqns">
+            <vt:bool>true</vt:bool>
+         </property>
+      </Properties>
+   </w:containerProps>
+   <w:docRels>
+      <Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"
+                     xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/word/_rels/document.xml.rels">
+         <Relationship Id="rId3"
+                       Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/customXml"
+                       Target="../customXml/item3.xml"/>
+         <Relationship Id="rId2"
+                       Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/customXml"
+                       Target="../customXml/item2.xml"/>
+         <Relationship Id="rId16"
+                       Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/theme"
+                       Target="theme/theme1.xml"/>
+         <Relationship Id="rId1"
+                       Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/customXml"
+                       Target="../customXml/item1.xml"/>
+         <Relationship Id="rId6"
+                       Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/webSettings"
+                       Target="webSettings.xml"/>
+         <Relationship Id="rId5"
+                       Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/settings"
+                       Target="settings.xml"/>
+         <Relationship Id="rId15"
+                       Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/fontTable"
+                       Target="fontTable.xml"/>
+         <Relationship Id="rId4"
+                       Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles"
+                       Target="styles.xml"/>
+      </Relationships>
+   </w:docRels>
+   <w:header/>
+   <w:footer/>
+   <w:document xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink"
+               xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d"
+               xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex"
+               xmlns:cx1="http://schemas.microsoft.com/office/drawing/2015/9/8/chartex"
+               xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex"
+               xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex"
+               xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex"
+               xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex"
+               xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex"
+               xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex"
+               xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex"
+               xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+               xmlns:oel="http://schemas.microsoft.com/office/2019/extlst"
+               xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+               xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml"
+               xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex"
+               xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du"
+               xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash"
+               xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock"
+               xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/word/document.xml"
+               mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du wp14">
+      <w:body>
+         <w:p w14:paraId="03452936"
+              w14:textId="69572658"
+              w:rsidR="00635573"
+              w:rsidRPr="00A27B8C"
+              w:rsidRDefault="00635573"
+              w:rsidP="00635573">
+            <w:pPr>
+               <w:spacing w:after="0"/>
+               <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman"
+                            w:hAnsi="Times New Roman"
+                            w:cs="Times New Roman"/>
+                  <w:sz w:val="26"/>
+                  <w:szCs w:val="26"/>
+                  <w:lang w:val="en-US"/>
+               </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="002A3ACE">
+               <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman"
+                            w:hAnsi="Times New Roman"
+                            w:cs="Times New Roman"/>
+                  <w:b/>
+                  <w:bCs/>
+                  <w:sz w:val="26"/>
+                  <w:szCs w:val="26"/>
+               </w:rPr>
+               <w:t xml:space="preserve">Question 1: </w:t>
+            </w:r>
+            <w:r w:rsidRPr="002A3ACE">
+               <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman"
+                            w:hAnsi="Times New Roman"
+                            w:cs="Times New Roman"/>
+                  <w:sz w:val="26"/>
+                  <w:szCs w:val="26"/>
+               </w:rPr>
+               <w:t xml:space="preserve">The function </w:t>
+            </w:r>
+            <w:r w:rsidR="00D10627" w:rsidRPr="00D10627">
+               <w:rPr>
+                  <w:position w:val="-6"/>
+               </w:rPr>
+               <w:object w:dxaOrig="200" w:dyaOrig="279" w14:anchorId="29C7F2DC">
+                  <v:shapetype id="_x0000_t75"
+                               coordsize="21600,21600"
+                               o:spt="75"
+                               o:preferrelative="t"
+                               path="m@4@5l@4@11@9@11@9@5xe"
+                               filled="f"
+                               stroked="f">
+                     <v:stroke joinstyle="miter"/>
+                     <v:formulas>
+                        <v:f eqn="if lineDrawn pixelLineWidth 0"/>
+                        <v:f eqn="sum @0 1 0"/>
+                        <v:f eqn="sum 0 0 @1"/>
+                        <v:f eqn="prod @2 1 2"/>
+                        <v:f eqn="prod @3 21600 pixelWidth"/>
+                        <v:f eqn="prod @3 21600 pixelHeight"/>
+                        <v:f eqn="sum @0 0 1"/>
+                        <v:f eqn="prod @6 1 2"/>
+                        <v:f eqn="prod @7 21600 pixelWidth"/>
+                        <v:f eqn="sum @8 21600 0"/>
+                        <v:f eqn="prod @7 21600 pixelHeight"/>
+                        <v:f eqn="sum @10 21600 0"/>
+                     </v:formulas>
+                     <v:path o:extrusionok="f" gradientshapeok="t" o:connecttype="rect"/>
+                     <o:lock v:ext="edit" aspectratio="t"/>
+                  </v:shapetype>
+                  <mml:math xmlns:docx2hub="http://transpect.io/docx2hub"
+                            xmlns:mml="http://www.w3.org/1998/Math/MathML"
+                            class="ole">
+                     <mml:mi>h</mml:mi>
+                  </mml:math>
+               </w:object>
+            </w:r>
+            <w:r w:rsidRPr="002A3ACE">
+               <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman"
+                            w:hAnsi="Times New Roman"
+                            w:cs="Times New Roman"/>
+                  <w:sz w:val="26"/>
+                  <w:szCs w:val="26"/>
+               </w:rPr>
+               <w:t xml:space="preserve"> is defined by: </w:t>
+            </w:r>
+            <w:r w:rsidR="00E32A5B" w:rsidRPr="00E32A5B">
+               <w:rPr>
+                  <w:position w:val="-32"/>
+               </w:rPr>
+               <w:object w:dxaOrig="9999" w:dyaOrig="780" w14:anchorId="2573B42D">
+                  <mml:math xmlns:docx2hub="http://transpect.io/docx2hub"
+                            xmlns:mml="http://www.w3.org/1998/Math/MathML"
+                            class="ole">
+                     <mml:mi>h</mml:mi>
+                     <mml:mfenced close=")" open="(" separators="">
+                        <mml:mi>x</mml:mi>
+                     </mml:mfenced>
+                     <mml:mn> </mml:mn>
+                     <mml:mo>=</mml:mo>
+                     <mml:mn> </mml:mn>
+                     <mml:mfrac>
+                        <mml:mrow>
+                           <mml:mn>8</mml:mn>
+                           <mml:msup>
+                              <mml:mi>x</mml:mi>
+                              <mml:mn>2</mml:mn>
+                           </mml:msup>
+                        </mml:mrow>
+                        <mml:mrow>
+                           <mml:msup>
+                              <mml:mi>x</mml:mi>
+                              <mml:mn>2</mml:mn>
+                           </mml:msup>
+                           <mml:mo>−</mml:mo>
+                           <mml:mn>9</mml:mn>
+                           <mml:msup>
+                              <mml:mi>k</mml:mi>
+                              <mml:mn>2</mml:mn>
+                           </mml:msup>
+                        </mml:mrow>
+                     </mml:mfrac>
+                     <mml:mn> </mml:mn>
+                     <mml:mo>−</mml:mo>
+                     <mml:mn> </mml:mn>
+                     <mml:mfrac>
+                        <mml:mrow>
+                           <mml:mn>4</mml:mn>
+                           <mml:mi>x</mml:mi>
+                           <mml:mo>−</mml:mo>
+                           <mml:msqrt>
+                              <mml:mn>2</mml:mn>
+                           </mml:msqrt>
+                        </mml:mrow>
+                        <mml:mrow>
+                           <mml:mi>x</mml:mi>
+                           <mml:mo>+</mml:mo>
+                           <mml:mn>3</mml:mn>
+                           <mml:mi>k</mml:mi>
+                        </mml:mrow>
+                     </mml:mfrac>
+                     <mml:msqrt>
+                        <mml:mn>2</mml:mn>
+                     </mml:msqrt>
+                     <mml:msqrt>
+                        <mml:mn>2</mml:mn>
+                     </mml:msqrt>
+                     <mml:mfrac>
+                        <mml:mrow>
+                           <mml:mi>n</mml:mi>
+                           <mml:mo>!</mml:mo>
+                        </mml:mrow>
+                        <mml:mrow>
+                           <mml:mi>r</mml:mi>
+                           <mml:mo>!</mml:mo>
+                           <mml:mfenced close=")" open="(" separators="">
+                              <mml:mi>n</mml:mi>
+                              <mml:mo>−</mml:mo>
+                              <mml:mi>r</mml:mi>
+                           </mml:mfenced>
+                           <mml:mo>!</mml:mo>
+                        </mml:mrow>
+                     </mml:mfrac>
+                     <mml:mfrac>
+                        <mml:mrow>
+                           <mml:mo>−</mml:mo>
+                           <mml:mi>b</mml:mi>
+                           <mml:mo>±</mml:mo>
+                           <mml:msqrt>
+                              <mml:msup>
+                                 <mml:mi>b</mml:mi>
+                                 <mml:mn>2</mml:mn>
+                              </mml:msup>
+                              <mml:mo>−</mml:mo>
+                              <mml:mn>4</mml:mn>
+                              <mml:mi>a</mml:mi>
+                              <mml:mi>c</mml:mi>
+                           </mml:msqrt>
+                        </mml:mrow>
+                        <mml:mrow>
+                           <mml:mn>2</mml:mn>
+                           <mml:mi>a</mml:mi>
+                        </mml:mrow>
+                     </mml:mfrac>
+                     <mml:msqrt>
+                        <mml:msup>
+                           <mml:mi>b</mml:mi>
+                           <mml:mn>2</mml:mn>
+                        </mml:msup>
+                        <mml:mo>−</mml:mo>
+                        <mml:mn>4</mml:mn>
+                        <mml:mi>a</mml:mi>
+                        <mml:mi>c</mml:mi>
+                     </mml:msqrt>
+                     <mml:munder>
+                        <mml:mi>lim</mml:mi>
+                        <mml:mrow>
+                           <mml:mi>x</mml:mi>
+                           <mml:mo>→</mml:mo>
+                           <mml:mo>∞</mml:mo>
+                        </mml:mrow>
+                     </mml:munder>
+                     <mml:msqrt>
+                        <mml:msup>
+                           <mml:mi>a</mml:mi>
+                           <mml:mn>2</mml:mn>
+                        </mml:msup>
+                        <mml:mo>+</mml:mo>
+                        <mml:msup>
+                           <mml:mi>b</mml:mi>
+                           <mml:mn>2</mml:mn>
+                        </mml:msup>
+                     </mml:msqrt>
+                     <mml:mn>4</mml:mn>
+                     <mml:mfenced close="[" open="]" separators="">
+                        <mml:mn>4</mml:mn>
+                     </mml:mfenced>
+                     <mml:mo>∞</mml:mo>
+                     <mml:mfenced close="]" open="[" separators="">
+                        <mml:mn>0,1</mml:mn>
+                     </mml:mfenced>
+                     <mml:mi fontfamily="Euclid Math Two" mathvariant="bold">ℤ</mml:mi>
+                     <mml:mi fontfamily="Euclid Math Two">𝕜𝔽𝕊𝔄𝔐</mml:mi>
+                  </mml:math>
+               </w:object>
+            </w:r>
+            <w:r w:rsidR="00A27B8C">
+               <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman"
+                            w:hAnsi="Times New Roman"
+                            w:cs="Times New Roman"/>
+                  <w:sz w:val="26"/>
+                  <w:szCs w:val="26"/>
+                  <w:lang w:val="en-US"/>
+               </w:rPr>
+               <w:t xml:space="preserve"> ?</w:t>
+            </w:r>
+         </w:p>
+         <w:p w14:paraId="2131BEFA"
+              w14:textId="10AB0933"
+              w:rsidR="002A6CA5"
+              w:rsidRPr="002A6CA5"
+              w:rsidRDefault="002A6CA5"
+              w:rsidP="002A6CA5">
+            <w:pPr>
+               <w:spacing w:after="0"/>
+               <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman"
+                            w:eastAsiaTheme="minorEastAsia"
+                            w:hAnsi="Times New Roman"
+                            w:cs="Times New Roman"/>
+                  <w:sz w:val="26"/>
+                  <w:szCs w:val="26"/>
+                  <w:lang w:val="en-US"/>
+               </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00576426">
+               <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman"
+                            w:hAnsi="Times New Roman"
+                            w:cs="Times New Roman"/>
+                  <w:b/>
+                  <w:bCs/>
+                  <w:sz w:val="26"/>
+                  <w:szCs w:val="26"/>
+               </w:rPr>
+               <w:t>Correct Answer:</w:t>
+            </w:r>
+            <w:r>
+               <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman"
+                            w:hAnsi="Times New Roman"
+                            w:cs="Times New Roman"/>
+                  <w:sz w:val="26"/>
+                  <w:szCs w:val="26"/>
+                  <w:lang w:val="en-US"/>
+               </w:rPr>
+               <w:t>_32 or 33_</w:t>
+            </w:r>
+         </w:p>
+         <w:p w14:paraId="69FF6307"
+              w14:textId="77777777"
+              w:rsidR="00635573"
+              w:rsidRPr="002A6CA5"
+              w:rsidRDefault="00635573"
+              w:rsidP="00635573">
+            <w:pPr>
+               <w:spacing w:after="0"/>
+               <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman"
+                            w:hAnsi="Times New Roman"
+                            w:cs="Times New Roman"/>
+                  <w:b/>
+                  <w:bCs/>
+                  <w:sz w:val="26"/>
+                  <w:szCs w:val="26"/>
+                  <w:lang w:val="en-US"/>
+               </w:rPr>
+            </w:pPr>
+         </w:p>
+         <w:p w14:paraId="05870001"
+              w14:textId="77777777"
+              w:rsidR="00635573"
+              w:rsidRDefault="00635573"
+              w:rsidP="00635573">
+            <w:pPr>
+               <w:spacing w:after="0"/>
+               <w:jc w:val="center"/>
+               <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman"
+                            w:hAnsi="Times New Roman"
+                            w:cs="Times New Roman"/>
+                  <w:b/>
+                  <w:bCs/>
+                  <w:sz w:val="26"/>
+                  <w:szCs w:val="26"/>
+               </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00576426">
+               <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman"
+                            w:hAnsi="Times New Roman"
+                            w:cs="Times New Roman"/>
+                  <w:b/>
+                  <w:bCs/>
+                  <w:sz w:val="26"/>
+                  <w:szCs w:val="26"/>
+               </w:rPr>
+               <w:t>Explanation:</w:t>
+            </w:r>
+         </w:p>
+         <w:p w14:paraId="2717DCEA"
+              w14:textId="77777777"
+              w:rsidR="00635573"
+              w:rsidRPr="00576426"
+              w:rsidRDefault="00635573"
+              w:rsidP="00635573">
+            <w:pPr>
+               <w:spacing w:after="0"/>
+               <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman"
+                            w:hAnsi="Times New Roman"
+                            w:cs="Times New Roman"/>
+                  <w:b/>
+                  <w:bCs/>
+                  <w:sz w:val="26"/>
+                  <w:szCs w:val="26"/>
+               </w:rPr>
+            </w:pPr>
+         </w:p>
+         <w:p w14:paraId="0195265C"
+              w14:textId="77777777"
+              w:rsidR="00635573"
+              w:rsidRPr="00576426"
+              w:rsidRDefault="00635573"
+              w:rsidP="00635573">
+            <w:pPr>
+               <w:spacing w:after="0"/>
+               <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman"
+                            w:hAnsi="Times New Roman"
+                            w:cs="Times New Roman"/>
+                  <w:sz w:val="26"/>
+                  <w:szCs w:val="26"/>
+               </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00576426">
+               <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman"
+                            w:hAnsi="Times New Roman"
+                            w:cs="Times New Roman"/>
+                  <w:sz w:val="26"/>
+                  <w:szCs w:val="26"/>
+               </w:rPr>
+               <w:t>So:</w:t>
+            </w:r>
+         </w:p>
+         <w:p w14:paraId="51ED3C36"
+              w14:textId="43BB21F4"
+              w:rsidR="00635573"
+              w:rsidRPr="00576426"
+              w:rsidRDefault="00D10627"
+              w:rsidP="00D10627">
+            <w:pPr>
+               <w:pStyle w:val="MTDisplayEquation"/>
+               <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman"
+                            w:hAnsi="Times New Roman"
+                            w:cs="Times New Roman"/>
+                  <w:sz w:val="26"/>
+                  <w:szCs w:val="26"/>
+               </w:rPr>
+            </w:pPr>
+            <w:r>
+               <w:tab/>
+            </w:r>
+            <w:r w:rsidRPr="00D10627">
+               <w:rPr>
+                  <w:position w:val="-32"/>
+               </w:rPr>
+               <w:object w:dxaOrig="8680" w:dyaOrig="760" w14:anchorId="699B080E">
+                  <mml:math xmlns:docx2hub="http://transpect.io/docx2hub"
+                            xmlns:mml="http://www.w3.org/1998/Math/MathML"
+                            class="ole">
+                     <mml:mi>h</mml:mi>
+                     <mml:mfenced close=")" open="(" separators="">
+                        <mml:mi>x</mml:mi>
+                     </mml:mfenced>
+                     <mml:mo>=</mml:mo>
+                     <mml:mfrac>
+                        <mml:mrow>
+                           <mml:mn>8</mml:mn>
+                           <mml:msup>
+                              <mml:mi>x</mml:mi>
+                              <mml:mn>2</mml:mn>
+                           </mml:msup>
+                           <mml:mo>−</mml:mo>
+                           <mml:mn>4</mml:mn>
+                           <mml:mi>x</mml:mi>
+                           <mml:mfenced close=")" open="(" separators="">
+                              <mml:mi>x</mml:mi>
+                              <mml:mo>−</mml:mo>
+                              <mml:mn>3</mml:mn>
+                              <mml:mi>k</mml:mi>
+                           </mml:mfenced>
+                        </mml:mrow>
+                        <mml:mrow>
+                           <mml:mfenced close=")" open="(" separators="">
+                              <mml:mi>x</mml:mi>
+                              <mml:mo>−</mml:mo>
+                              <mml:mn>3</mml:mn>
+                              <mml:mi>k</mml:mi>
+                           </mml:mfenced>
+                           <mml:mfenced close=")" open="(" separators="">
+                              <mml:mi>x</mml:mi>
+                              <mml:mo>+</mml:mo>
+                              <mml:mn>3</mml:mn>
+                              <mml:mi>k</mml:mi>
+                           </mml:mfenced>
+                        </mml:mrow>
+                     </mml:mfrac>
+                     <mml:mo>=</mml:mo>
+                     <mml:mfrac>
+                        <mml:mrow>
+                           <mml:mn>8</mml:mn>
+                           <mml:msup>
+                              <mml:mi>x</mml:mi>
+                              <mml:mn>2</mml:mn>
+                           </mml:msup>
+                           <mml:mo>−</mml:mo>
+                           <mml:mn>4</mml:mn>
+                           <mml:msup>
+                              <mml:mi>x</mml:mi>
+                              <mml:mn>2</mml:mn>
+                           </mml:msup>
+                           <mml:mo>+</mml:mo>
+                           <mml:mn>12</mml:mn>
+                           <mml:mi>k</mml:mi>
+                           <mml:mi>x</mml:mi>
+                        </mml:mrow>
+                        <mml:mrow>
+                           <mml:mfenced close=")" open="(" separators="">
+                              <mml:mi>x</mml:mi>
+                              <mml:mo>−</mml:mo>
+                              <mml:mn>3</mml:mn>
+                              <mml:mi>k</mml:mi>
+                           </mml:mfenced>
+                           <mml:mfenced close=")" open="(" separators="">
+                              <mml:mi>x</mml:mi>
+                              <mml:mo>+</mml:mo>
+                              <mml:mn>3</mml:mn>
+                              <mml:mi>k</mml:mi>
+                           </mml:mfenced>
+                        </mml:mrow>
+                     </mml:mfrac>
+                     <mml:mo>=</mml:mo>
+                     <mml:mfrac>
+                        <mml:mrow>
+                           <mml:mn>4</mml:mn>
+                           <mml:msup>
+                              <mml:mi>x</mml:mi>
+                              <mml:mn>2</mml:mn>
+                           </mml:msup>
+                           <mml:mo>+</mml:mo>
+                           <mml:mn>12</mml:mn>
+                           <mml:mi>k</mml:mi>
+                           <mml:mi>x</mml:mi>
+                        </mml:mrow>
+                        <mml:mrow>
+                           <mml:mfenced close=")" open="(" separators="">
+                              <mml:mi>x</mml:mi>
+                              <mml:mo>−</mml:mo>
+                              <mml:mn>3</mml:mn>
+                              <mml:mi>k</mml:mi>
+                           </mml:mfenced>
+                           <mml:mfenced close=")" open="(" separators="">
+                              <mml:mi>x</mml:mi>
+                              <mml:mo>+</mml:mo>
+                              <mml:mn>3</mml:mn>
+                              <mml:mi>k</mml:mi>
+                           </mml:mfenced>
+                        </mml:mrow>
+                     </mml:mfrac>
+                     <mml:mtext>​​</mml:mtext>
+                     <mml:mo>=</mml:mo>
+                     <mml:mfrac>
+                        <mml:mrow>
+                           <mml:mn>4</mml:mn>
+                           <mml:mi>x</mml:mi>
+                           <mml:mfenced close=")" open="(" separators="">
+                              <mml:mi>x</mml:mi>
+                              <mml:mo>+</mml:mo>
+                              <mml:mn>3</mml:mn>
+                              <mml:mi>k</mml:mi>
+                           </mml:mfenced>
+                        </mml:mrow>
+                        <mml:mrow>
+                           <mml:mfenced close=")" open="(" separators="">
+                              <mml:mi>x</mml:mi>
+                              <mml:mo>−</mml:mo>
+                              <mml:mn>3</mml:mn>
+                              <mml:mi>k</mml:mi>
+                           </mml:mfenced>
+                           <mml:mfenced close=")" open="(" separators="">
+                              <mml:mi>x</mml:mi>
+                              <mml:mo>+</mml:mo>
+                              <mml:mn>3</mml:mn>
+                              <mml:mi>k</mml:mi>
+                           </mml:mfenced>
+                        </mml:mrow>
+                     </mml:mfrac>
+                     <mml:mo>=</mml:mo>
+                     <mml:mfrac>
+                        <mml:mrow>
+                           <mml:mn>4</mml:mn>
+                           <mml:mi>x</mml:mi>
+                        </mml:mrow>
+                        <mml:mrow>
+                           <mml:mn> </mml:mn>
+                           <mml:mi>x</mml:mi>
+                           <mml:mo>−</mml:mo>
+                           <mml:mn>3</mml:mn>
+                           <mml:mi>k</mml:mi>
+                        </mml:mrow>
+                     </mml:mfrac>
+                     <mml:mtext>​</mml:mtext>
+                  </mml:math>
+               </w:object>
+            </w:r>
+         </w:p>
+         <w:p w14:paraId="152BC494"
+              w14:textId="77777777"
+              w:rsidR="00635573"
+              w:rsidRPr="00576426"
+              w:rsidRDefault="00635573"
+              w:rsidP="00635573">
+            <w:pPr>
+               <w:spacing w:after="0"/>
+               <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman"
+                            w:hAnsi="Times New Roman"
+                            w:cs="Times New Roman"/>
+                  <w:sz w:val="26"/>
+                  <w:szCs w:val="26"/>
+               </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00576426">
+               <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman"
+                            w:hAnsi="Times New Roman"
+                            w:cs="Times New Roman"/>
+                  <w:sz w:val="26"/>
+                  <w:szCs w:val="26"/>
+               </w:rPr>
+               <w:t>Now x=21</w:t>
+            </w:r>
+            <w:r w:rsidRPr="00576426">
+               <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman"
+                            w:hAnsi="Times New Roman"
+                            w:cs="Times New Roman"/>
+                  <w:i/>
+                  <w:iCs/>
+                  <w:sz w:val="26"/>
+                  <w:szCs w:val="26"/>
+               </w:rPr>
+               <w:t>k</w:t>
+            </w:r>
+            <w:r w:rsidRPr="00576426">
+               <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman"
+                            w:hAnsi="Times New Roman"
+                            w:cs="Times New Roman"/>
+                  <w:sz w:val="26"/>
+                  <w:szCs w:val="26"/>
+               </w:rPr>
+               <w:t>​:</w:t>
+            </w:r>
+         </w:p>
+         <w:p w14:paraId="4B21225A"
+              w14:textId="55891B81"
+              w:rsidR="00635573"
+              w:rsidRPr="00576426"
+              w:rsidRDefault="00D10627"
+              w:rsidP="00D10627">
+            <w:pPr>
+               <w:pStyle w:val="MTDisplayEquation"/>
+               <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman"
+                            w:eastAsiaTheme="minorEastAsia"
+                            w:hAnsi="Times New Roman"
+                            w:cs="Times New Roman"/>
+                  <w:iCs/>
+                  <w:sz w:val="26"/>
+                  <w:szCs w:val="26"/>
+               </w:rPr>
+            </w:pPr>
+            <w:bookmarkStart w:id="0" w:name="MTBlankEqn"/>
+            <w:r>
+               <w:tab/>
+            </w:r>
+            <w:r w:rsidRPr="00D10627">
+               <w:rPr>
+                  <w:position w:val="-54"/>
+               </w:rPr>
+               <w:object w:dxaOrig="5020" w:dyaOrig="1200" w14:anchorId="0B92BEE7">
+                  <mml:math xmlns:docx2hub="http://transpect.io/docx2hub"
+                            xmlns:mml="http://www.w3.org/1998/Math/MathML"
+                            class="ole">
+                     <mml:mi>h</mml:mi>
+                     <mml:mfenced close=")" open="(" separators="">
+                        <mml:mfrac>
+                           <mml:mrow>
+                              <mml:mn>21</mml:mn>
+                              <mml:mi>k</mml:mi>
+                           </mml:mrow>
+                           <mml:mn>5</mml:mn>
+                        </mml:mfrac>
+                     </mml:mfenced>
+                     <mml:mo>=</mml:mo>
+                     <mml:mfrac>
+                        <mml:mrow>
+                           <mml:mn>4</mml:mn>
+                           <mml:mo>⋅</mml:mo>
+                           <mml:mfrac>
+                              <mml:mrow>
+                                 <mml:mn>21</mml:mn>
+                                 <mml:mi>k</mml:mi>
+                              </mml:mrow>
+                              <mml:mn>5</mml:mn>
+                           </mml:mfrac>
+                        </mml:mrow>
+                        <mml:mrow>
+                           <mml:mfrac>
+                              <mml:mrow>
+                                 <mml:mn>21</mml:mn>
+                                 <mml:mi>k</mml:mi>
+                              </mml:mrow>
+                              <mml:mn>5</mml:mn>
+                           </mml:mfrac>
+                           <mml:mo>−</mml:mo>
+                           <mml:mn>3</mml:mn>
+                           <mml:mi>k</mml:mi>
+                        </mml:mrow>
+                     </mml:mfrac>
+                     <mml:mo>=</mml:mo>
+                     <mml:mfrac>
+                        <mml:mfrac>
+                           <mml:mrow>
+                              <mml:mn>84</mml:mn>
+                              <mml:mi>k</mml:mi>
+                           </mml:mrow>
+                           <mml:mn>5</mml:mn>
+                        </mml:mfrac>
+                        <mml:mrow>
+                           <mml:mfrac>
+                              <mml:mrow>
+                                 <mml:mn>21</mml:mn>
+                                 <mml:mi>k</mml:mi>
+                              </mml:mrow>
+                              <mml:mn>5</mml:mn>
+                           </mml:mfrac>
+                           <mml:mo>−</mml:mo>
+                           <mml:mfrac>
+                              <mml:mrow>
+                                 <mml:mn>15</mml:mn>
+                                 <mml:mi>k</mml:mi>
+                              </mml:mrow>
+                              <mml:mn>5</mml:mn>
+                           </mml:mfrac>
+                        </mml:mrow>
+                     </mml:mfrac>
+                     <mml:mo>=</mml:mo>
+                     <mml:mfrac>
+                        <mml:mfrac>
+                           <mml:mrow>
+                              <mml:mn>84</mml:mn>
+                              <mml:mi>k</mml:mi>
+                           </mml:mrow>
+                           <mml:mn>5</mml:mn>
+                        </mml:mfrac>
+                        <mml:mfrac>
+                           <mml:mrow>
+                              <mml:mn>6</mml:mn>
+                              <mml:mi>k</mml:mi>
+                           </mml:mrow>
+                           <mml:mn>5</mml:mn>
+                        </mml:mfrac>
+                     </mml:mfrac>
+                     <mml:mo>=</mml:mo>
+                     <mml:mfrac>
+                        <mml:mrow>
+                           <mml:mn>84</mml:mn>
+                           <mml:mi>k</mml:mi>
+                        </mml:mrow>
+                        <mml:mrow>
+                           <mml:mn>6</mml:mn>
+                           <mml:mi>k</mml:mi>
+                        </mml:mrow>
+                     </mml:mfrac>
+                     <mml:mo>=</mml:mo>
+                     <mml:mn>14</mml:mn>
+                  </mml:math>
+               </w:object>
+            </w:r>
+            <w:bookmarkEnd w:id="0"/>
+         </w:p>
+         <w:p w14:paraId="512FC690"
+              w14:textId="77777777"
+              w:rsidR="00635573"
+              w:rsidRPr="00576426"
+              w:rsidRDefault="00635573"
+              w:rsidP="00635573">
+            <w:pPr>
+               <w:spacing w:after="0"/>
+               <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman"
+                            w:eastAsiaTheme="minorEastAsia"
+                            w:hAnsi="Times New Roman"
+                            w:cs="Times New Roman"/>
+                  <w:sz w:val="26"/>
+                  <w:szCs w:val="26"/>
+               </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00576426">
+               <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman"
+                            w:hAnsi="Times New Roman"
+                            w:cs="Times New Roman"/>
+                  <w:b/>
+                  <w:bCs/>
+                  <w:sz w:val="26"/>
+                  <w:szCs w:val="26"/>
+               </w:rPr>
+               <w:t>Correct Answer: </w:t>
+            </w:r>
+            <w:r w:rsidRPr="00576426">
+               <w:rPr>
+                  <w:rFonts w:ascii="Times New Roman"
+                            w:hAnsi="Times New Roman"
+                            w:cs="Times New Roman"/>
+                  <w:sz w:val="26"/>
+                  <w:szCs w:val="26"/>
+               </w:rPr>
+               <w:t>D. 14</w:t>
+            </w:r>
+         </w:p>
+         <w:p w14:paraId="1F39601B"
+              w14:textId="77777777"
+              w:rsidR="00E45FF3"
+              w:rsidRDefault="00E45FF3"/>
+         <w:sectPr w:rsidR="00E45FF3">
+            <w:pgSz w:w="11906" w:h="16838"/>
+            <w:pgMar w:top="1440"
+                     w:right="1440"
+                     w:bottom="1440"
+                     w:left="1440"
+                     w:header="708"
+                     w:footer="708"
+                     w:gutter="0"/>
+            <w:cols w:space="708"/>
+            <w:docGrid w:linePitch="360"/>
+         </w:sectPr>
+      </w:body>
+   </w:document>
+</w:root>

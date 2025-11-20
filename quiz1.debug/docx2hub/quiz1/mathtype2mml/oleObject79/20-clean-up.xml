@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+   <mn xmlns:tr="http://transpect.io">34</mn>
+   <mo xmlns:tr="http://transpect.io">−</mo>
+   <mn xmlns:tr="http://transpect.io">3</mn>
+   <mi xmlns:tr="http://transpect.io">x</mi>
+   <mo xmlns:tr="http://transpect.io">+</mo>
+   <mn xmlns:tr="http://transpect.io">3</mn>
+   <mi xmlns:tr="http://transpect.io">y</mi>
+   <mo xmlns:tr="http://transpect.io">=</mo>
+   <mi xmlns:tr="http://transpect.io">k</mi>
+   <mo xmlns:tr="http://transpect.io">→</mo>
+   <mn xmlns:tr="http://transpect.io"> </mn>
+   <mo xmlns:tr="http://transpect.io">−</mo>
+   <mn xmlns:tr="http://transpect.io">3</mn>
+   <mi xmlns:tr="http://transpect.io">x</mi>
+   <mo xmlns:tr="http://transpect.io">+</mo>
+   <mn xmlns:tr="http://transpect.io">3</mn>
+   <mi xmlns:tr="http://transpect.io">y</mi>
+   <mo xmlns:tr="http://transpect.io">=</mo>
+   <mi xmlns:tr="http://transpect.io">k</mi>
+   <mo xmlns:tr="http://transpect.io">−</mo>
+   <mn xmlns:tr="http://transpect.io">34 </mn>
+   <mo xmlns:tr="http://transpect.io">→</mo>
+   <mn xmlns:tr="http://transpect.io"> 3</mn>
+   <mfenced xmlns:tr="http://transpect.io" close=")" open="(" separators="">
+      <mi>y</mi>
+      <mo>−</mo>
+      <mi>x</mi>
+   </mfenced>
+   <mo xmlns:tr="http://transpect.io">=</mo>
+   <mi xmlns:tr="http://transpect.io">k</mi>
+   <mo xmlns:tr="http://transpect.io">−</mo>
+   <mn xmlns:tr="http://transpect.io">34</mn>
+</math>

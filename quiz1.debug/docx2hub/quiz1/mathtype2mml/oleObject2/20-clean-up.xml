@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+   <mi xmlns:tr="http://transpect.io">S</mi>
+   <mi xmlns:tr="http://transpect.io">l</mi>
+   <mi xmlns:tr="http://transpect.io">a</mi>
+   <mi xmlns:tr="http://transpect.io">n</mi>
+   <mi xmlns:tr="http://transpect.io">t</mi>
+   <mn xmlns:tr="http://transpect.io"> </mn>
+   <mi xmlns:tr="http://transpect.io">h</mi>
+   <mi xmlns:tr="http://transpect.io">e</mi>
+   <mi xmlns:tr="http://transpect.io">i</mi>
+   <mi xmlns:tr="http://transpect.io">g</mi>
+   <mi xmlns:tr="http://transpect.io">h</mi>
+   <mi xmlns:tr="http://transpect.io">t</mi>
+   <mn xmlns:tr="http://transpect.io"> </mn>
+   <mo xmlns:tr="http://transpect.io">=</mo>
+   <mn xmlns:tr="http://transpect.io"> </mn>
+   <msqrt xmlns:tr="http://transpect.io">
+      <msup>
+         <mn>11</mn>
+         <mn>2</mn>
+      </msup>
+      <mo>+</mo>
+      <msup>
+         <mfenced close=")" open="(" separators="">
+            <mn>10</mn>
+            <mo>/</mo>
+            <mn>2</mn>
+         </mfenced>
+         <mn>2</mn>
+      </msup>
+   </msqrt>
+   <mo xmlns:tr="http://transpect.io">=</mo>
+   <msqrt xmlns:tr="http://transpect.io">
+      <mn>121</mn>
+      <mo>+</mo>
+      <mn>25</mn>
+   </msqrt>
+   <mo xmlns:tr="http://transpect.io">=</mo>
+   <msqrt xmlns:tr="http://transpect.io">
+      <mn>146</mn>
+   </msqrt>
+</math>

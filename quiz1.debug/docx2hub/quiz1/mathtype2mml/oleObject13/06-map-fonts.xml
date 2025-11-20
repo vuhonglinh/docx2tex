@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" xmlns:tr="http://transpect.io">
+   <mrow>
+      <mi mathvariant="italic" mathsize="100%">x</mi>
+      <mo mathvariant="normal" mathsize="100%">=</mo>
+      <mi mathvariant="italic" mathsize="100%">h</mi>
+      <mo mathvariant="normal" mathsize="100%">−</mo>
+      <mfrac>
+         <mrow>
+            <mn mathvariant="normal" mathsize="100%">1</mn>
+         </mrow>
+         <mrow>
+            <mn mathvariant="normal" mathsize="100%">2</mn>
+         </mrow>
+      </mfrac>
+      <msqrt>
+         <mrow>
+            <mi mathvariant="italic" mathsize="100%">k</mi>
+         </mrow>
+      </msqrt>
+   </mrow>
+</math>

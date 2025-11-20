@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+   <mi xmlns:tr="http://transpect.io">h</mi>
+   <mfenced xmlns:tr="http://transpect.io" close=")" open="(" separators="">
+      <mi>x</mi>
+   </mfenced>
+   <mo xmlns:tr="http://transpect.io">=</mo>
+   <mfrac xmlns:tr="http://transpect.io">
+      <mrow>
+         <mn>8</mn>
+         <msup>
+            <mi>x</mi>
+            <mn>2</mn>
+         </msup>
+         <mo>−</mo>
+         <mn>4</mn>
+         <mi>x</mi>
+         <mfenced close=")" open="(" separators="">
+            <mi>x</mi>
+            <mo>−</mo>
+            <mn>3</mn>
+            <mi>k</mi>
+         </mfenced>
+      </mrow>
+      <mrow>
+         <mfenced close=")" open="(" separators="">
+            <mi>x</mi>
+            <mo>−</mo>
+            <mn>3</mn>
+            <mi>k</mi>
+         </mfenced>
+         <mfenced close=")" open="(" separators="">
+            <mi>x</mi>
+            <mo>+</mo>
+            <mn>3</mn>
+            <mi>k</mi>
+         </mfenced>
+      </mrow>
+   </mfrac>
+   <mo xmlns:tr="http://transpect.io">=</mo>
+   <mfrac xmlns:tr="http://transpect.io">
+      <mrow>
+         <mn>8</mn>
+         <msup>
+            <mi>x</mi>
+            <mn>2</mn>
+         </msup>
+         <mo>−</mo>
+         <mn>4</mn>
+         <msup>
+            <mi>x</mi>
+            <mn>2</mn>
+         </msup>
+         <mo>+</mo>
+         <mn>12</mn>
+         <mi>k</mi>
+         <mi>x</mi>
+      </mrow>
+      <mrow>
+         <mfenced close=")" open="(" separators="">
+            <mi>x</mi>
+            <mo>−</mo>
+            <mn>3</mn>
+            <mi>k</mi>
+         </mfenced>
+         <mfenced close=")" open="(" separators="">
+            <mi>x</mi>
+            <mo>+</mo>
+            <mn>3</mn>
+            <mi>k</mi>
+         </mfenced>
+      </mrow>
+   </mfrac>
+   <mo xmlns:tr="http://transpect.io">=</mo>
+   <mfrac xmlns:tr="http://transpect.io">
+      <mrow>
+         <mn>4</mn>
+         <msup>
+            <mi>x</mi>
+            <mn>2</mn>
+         </msup>
+         <mo>+</mo>
+         <mn>12</mn>
+         <mi>k</mi>
+         <mi>x</mi>
+      </mrow>
+      <mrow>
+         <mfenced close=")" open="(" separators="">
+            <mi>x</mi>
+            <mo>−</mo>
+            <mn>3</mn>
+            <mi>k</mi>
+         </mfenced>
+         <mfenced close=")" open="(" separators="">
+            <mi>x</mi>
+            <mo>+</mo>
+            <mn>3</mn>
+            <mi>k</mi>
+         </mfenced>
+      </mrow>
+   </mfrac>
+   <mtext xmlns:tr="http://transpect.io">​​</mtext>
+   <mo xmlns:tr="http://transpect.io">=</mo>
+   <mfrac xmlns:tr="http://transpect.io">
+      <mrow>
+         <mn>4</mn>
+         <mi>x</mi>
+         <mfenced close=")" open="(" separators="">
+            <mi>x</mi>
+            <mo>+</mo>
+            <mn>3</mn>
+            <mi>k</mi>
+         </mfenced>
+      </mrow>
+      <mrow>
+         <mfenced close=")" open="(" separators="">
+            <mi>x</mi>
+            <mo>−</mo>
+            <mn>3</mn>
+            <mi>k</mi>
+         </mfenced>
+         <mfenced close=")" open="(" separators="">
+            <mi>x</mi>
+            <mo>+</mo>
+            <mn>3</mn>
+            <mi>k</mi>
+         </mfenced>
+      </mrow>
+   </mfrac>
+   <mo xmlns:tr="http://transpect.io">=</mo>
+   <mfrac xmlns:tr="http://transpect.io">
+      <mrow>
+         <mn>4</mn>
+         <mi>x</mi>
+      </mrow>
+      <mrow>
+         <mn> </mn>
+         <mi>x</mi>
+         <mo>−</mo>
+         <mn>3</mn>
+         <mi>k</mi>
+      </mrow>
+   </mfrac>
+   <mtext xmlns:tr="http://transpect.io">​</mtext>
+</math>

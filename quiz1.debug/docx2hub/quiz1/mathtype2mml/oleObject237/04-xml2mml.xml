@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" xmlns:tr="http://transpect.io">
+   <mrow>
+      <mi mathvariant="italic"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%">t</mi>
+      <mi mathvariant="italic"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%">a</mi>
+      <mi mathvariant="italic"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%">n</mi>
+      <mi mathvariant="italic"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%">z</mi>
+      <mo mathvariant="normal"
+          font-position="003D"
+          fontfamily="Symbol"
+          default-font=""
+          mathsize="100%">=</mo>
+      <mi mathvariant="italic"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%">t</mi>
+      <mi mathvariant="italic"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%">a</mi>
+      <mi mathvariant="italic"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%">n</mi>
+      <mfenced separators="" open="(" close=")">
+         <mrow>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">9</mn>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">0</mn>
+            <mtext mathvariant="normal"
+                   font-position="006F"
+                   fontfamily="MT Extra"
+                   default-font=""
+                   mathsize="100%">∘</mtext>
+            <mo mathvariant="normal"
+                font-position="002D"
+                fontfamily="Symbol"
+                default-font=""
+                mathsize="100%">−</mo>
+            <mi mathvariant="italic"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">w</mi>
+         </mrow>
+      </mfenced>
+      <mo mathvariant="normal"
+          font-position="003D"
+          fontfamily="Symbol"
+          default-font=""
+          mathsize="100%">=</mo>
+      <mi mathvariant="italic"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%">c</mi>
+      <mi mathvariant="italic"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%">o</mi>
+      <mi mathvariant="italic"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%">t</mi>
+      <mi mathvariant="italic"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%">w</mi>
+      <mo mathvariant="normal"
+          font-position="003D"
+          fontfamily="Symbol"
+          default-font=""
+          mathsize="100%">=</mo>
+      <mfrac>
+         <mrow>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">9</mn>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">/</mn>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">4</mn>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">1</mn>
+         </mrow>
+         <mrow>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">4</mn>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">0</mn>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">/</mn>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">4</mn>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">1</mn>
+         </mrow>
+      </mfrac>
+      <mo mathvariant="normal"
+          font-position="003D"
+          fontfamily="Symbol"
+          default-font=""
+          mathsize="100%">=</mo>
+      <mn mathvariant="normal"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%">9</mn>
+      <mn mathvariant="normal"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%">/</mn>
+      <mn mathvariant="normal"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%">4</mn>
+      <mn mathvariant="normal"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%">0</mn>
+   </mrow>
+</math>

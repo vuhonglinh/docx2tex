@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" xmlns:tr="http://transpect.io">
+   <mrow>
+      <mi mathsize="100%" mathvariant="italic">f</mi>
+      <mfenced close=")" open="(" separators="">
+         <mrow>
+            <mn mathsize="100%" mathvariant="normal">1</mn>
+            <mn mathsize="100%" mathvariant="normal">0</mn>
+         </mrow>
+      </mfenced>
+      <mo mathsize="100%" mathvariant="normal">=</mo>
+      <mn mathsize="100%" mathvariant="normal">4</mn>
+      <mfenced close=")" open="(" separators="">
+         <mrow>
+            <mn mathsize="100%" mathvariant="normal">1</mn>
+            <mn mathsize="100%" mathvariant="normal">0</mn>
+         </mrow>
+      </mfenced>
+      <msup>
+         <mrow>
+            <mn mathvariant="normal">2</mn>
+         </mrow>
+      </msup>
+   </mrow>
+</math>

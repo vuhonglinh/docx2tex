@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<c:data xmlns:c="http://www.w3.org/ns/xproc-step"
+        xmlns:css="http://www.w3.org/1996/css"
+        xmlns:dbk="http://docbook.org/ns/docbook"
+        xmlns:docx2tex="http://transpect.io/docx2tex"
+        xmlns:functx="http://www.functx.com"
+        xmlns:html="http://www.w3.org/1999/xhtml"
+        xmlns:mml2tex="http://transpect.io/mml2tex"
+        xmlns:svg="http://www.w3.org/2000/svg"
+        xmlns:tex="http://www-cs-faculty.stanford.edu/~uno/"
+        xmlns:tr="http://transpect.io"
+        xmlns:xlink="http://www.w3.org/1999/xlink"
+        xmlns:xml2tex="http://transpect.io/xml2tex"
+        xmlns:xs="http://www.w3.org/2001/XMLSchema"
+        content-type="text/plain">% docx2tex 1.10 --- ``TeX without any tariffs (local regulations may vary)'' 
+% 
+% docx2tex is Open Source and  
+% you can download it on GitHub: 
+% https://github.com/transpect/docx2tex 
+%  
+\documentclass{scrbook} 
+\usepackage[T1]{fontenc} 
+\usepackage[utf8]{inputenc} 
+\usepackage{hyperref} 
+\usepackage{multirow} 
+\usepackage{tabularx} 
+\usepackage{color} 
+\usepackage{textcomp} 
+\usepackage{tipa}
+\usepackage{amsmath} 
+\usepackage{amssymb} 
+\usepackage{amsfonts} 
+\usepackage{amsxtra} 
+\usepackage{wasysym} 
+\usepackage{isomath} 
+\usepackage{mathtools} 
+\usepackage{txfonts} 
+\usepackage{upgreek} 
+\usepackage{enumerate} 
+\usepackage{tensor} 
+\usepackage{pifont} 
+\usepackage{ulem} 
+\usepackage{xfrac} 
+\usepackage{arydshln} 
+\usepackage[vietnamese]{babel}
+
+\begin{document}
+\TimesNewRoman{51 75 65 73 74 69 6F 6E 20 31 3A 20}\TimesNewRoman{54 68 65 20 66 75 6E 63 74 69 6F 6E 20}$<?mml2tex h?>$\TimesNewRoman{20 69 73 20 64 65 66 69 6E 65 64 20 62 79 3A 20}$<?mml2tex h\left(x\right)~ =~ \frac{8x^{2}}{x^{2}-9k^{2}}~ -~ \frac{4x-\sqrt{2}}{x+3k}\sqrt{2}\sqrt{2}\frac{n!}{r!\left(n-r\right)!}\frac{-b\pm \sqrt{b^{2}-4ac}}{2a}\sqrt{b^{2}-4ac}\lim \limits_{x\rightarrow \infty }\sqrt{a^{2}+b^{2}}4\left]4\right[\infty \left[0,1\right]\mathbf{\mathbb{Z}}\mathrm{\mathbb{k}\mathbb{F}\mathbb{S}\mathfrak{A}\mathfrak{M}}?>$\TimesNewRoman{20 3F}
+
+\TimesNewRoman{43 6F 72 72 65 63 74 20 41 6E 73 77 65 72 3A}\TimesNewRoman{5F 33 32 20 6F 72 20 33 33 5F}
+
+{\centering \TimesNewRoman{45 78 70 6C 61 6E 61 74 69 6F 6E 3A}
+
+\par}\TimesNewRoman{53 6F 3A}
+\begin{equation*}
+<?mml2tex h\left(x\right)=\frac{8x^{2}-4x\left(x-3k\right)}{\left(x-3k\right)\left(x+3k\right)}=\frac{8x^{2}-4x^{2}+12kx}{\left(x-3k\right)\left(x+3k\right)}=\frac{4x^{2}+12kx}{\left(x-3k\right)\left(x+3k\right)}=\frac{4x\left(x+3k\right)}{\left(x-3k\right)\left(x+3k\right)}=\frac{4x}{~ x-3k}?>
+\end{equation*}
+\TimesNewRoman{4E 6F 77 A0 78 3D 32 31}\TimesNewRoman{6B}\TimesNewRoman{200B 3A}
+
+
+\begin{equation*}
+<?mml2tex h\left(\frac{21k}{5}\right)=\frac{4\cdot \frac{21k}{5}}{\frac{21k}{5}-3k}=\frac{\frac{84k}{5}}{\frac{21k}{5}-\frac{15k}{5}}=\frac{\frac{84k}{5}}{\frac{6k}{5}}=\frac{84k}{6k}=14?>
+\end{equation*}
+
+
+\TimesNewRoman{43 6F 72 72 65 63 74 20 41 6E 73 77 65 72 3A A0}\TimesNewRoman{44 2E 20 31 34}
+\end{document}
+</c:data>

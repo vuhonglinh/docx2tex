@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" xmlns:tr="http://transpect.io">
+   <mrow>
+      <mi mathvariant="italic"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%">z</mi>
+      <mtext mathvariant="normal"
+             font-position="006F"
+             fontfamily="MT Extra"
+             default-font=""
+             mathsize="100%">∘</mtext>
+   </mrow>
+</math>

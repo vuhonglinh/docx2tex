@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+   <mi xmlns:tr="http://transpect.io">x</mi>
+   <mo xmlns:tr="http://transpect.io">=</mo>
+   <mi xmlns:tr="http://transpect.io">h</mi>
+   <mo xmlns:tr="http://transpect.io">−</mo>
+   <mfrac xmlns:tr="http://transpect.io">
+      <mn>1</mn>
+      <mn>2</mn>
+   </mfrac>
+   <msqrt xmlns:tr="http://transpect.io">
+      <mi>k</mi>
+   </msqrt>
+</math>

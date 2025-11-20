@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<c:files xmlns:c="http://www.w3.org/ns/xproc-step"
+         xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/">
+   <c:file name="[Content_Types].xml"/>
+   <c:file name="_rels/.rels"/>
+   <c:file name="word/document.xml"/>
+   <c:file name="word/_rels/document.xml.rels"/>
+   <c:file name="word/media/image1.wmf"/>
+   <c:file name="word/embeddings/oleObject1.bin"/>
+   <c:file name="word/media/image2.wmf"/>
+   <c:file name="word/embeddings/oleObject2.bin"/>
+   <c:file name="word/media/image3.wmf"/>
+   <c:file name="word/embeddings/oleObject3.bin"/>
+   <c:file name="word/media/image4.wmf"/>
+   <c:file name="word/embeddings/oleObject4.bin"/>
+   <c:file name="word/theme/theme1.xml"/>
+   <c:file name="word/settings.xml"/>
+   <c:file name="customXml/item1.xml"/>
+   <c:file name="customXml/itemProps1.xml"/>
+   <c:file name="customXml/item2.xml"/>
+   <c:file name="customXml/itemProps2.xml"/>
+   <c:file name="customXml/item3.xml"/>
+   <c:file name="customXml/itemProps3.xml"/>
+   <c:file name="word/styles.xml"/>
+   <c:file name="word/webSettings.xml"/>
+   <c:file name="word/fontTable.xml"/>
+   <c:file name="docProps/core.xml"/>
+   <c:file name="docProps/app.xml"/>
+   <c:file name="docProps/custom.xml"/>
+   <c:file name="customXml/_rels/item1.xml.rels"/>
+   <c:file name="customXml/_rels/item2.xml.rels"/>
+   <c:file name="customXml/_rels/item3.xml.rels"/>
+</c:files>

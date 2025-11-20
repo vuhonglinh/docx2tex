@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" xmlns:tr="http://transpect.io">
+   <mrow>
+      <mi mathvariant="italic"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%">x</mi>
+      <mo mathvariant="normal"
+          font-position="003D"
+          fontfamily="Symbol"
+          default-font=""
+          mathsize="100%">=</mo>
+      <mfrac>
+         <mrow>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">8</mn>
+            <mo mathvariant="normal"
+                font-position="00B1"
+                fontfamily="Symbol"
+                default-font=""
+                mathsize="100%">±</mo>
+            <msqrt>
+               <mrow>
+                  <mn mathvariant="normal"
+                      fontfamily="Times New Roman"
+                      default-font=""
+                      mathsize="100%">6</mn>
+                  <mn mathvariant="normal"
+                      fontfamily="Times New Roman"
+                      default-font=""
+                      mathsize="100%">4</mn>
+                  <mo mathvariant="normal"
+                      font-position="002B"
+                      fontfamily="Symbol"
+                      default-font=""
+                      mathsize="100%">+</mo>
+                  <mn mathvariant="normal"
+                      fontfamily="Times New Roman"
+                      default-font=""
+                      mathsize="100%">2</mn>
+                  <mn mathvariant="normal"
+                      fontfamily="Times New Roman"
+                      default-font=""
+                      mathsize="100%">0</mn>
+                  <mn mathvariant="normal"
+                      fontfamily="Times New Roman"
+                      default-font=""
+                      mathsize="100%">0</mn>
+               </mrow>
+            </msqrt>
+         </mrow>
+         <mrow>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">4</mn>
+         </mrow>
+      </mfrac>
+      <mo mathvariant="normal"
+          font-position="003D"
+          fontfamily="Symbol"
+          default-font=""
+          mathsize="100%">=</mo>
+      <mfrac>
+         <mrow>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">8</mn>
+            <mo mathvariant="normal"
+                font-position="00B1"
+                fontfamily="Symbol"
+                default-font=""
+                mathsize="100%">±</mo>
+            <msqrt>
+               <mrow>
+                  <mn mathvariant="normal"
+                      fontfamily="Times New Roman"
+                      default-font=""
+                      mathsize="100%">2</mn>
+                  <mn mathvariant="normal"
+                      fontfamily="Times New Roman"
+                      default-font=""
+                      mathsize="100%">6</mn>
+                  <mn mathvariant="normal"
+                      fontfamily="Times New Roman"
+                      default-font=""
+                      mathsize="100%">4</mn>
+               </mrow>
+            </msqrt>
+         </mrow>
+         <mrow>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">4</mn>
+         </mrow>
+      </mfrac>
+      <mo mathvariant="normal"
+          font-position="003D"
+          fontfamily="Symbol"
+          default-font=""
+          mathsize="100%">=</mo>
+      <mfrac>
+         <mrow>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">8</mn>
+            <mo mathvariant="normal"
+                font-position="00B1"
+                fontfamily="Symbol"
+                default-font=""
+                mathsize="100%">±</mo>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">2</mn>
+            <msqrt>
+               <mrow>
+                  <mn mathvariant="normal"
+                      fontfamily="Times New Roman"
+                      default-font=""
+                      mathsize="100%">6</mn>
+                  <mn mathvariant="normal"
+                      fontfamily="Times New Roman"
+                      default-font=""
+                      mathsize="100%">6</mn>
+               </mrow>
+            </msqrt>
+         </mrow>
+         <mrow>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">4</mn>
+         </mrow>
+      </mfrac>
+      <mo mathvariant="normal"
+          font-position="003D"
+          fontfamily="Symbol"
+          default-font=""
+          mathsize="100%">=</mo>
+      <mn mathvariant="normal"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%">2</mn>
+      <mo mathvariant="normal"
+          font-position="00B1"
+          fontfamily="Symbol"
+          default-font=""
+          mathsize="100%">±</mo>
+      <mfrac>
+         <mrow>
+            <msqrt>
+               <mrow>
+                  <mn mathvariant="normal"
+                      fontfamily="Times New Roman"
+                      default-font=""
+                      mathsize="100%">6</mn>
+                  <mn mathvariant="normal"
+                      fontfamily="Times New Roman"
+                      default-font=""
+                      mathsize="100%">6</mn>
+               </mrow>
+            </msqrt>
+         </mrow>
+         <mrow>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">2</mn>
+         </mrow>
+      </mfrac>
+   </mrow>
+</math>

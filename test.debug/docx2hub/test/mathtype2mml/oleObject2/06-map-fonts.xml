@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" xmlns:tr="http://transpect.io">
+   <mrow>
+      <mi mathvariant="italic" mathsize="100%">h</mi>
+      <mfenced close=")" open="(" separators="">
+         <mrow>
+            <mi mathvariant="italic" mathsize="100%">x</mi>
+         </mrow>
+      </mfenced>
+      <mn mathvariant="normal" mathsize="100%"> </mn>
+      <mo mathvariant="normal" mathsize="100%">=<!--No font-map available, font-position: 003D--></mo>
+      <mn mathvariant="normal" mathsize="100%"> </mn>
+      <mfrac>
+         <mrow>
+            <mn mathvariant="normal" mathsize="100%">8</mn>
+            <mi mathvariant="italic" mathsize="100%">x</mi>
+            <msup>
+               <mrow>
+                  <mn mathvariant="normal">2</mn>
+               </mrow>
+            </msup>
+         </mrow>
+         <mrow>
+            <mi mathvariant="italic" mathsize="100%">x</mi>
+            <msup>
+               <mrow>
+                  <mn mathvariant="normal">2</mn>
+               </mrow>
+            </msup>
+            <mo mathvariant="normal" mathsize="100%">−<!--No font-map available, font-position: 002D--></mo>
+            <mn mathvariant="normal" mathsize="100%">9</mn>
+            <mi mathvariant="italic" mathsize="100%">k</mi>
+            <msup>
+               <mrow>
+                  <mn mathvariant="normal">2</mn>
+               </mrow>
+            </msup>
+         </mrow>
+      </mfrac>
+      <mn mathvariant="normal" mathsize="100%"> </mn>
+      <mo mathvariant="normal" mathsize="100%">−<!--No font-map available, font-position: 002D--></mo>
+      <mn mathvariant="normal" mathsize="100%"> </mn>
+      <mfrac>
+         <mrow>
+            <mn mathvariant="normal" mathsize="100%">4</mn>
+            <mi mathvariant="italic" mathsize="100%">x</mi>
+            <mo mathvariant="normal" mathsize="100%">−<!--No font-map available, font-position: 002D--></mo>
+            <msqrt>
+               <mrow>
+                  <mn mathvariant="normal" mathsize="100%">2</mn>
+               </mrow>
+            </msqrt>
+         </mrow>
+         <mrow>
+            <mi mathvariant="italic" mathsize="100%">x</mi>
+            <mo mathvariant="normal" mathsize="100%">+<!--No font-map available, font-position: 002B--></mo>
+            <mn mathvariant="normal" mathsize="100%">3</mn>
+            <mi mathvariant="italic" mathsize="100%">k</mi>
+         </mrow>
+      </mfrac>
+      <msqrt>
+         <mrow>
+            <mn mathvariant="normal" mathsize="100%">2</mn>
+         </mrow>
+      </msqrt>
+      <msqrt>
+         <mrow>
+            <mn mathvariant="normal" mathsize="100%">2</mn>
+         </mrow>
+      </msqrt>
+      <mfrac>
+         <mrow>
+            <mi mathvariant="italic" mathsize="100%">n</mi>
+            <mn mathvariant="normal" mathsize="100%">!</mn>
+         </mrow>
+         <mrow>
+            <mi mathvariant="italic" mathsize="100%">r</mi>
+            <mn mathvariant="normal" mathsize="100%">!</mn>
+            <mfenced close=")" open="(" separators="">
+               <mrow>
+                  <mi mathvariant="italic" mathsize="100%">n</mi>
+                  <mo mathvariant="normal" mathsize="100%">−<!--No font-map available, font-position: 002D--></mo>
+                  <mi mathvariant="italic" mathsize="100%">r</mi>
+               </mrow>
+            </mfenced>
+            <mn mathvariant="normal" mathsize="100%">!</mn>
+         </mrow>
+      </mfrac>
+      <mfrac>
+         <mrow>
+            <mo mathvariant="normal" mathsize="100%">−<!--No font-map available, font-position: 002D--></mo>
+            <mi mathvariant="italic" mathsize="100%">b</mi>
+            <mo mathvariant="normal" mathsize="100%">±<!--No font-map available, font-position: 00B1--></mo>
+            <msqrt>
+               <mrow>
+                  <mi mathvariant="italic" mathsize="100%">b</mi>
+                  <msup>
+                     <mrow>
+                        <mn mathvariant="normal">2</mn>
+                     </mrow>
+                  </msup>
+                  <mo mathvariant="normal" mathsize="100%">−<!--No font-map available, font-position: 002D--></mo>
+                  <mn mathvariant="normal" mathsize="100%">4</mn>
+                  <mi mathvariant="italic" mathsize="100%">a</mi>
+                  <mi mathvariant="italic" mathsize="100%">c</mi>
+               </mrow>
+            </msqrt>
+         </mrow>
+         <mrow>
+            <mn mathvariant="normal" mathsize="100%">2</mn>
+            <mi mathvariant="italic" mathsize="100%">a</mi>
+         </mrow>
+      </mfrac>
+      <msqrt>
+         <mrow>
+            <mi mathvariant="italic" mathsize="100%">b</mi>
+            <msup>
+               <mrow>
+                  <mn mathvariant="normal">2</mn>
+               </mrow>
+            </msup>
+            <mo mathvariant="normal" mathsize="100%">−<!--No font-map available, font-position: 002D--></mo>
+            <mn mathvariant="normal" mathsize="100%">4</mn>
+            <mi mathvariant="italic" mathsize="100%">a</mi>
+            <mi mathvariant="italic" mathsize="100%">c</mi>
+         </mrow>
+      </msqrt>
+      <munderover>
+         <mrow>
+            <mn mathvariant="normal" start-function="">l</mn>
+            <mn mathvariant="normal">i</mn>
+            <mn mathvariant="normal">m</mn>
+         </mrow>
+         <mrow>
+            <mi mathvariant="italic">x</mi>
+            <mo mathvariant="normal">→<!--No font-map available, font-position: 00AE--></mo>
+            <mo mathvariant="normal">∞<!--No font-map available, font-position: 00A5--></mo>
+         </mrow>
+         <mrow/>
+      </munderover>
+      <msqrt>
+         <mrow>
+            <mi mathvariant="italic" mathsize="100%">a</mi>
+            <msup>
+               <mrow>
+                  <mn mathvariant="normal">2</mn>
+               </mrow>
+            </msup>
+            <mo mathvariant="normal" mathsize="100%">+<!--No font-map available, font-position: 002B--></mo>
+            <mi mathvariant="italic" mathsize="100%">b</mi>
+            <msup>
+               <mrow>
+                  <mn mathvariant="normal">2</mn>
+               </mrow>
+            </msup>
+         </mrow>
+      </msqrt>
+      <mn mathvariant="normal" mathsize="100%">4</mn>
+      <mfenced close="[" open="]" separators="">
+         <mrow>
+            <mn mathvariant="normal" mathsize="100%">4</mn>
+         </mrow>
+      </mfenced>
+      <mo mathvariant="normal" mathsize="100%">∞<!--No font-map available, font-position: 00A5--></mo>
+      <mfenced close="]" open="[" separators="">
+         <mrow>
+            <mn mathvariant="normal" mathsize="100%">0</mn>
+            <mn mathvariant="normal" mathsize="100%">,</mn>
+            <mn mathvariant="normal" mathsize="100%">1</mn>
+         </mrow>
+      </mfenced>
+      <mi mathsize="100%" mathvariant="bold" fontfamily="Euclid Math Two">ℤ</mi>
+      <mi mathsize="100%" mathvariant="normal" fontfamily="Euclid Math Two">𝕜</mi>
+      <mi mathsize="100%" mathvariant="normal" fontfamily="Euclid Math Two">𝔽</mi>
+      <mi mathsize="100%" mathvariant="normal" fontfamily="Euclid Math Two">𝕊</mi>
+      <mi mathsize="100%" mathvariant="normal" fontfamily="Euclid Fraktur">𝔄</mi>
+      <mi mathsize="100%" mathvariant="normal" fontfamily="Euclid Fraktur">𝔐</mi>
+   </mrow>
+</math>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<collection xmlns:c="http://www.w3.org/ns/xproc-step"
+            xmlns:cx="http://xmlcalabash.com/ns/extensions"
+            xmlns:tr="http://transpect.io"
+            xmlns:xs="http://www.w3.org/2001/XMLSchema"
+            xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/xproc-util/store-debug/xpl/debug/docx2hub/test/08-join-instrText-runs-input.catalog.xml">
+   <doc href="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/xproc-util/store-debug/xpl/debug/docx2hub/test/08-join-instrText-runs-input/document..xml"/>
+   <doc href="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/xproc-util/store-debug/xpl/debug/docx2hub/test/08-join-instrText-runs-input/catalog..xml"/>
+</collection>

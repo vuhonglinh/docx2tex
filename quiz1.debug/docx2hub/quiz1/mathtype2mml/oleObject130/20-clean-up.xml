@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+   <mi xmlns:tr="http://transpect.io">H</mi>
+   <mi xmlns:tr="http://transpect.io">e</mi>
+   <mi xmlns:tr="http://transpect.io">i</mi>
+   <mi xmlns:tr="http://transpect.io">g</mi>
+   <mi xmlns:tr="http://transpect.io">h</mi>
+   <mi xmlns:tr="http://transpect.io">t</mi>
+   <mn xmlns:tr="http://transpect.io"> </mn>
+   <mfenced xmlns:tr="http://transpect.io" close=")" open="(" separators="">
+      <mi>h</mi>
+   </mfenced>
+   <mn xmlns:tr="http://transpect.io"> </mn>
+   <mo xmlns:tr="http://transpect.io">=</mo>
+   <mn xmlns:tr="http://transpect.io"> </mn>
+   <mi xmlns:tr="http://transpect.io">u</mi>
+   <mi xmlns:tr="http://transpect.io">n</mi>
+   <mi xmlns:tr="http://transpect.io">k</mi>
+   <mi xmlns:tr="http://transpect.io">n</mi>
+   <mi xmlns:tr="http://transpect.io">o</mi>
+   <mi xmlns:tr="http://transpect.io">w</mi>
+   <mi xmlns:tr="http://transpect.io">n</mi>
+</math>

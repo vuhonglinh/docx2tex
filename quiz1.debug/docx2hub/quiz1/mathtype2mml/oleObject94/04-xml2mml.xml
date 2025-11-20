@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" xmlns:tr="http://transpect.io">
+   <mrow>
+      <mi mathvariant="italic"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%">f</mi>
+      <mfenced separators="" open="(" close=")">
+         <mrow>
+            <mi mathvariant="italic"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">x</mi>
+         </mrow>
+      </mfenced>
+      <mn mathvariant="normal"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%"> </mn>
+      <mo mathvariant="normal"
+          font-position="003D"
+          fontfamily="Symbol"
+          default-font=""
+          mathsize="100%">=</mo>
+      <mn mathvariant="normal"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%"> </mn>
+      <mfrac>
+         <mrow>
+            <mi mathvariant="italic"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">a</mi>
+            <mi mathvariant="italic"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">x</mi>
+            <mo mathvariant="normal"
+                font-position="002B"
+                fontfamily="Symbol"
+                default-font=""
+                mathsize="100%">+</mo>
+            <mi mathvariant="italic"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">b</mi>
+            <mi mathvariant="italic"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">x</mi>
+         </mrow>
+         <mrow>
+            <mi mathvariant="italic"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">c</mi>
+            <mo mathvariant="normal"
+                font-position="002B"
+                fontfamily="Symbol"
+                default-font=""
+                mathsize="100%">+</mo>
+            <mi mathvariant="italic"
+                fontfamily="Times New Roman"
+                default-font=""
+                mathsize="100%">k</mi>
+         </mrow>
+      </mfrac>
+   </mrow>
+</math>

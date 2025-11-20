@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" xmlns:tr="http://transpect.io">
+   <mrow>
+      <mtext mathvariant="normal" mathsize="100%">a</mtext>
+      <mo mathvariant="normal" mathsize="100%">+</mo>
+      <mtext mathvariant="normal" mathsize="100%">b</mtext>
+      <mo mathvariant="normal" mathsize="100%">≠</mo>
+      <mn mathvariant="normal" mathsize="100%">0</mn>
+   </mrow>
+</math>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" xmlns:tr="http://transpect.io">
+   <mrow>
+      <mi mathsize="100%" mathvariant="italic">T</mi>
+      <mi mathsize="100%" mathvariant="italic">o</mi>
+      <mi mathsize="100%" mathvariant="italic">t</mi>
+      <mi mathsize="100%" mathvariant="italic">a</mi>
+      <mi mathsize="100%" mathvariant="italic">l</mi>
+      <mn mathsize="100%" mathvariant="normal"> </mn>
+      <mi mathsize="100%" mathvariant="italic">s</mi>
+      <mi mathsize="100%" mathvariant="italic">u</mi>
+      <mi mathsize="100%" mathvariant="italic">r</mi>
+      <mi mathsize="100%" mathvariant="italic">f</mi>
+      <mi mathsize="100%" mathvariant="italic">a</mi>
+      <mi mathsize="100%" mathvariant="italic">c</mi>
+      <mi mathsize="100%" mathvariant="italic">e</mi>
+      <mn mathsize="100%" mathvariant="normal"> </mn>
+      <mi mathsize="100%" mathvariant="italic">a</mi>
+      <mi mathsize="100%" mathvariant="italic">r</mi>
+      <mi mathsize="100%" mathvariant="italic">e</mi>
+      <mi mathsize="100%" mathvariant="italic">a</mi>
+      <mn mathsize="100%" mathvariant="normal"> </mn>
+      <mo mathsize="100%" mathvariant="normal">=</mo>
+      <mn mathsize="100%" mathvariant="normal"> 50</mn>
+      <mo mathsize="100%" mathvariant="normal">+</mo>
+      <mn mathsize="100%" mathvariant="normal">10</mn>
+      <msqrt>
+         <mrow>
+            <mn mathsize="100%" mathvariant="normal">127</mn>
+            <mo mathsize="100%" mathvariant="normal">.</mo>
+            <mn mathsize="100%" mathvariant="normal">25</mn>
+         </mrow>
+      </msqrt>
+      <mo mathsize="100%" mathvariant="normal">+</mo>
+      <mn mathsize="100%" mathvariant="normal">5</mn>
+      <msqrt>
+         <mrow>
+            <mn mathsize="100%" mathvariant="normal">146</mn>
+         </mrow>
+      </msqrt>
+   </mrow>
+</math>

@@ -1,0 +1,468 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.le-tex.de/resource/schema/hub/1.2/hub.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.le-tex.de/resource/schema/hub/1.2/hub.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<hub xmlns="http://docbook.org/ns/docbook"
+     xmlns:css="http://www.w3.org/1996/css"
+     xml:lang="vi-VN"
+     version="5.1-variant le-tex_Hub-1.2"
+     css:version="3.0-variant le-tex_Hub-1.2"
+     css:rule-selection-attribute="role"
+     xml:base="file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.hub.xml">
+   <info>
+      <keywordset role="hub">
+         <keyword role="formatting-deviations-only">true</keyword>
+         <keyword role="source-type">docx</keyword>
+         <keyword role="source-dir-uri">file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/</keyword>
+         <keyword role="archive-dir-uri">file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/</keyword>
+         <keyword role="archive-uri">file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx</keyword>
+         <keyword role="archive-uri-local">file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx</keyword>
+         <keyword role="source-basename">test</keyword>
+         <keyword role="source-application">Microsoft Office Word</keyword>
+         <keyword role="mathtype2mml">ole</keyword>
+         <keyword role="marked-identifiers">true</keyword>
+         <keyword role="processed-lists">true</keyword>
+      </keywordset>
+      <keywordset role="docProps">
+         <keyword role="dc:title"/>
+         <keyword role="dc:subject"/>
+         <keyword role="dc:creator">Hoang Tien Son 20227065</keyword>
+         <keyword role="cp:keywords"/>
+         <keyword role="dc:description"/>
+         <keyword role="cp:lastModifiedBy">Lĩnh Vũ Hồng</keyword>
+         <keyword role="cp:revision">58</keyword>
+         <keyword role="dcterms:created">2025-11-13T04:33:00Z</keyword>
+         <keyword role="dcterms:modified">2025-11-19T04:00:00Z</keyword>
+         <keyword role="extendedProps:Template">Normal.dotm</keyword>
+         <keyword role="extendedProps:TotalTime">179</keyword>
+         <keyword role="extendedProps:Pages">1</keyword>
+         <keyword role="extendedProps:Words">34</keyword>
+         <keyword role="extendedProps:Characters">198</keyword>
+         <keyword role="extendedProps:Application">Microsoft Office Word</keyword>
+         <keyword role="extendedProps:DocSecurity">0</keyword>
+         <keyword role="extendedProps:Lines">1</keyword>
+         <keyword role="extendedProps:Paragraphs">1</keyword>
+         <keyword role="extendedProps:ScaleCrop">false</keyword>
+         <keyword role="extendedProps:Company"/>
+         <keyword role="extendedProps:LinksUpToDate">false</keyword>
+         <keyword role="extendedProps:CharactersWithSpaces">231</keyword>
+         <keyword role="extendedProps:SharedDoc">false</keyword>
+         <keyword role="extendedProps:HyperlinksChanged">false</keyword>
+         <keyword role="extendedProps:AppVersion">16.0000</keyword>
+      </keywordset>
+      <keywordset role="custom-meta">
+         <keyword role="ContentTypeId">0x01010058204C4178FE984FA67573495BBC3FF6</keyword>
+         <keyword role="MTWinEqns">true</keyword>
+      </keywordset>
+      <css:rules>
+         <css:rule layout-type="para"
+                   native-name="MTDisplayEquation"
+                   css:font-size="10pt"
+                   css:font-family="Aptos"
+                   css:margin-bottom="0pt"
+                   name="MTDisplayEquation">
+            <tabs>
+               <tab align="center" horizontal-position="226pt"/>
+               <tab align="right" horizontal-position="451pt"/>
+            </tabs>
+         </css:rule>
+      </css:rules>
+   </info>
+   <para css:margin-bottom="0pt"><?latex \TimesNewRoman{51 75 65 73 74 69 6F 6E 20 31 3A 20}?><?latex \TimesNewRoman{54 68 65 20 66 75 6E 63 74 69 6F 6E 20}?>
+      <inlineequation role="mtef" condition="ole">
+         <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+            <mml:mi>h</mml:mi>
+         </mml:math>
+      </inlineequation>
+      <?latex \TimesNewRoman{20 69 73 20 64 65 66 69 6E 65 64 20 62 79 3A 20}?>
+      <inlineequation role="mtef" condition="ole">
+         <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+            <mml:mi>h</mml:mi>
+            <mml:mfenced close=")" open="(" separators="">
+               <mml:mi>x</mml:mi>
+            </mml:mfenced>
+            <mml:mn> </mml:mn>
+            <mml:mo>=</mml:mo>
+            <mml:mn> </mml:mn>
+            <mml:mfrac>
+               <mml:mrow>
+                  <mml:mn>8</mml:mn>
+                  <mml:msup>
+                     <mml:mi>x</mml:mi>
+                     <mml:mn>2</mml:mn>
+                  </mml:msup>
+               </mml:mrow>
+               <mml:mrow>
+                  <mml:msup>
+                     <mml:mi>x</mml:mi>
+                     <mml:mn>2</mml:mn>
+                  </mml:msup>
+                  <mml:mo>−</mml:mo>
+                  <mml:mn>9</mml:mn>
+                  <mml:msup>
+                     <mml:mi>k</mml:mi>
+                     <mml:mn>2</mml:mn>
+                  </mml:msup>
+               </mml:mrow>
+            </mml:mfrac>
+            <mml:mn> </mml:mn>
+            <mml:mo>−</mml:mo>
+            <mml:mn> </mml:mn>
+            <mml:mfrac>
+               <mml:mrow>
+                  <mml:mn>4</mml:mn>
+                  <mml:mi>x</mml:mi>
+                  <mml:mo>−</mml:mo>
+                  <mml:msqrt>
+                     <mml:mn>2</mml:mn>
+                  </mml:msqrt>
+               </mml:mrow>
+               <mml:mrow>
+                  <mml:mi>x</mml:mi>
+                  <mml:mo>+</mml:mo>
+                  <mml:mn>3</mml:mn>
+                  <mml:mi>k</mml:mi>
+               </mml:mrow>
+            </mml:mfrac>
+            <mml:msqrt>
+               <mml:mn>2</mml:mn>
+            </mml:msqrt>
+            <mml:msqrt>
+               <mml:mn>2</mml:mn>
+            </mml:msqrt>
+            <mml:mfrac>
+               <mml:mrow>
+                  <mml:mi>n</mml:mi>
+                  <mml:mo>!</mml:mo>
+               </mml:mrow>
+               <mml:mrow>
+                  <mml:mi>r</mml:mi>
+                  <mml:mo>!</mml:mo>
+                  <mml:mfenced close=")" open="(" separators="">
+                     <mml:mi>n</mml:mi>
+                     <mml:mo>−</mml:mo>
+                     <mml:mi>r</mml:mi>
+                  </mml:mfenced>
+                  <mml:mo>!</mml:mo>
+               </mml:mrow>
+            </mml:mfrac>
+            <mml:mfrac>
+               <mml:mrow>
+                  <mml:mo>−</mml:mo>
+                  <mml:mi>b</mml:mi>
+                  <mml:mo>±</mml:mo>
+                  <mml:msqrt>
+                     <mml:msup>
+                        <mml:mi>b</mml:mi>
+                        <mml:mn>2</mml:mn>
+                     </mml:msup>
+                     <mml:mo>−</mml:mo>
+                     <mml:mn>4</mml:mn>
+                     <mml:mi>a</mml:mi>
+                     <mml:mi>c</mml:mi>
+                  </mml:msqrt>
+               </mml:mrow>
+               <mml:mrow>
+                  <mml:mn>2</mml:mn>
+                  <mml:mi>a</mml:mi>
+               </mml:mrow>
+            </mml:mfrac>
+            <mml:msqrt>
+               <mml:msup>
+                  <mml:mi>b</mml:mi>
+                  <mml:mn>2</mml:mn>
+               </mml:msup>
+               <mml:mo>−</mml:mo>
+               <mml:mn>4</mml:mn>
+               <mml:mi>a</mml:mi>
+               <mml:mi>c</mml:mi>
+            </mml:msqrt>
+            <mml:munder>
+               <mml:mi>lim</mml:mi>
+               <mml:mrow>
+                  <mml:mi>x</mml:mi>
+                  <mml:mo>→</mml:mo>
+                  <mml:mo>∞</mml:mo>
+               </mml:mrow>
+            </mml:munder>
+            <mml:msqrt>
+               <mml:msup>
+                  <mml:mi>a</mml:mi>
+                  <mml:mn>2</mml:mn>
+               </mml:msup>
+               <mml:mo>+</mml:mo>
+               <mml:msup>
+                  <mml:mi>b</mml:mi>
+                  <mml:mn>2</mml:mn>
+               </mml:msup>
+            </mml:msqrt>
+            <mml:mn>4</mml:mn>
+            <mml:mfenced close="[" open="]" separators="">
+               <mml:mn>4</mml:mn>
+            </mml:mfenced>
+            <mml:mo>∞</mml:mo>
+            <mml:mfenced close="]" open="[" separators="">
+               <mml:mn>0,1</mml:mn>
+            </mml:mfenced>
+            <mml:mi fontfamily="Euclid Math Two" mathvariant="bold">ℤ</mml:mi>
+            <mml:mi fontfamily="Euclid Math Two">𝕜𝔽𝕊𝔄𝔐</mml:mi>
+         </mml:math>
+      </inlineequation>
+      <?latex \TimesNewRoman{20 3F}?>
+   </para>
+   <para css:margin-bottom="0pt"><?latex \TimesNewRoman{43 6F 72 72 65 63 74 20 41 6E 73 77 65 72 3A}?><?latex \TimesNewRoman{5F 33 32 20 6F 72 20 33 33 5F}?></para>
+   <para css:margin-bottom="0pt" css:text-align="center"><?latex \TimesNewRoman{45 78 70 6C 61 6E 61 74 69 6F 6E 3A}?></para>
+   <para css:margin-bottom="0pt"><?latex \TimesNewRoman{53 6F 3A}?></para>
+   <equation role="mtef"
+             css:top="16pt"
+             css:position="relative"
+             condition="ole">
+      <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+         <mml:mi>h</mml:mi>
+         <mml:mfenced close=")" open="(" separators="">
+            <mml:mi>x</mml:mi>
+         </mml:mfenced>
+         <mml:mo>=</mml:mo>
+         <mml:mfrac>
+            <mml:mrow>
+               <mml:mn>8</mml:mn>
+               <mml:msup>
+                  <mml:mi>x</mml:mi>
+                  <mml:mn>2</mml:mn>
+               </mml:msup>
+               <mml:mo>−</mml:mo>
+               <mml:mn>4</mml:mn>
+               <mml:mi>x</mml:mi>
+               <mml:mfenced close=")" open="(" separators="">
+                  <mml:mi>x</mml:mi>
+                  <mml:mo>−</mml:mo>
+                  <mml:mn>3</mml:mn>
+                  <mml:mi>k</mml:mi>
+               </mml:mfenced>
+            </mml:mrow>
+            <mml:mrow>
+               <mml:mfenced close=")" open="(" separators="">
+                  <mml:mi>x</mml:mi>
+                  <mml:mo>−</mml:mo>
+                  <mml:mn>3</mml:mn>
+                  <mml:mi>k</mml:mi>
+               </mml:mfenced>
+               <mml:mfenced close=")" open="(" separators="">
+                  <mml:mi>x</mml:mi>
+                  <mml:mo>+</mml:mo>
+                  <mml:mn>3</mml:mn>
+                  <mml:mi>k</mml:mi>
+               </mml:mfenced>
+            </mml:mrow>
+         </mml:mfrac>
+         <mml:mo>=</mml:mo>
+         <mml:mfrac>
+            <mml:mrow>
+               <mml:mn>8</mml:mn>
+               <mml:msup>
+                  <mml:mi>x</mml:mi>
+                  <mml:mn>2</mml:mn>
+               </mml:msup>
+               <mml:mo>−</mml:mo>
+               <mml:mn>4</mml:mn>
+               <mml:msup>
+                  <mml:mi>x</mml:mi>
+                  <mml:mn>2</mml:mn>
+               </mml:msup>
+               <mml:mo>+</mml:mo>
+               <mml:mn>12</mml:mn>
+               <mml:mi>k</mml:mi>
+               <mml:mi>x</mml:mi>
+            </mml:mrow>
+            <mml:mrow>
+               <mml:mfenced close=")" open="(" separators="">
+                  <mml:mi>x</mml:mi>
+                  <mml:mo>−</mml:mo>
+                  <mml:mn>3</mml:mn>
+                  <mml:mi>k</mml:mi>
+               </mml:mfenced>
+               <mml:mfenced close=")" open="(" separators="">
+                  <mml:mi>x</mml:mi>
+                  <mml:mo>+</mml:mo>
+                  <mml:mn>3</mml:mn>
+                  <mml:mi>k</mml:mi>
+               </mml:mfenced>
+            </mml:mrow>
+         </mml:mfrac>
+         <mml:mo>=</mml:mo>
+         <mml:mfrac>
+            <mml:mrow>
+               <mml:mn>4</mml:mn>
+               <mml:msup>
+                  <mml:mi>x</mml:mi>
+                  <mml:mn>2</mml:mn>
+               </mml:msup>
+               <mml:mo>+</mml:mo>
+               <mml:mn>12</mml:mn>
+               <mml:mi>k</mml:mi>
+               <mml:mi>x</mml:mi>
+            </mml:mrow>
+            <mml:mrow>
+               <mml:mfenced close=")" open="(" separators="">
+                  <mml:mi>x</mml:mi>
+                  <mml:mo>−</mml:mo>
+                  <mml:mn>3</mml:mn>
+                  <mml:mi>k</mml:mi>
+               </mml:mfenced>
+               <mml:mfenced close=")" open="(" separators="">
+                  <mml:mi>x</mml:mi>
+                  <mml:mo>+</mml:mo>
+                  <mml:mn>3</mml:mn>
+                  <mml:mi>k</mml:mi>
+               </mml:mfenced>
+            </mml:mrow>
+         </mml:mfrac>
+         <mml:mtext>​​</mml:mtext>
+         <mml:mo>=</mml:mo>
+         <mml:mfrac>
+            <mml:mrow>
+               <mml:mn>4</mml:mn>
+               <mml:mi>x</mml:mi>
+               <mml:mfenced close=")" open="(" separators="">
+                  <mml:mi>x</mml:mi>
+                  <mml:mo>+</mml:mo>
+                  <mml:mn>3</mml:mn>
+                  <mml:mi>k</mml:mi>
+               </mml:mfenced>
+            </mml:mrow>
+            <mml:mrow>
+               <mml:mfenced close=")" open="(" separators="">
+                  <mml:mi>x</mml:mi>
+                  <mml:mo>−</mml:mo>
+                  <mml:mn>3</mml:mn>
+                  <mml:mi>k</mml:mi>
+               </mml:mfenced>
+               <mml:mfenced close=")" open="(" separators="">
+                  <mml:mi>x</mml:mi>
+                  <mml:mo>+</mml:mo>
+                  <mml:mn>3</mml:mn>
+                  <mml:mi>k</mml:mi>
+               </mml:mfenced>
+            </mml:mrow>
+         </mml:mfrac>
+         <mml:mo>=</mml:mo>
+         <mml:mfrac>
+            <mml:mrow>
+               <mml:mn>4</mml:mn>
+               <mml:mi>x</mml:mi>
+            </mml:mrow>
+            <mml:mrow>
+               <mml:mn> </mml:mn>
+               <mml:mi>x</mml:mi>
+               <mml:mo>−</mml:mo>
+               <mml:mn>3</mml:mn>
+               <mml:mi>k</mml:mi>
+            </mml:mrow>
+         </mml:mfrac>
+         <mml:mtext>​</mml:mtext>
+      </mml:math>
+   </equation>
+   <para css:margin-bottom="0pt"><?latex \TimesNewRoman{4E 6F 77 A0 78 3D 32 31}?><?latex \TimesNewRoman{6B}?><?latex \TimesNewRoman{200B 3A}?></para>
+   <para role="MTDisplayEquation">
+      <equation role="mtef"
+                css:top="27pt"
+                css:position="relative"
+                condition="ole">
+         <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+            <mml:mi>h</mml:mi>
+            <mml:mfenced close=")" open="(" separators="">
+               <mml:mfrac>
+                  <mml:mrow>
+                     <mml:mn>21</mml:mn>
+                     <mml:mi>k</mml:mi>
+                  </mml:mrow>
+                  <mml:mn>5</mml:mn>
+               </mml:mfrac>
+            </mml:mfenced>
+            <mml:mo>=</mml:mo>
+            <mml:mfrac>
+               <mml:mrow>
+                  <mml:mn>4</mml:mn>
+                  <mml:mo>⋅</mml:mo>
+                  <mml:mfrac>
+                     <mml:mrow>
+                        <mml:mn>21</mml:mn>
+                        <mml:mi>k</mml:mi>
+                     </mml:mrow>
+                     <mml:mn>5</mml:mn>
+                  </mml:mfrac>
+               </mml:mrow>
+               <mml:mrow>
+                  <mml:mfrac>
+                     <mml:mrow>
+                        <mml:mn>21</mml:mn>
+                        <mml:mi>k</mml:mi>
+                     </mml:mrow>
+                     <mml:mn>5</mml:mn>
+                  </mml:mfrac>
+                  <mml:mo>−</mml:mo>
+                  <mml:mn>3</mml:mn>
+                  <mml:mi>k</mml:mi>
+               </mml:mrow>
+            </mml:mfrac>
+            <mml:mo>=</mml:mo>
+            <mml:mfrac>
+               <mml:mfrac>
+                  <mml:mrow>
+                     <mml:mn>84</mml:mn>
+                     <mml:mi>k</mml:mi>
+                  </mml:mrow>
+                  <mml:mn>5</mml:mn>
+               </mml:mfrac>
+               <mml:mrow>
+                  <mml:mfrac>
+                     <mml:mrow>
+                        <mml:mn>21</mml:mn>
+                        <mml:mi>k</mml:mi>
+                     </mml:mrow>
+                     <mml:mn>5</mml:mn>
+                  </mml:mfrac>
+                  <mml:mo>−</mml:mo>
+                  <mml:mfrac>
+                     <mml:mrow>
+                        <mml:mn>15</mml:mn>
+                        <mml:mi>k</mml:mi>
+                     </mml:mrow>
+                     <mml:mn>5</mml:mn>
+                  </mml:mfrac>
+               </mml:mrow>
+            </mml:mfrac>
+            <mml:mo>=</mml:mo>
+            <mml:mfrac>
+               <mml:mfrac>
+                  <mml:mrow>
+                     <mml:mn>84</mml:mn>
+                     <mml:mi>k</mml:mi>
+                  </mml:mrow>
+                  <mml:mn>5</mml:mn>
+               </mml:mfrac>
+               <mml:mfrac>
+                  <mml:mrow>
+                     <mml:mn>6</mml:mn>
+                     <mml:mi>k</mml:mi>
+                  </mml:mrow>
+                  <mml:mn>5</mml:mn>
+               </mml:mfrac>
+            </mml:mfrac>
+            <mml:mo>=</mml:mo>
+            <mml:mfrac>
+               <mml:mrow>
+                  <mml:mn>84</mml:mn>
+                  <mml:mi>k</mml:mi>
+               </mml:mrow>
+               <mml:mrow>
+                  <mml:mn>6</mml:mn>
+                  <mml:mi>k</mml:mi>
+               </mml:mrow>
+            </mml:mfrac>
+            <mml:mo>=</mml:mo>
+            <mml:mn>14</mml:mn>
+         </mml:math>
+      </equation>
+   </para>
+   <para css:margin-bottom="0pt"><?latex \TimesNewRoman{43 6F 72 72 65 63 74 20 41 6E 73 77 65 72 3A A0}?><?latex \TimesNewRoman{44 2E 20 31 34}?></para>
+</hub>

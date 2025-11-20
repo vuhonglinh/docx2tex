@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" xmlns:tr="http://transpect.io">
+   <mrow>
+      <mi mathsize="100%" mathvariant="italic">S</mi>
+      <mi mathsize="100%" mathvariant="italic">l</mi>
+      <mi mathsize="100%" mathvariant="italic">a</mi>
+      <mi mathsize="100%" mathvariant="italic">n</mi>
+      <mi mathsize="100%" mathvariant="italic">t</mi>
+      <mn mathsize="100%" mathvariant="normal"> </mn>
+      <mi mathsize="100%" mathvariant="italic">h</mi>
+      <mi mathsize="100%" mathvariant="italic">e</mi>
+      <mi mathsize="100%" mathvariant="italic">i</mi>
+      <mi mathsize="100%" mathvariant="italic">g</mi>
+      <mi mathsize="100%" mathvariant="italic">h</mi>
+      <mi mathsize="100%" mathvariant="italic">t</mi>
+      <mn mathsize="100%" mathvariant="normal"> </mn>
+      <mo mathsize="100%" mathvariant="normal">=</mo>
+      <mn mathsize="100%" mathvariant="normal"> </mn>
+      <msqrt>
+         <mrow>
+            <msup>
+               <mn mathsize="100%" mathvariant="normal">11</mn>
+               <mn mathvariant="normal">2</mn>
+            </msup>
+            <mo mathsize="100%" mathvariant="normal">+</mo>
+            <msup>
+               <mfenced close=")" open="(" separators="">
+                  <mrow>
+                     <mn mathsize="100%" mathvariant="normal">10</mn>
+                     <mo mathsize="100%" mathvariant="normal">/</mo>
+                     <mn mathsize="100%" mathvariant="normal">2</mn>
+                  </mrow>
+               </mfenced>
+               <mn mathvariant="normal">2</mn>
+            </msup>
+         </mrow>
+      </msqrt>
+      <mo mathsize="100%" mathvariant="normal">=</mo>
+      <msqrt>
+         <mrow>
+            <mn mathsize="100%" mathvariant="normal">121</mn>
+            <mo mathsize="100%" mathvariant="normal">+</mo>
+            <mn mathsize="100%" mathvariant="normal">25</mn>
+         </mrow>
+      </msqrt>
+      <mo mathsize="100%" mathvariant="normal">=</mo>
+      <msqrt>
+         <mrow>
+            <mn mathsize="100%" mathvariant="normal">146</mn>
+         </mrow>
+      </msqrt>
+   </mrow>
+</math>

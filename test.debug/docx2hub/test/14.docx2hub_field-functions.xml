@@ -1,0 +1,1039 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hub xmlns="http://docbook.org/ns/docbook"
+     xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"
+     xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties"
+     xmlns:css="http://www.w3.org/1996/css"
+     xmlns:ct="http://schemas.openxmlformats.org/package/2006/content-types"
+     xmlns:customProps="http://schemas.openxmlformats.org/officeDocument/2006/custom-properties"
+     xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex"
+     xmlns:cx1="http://schemas.microsoft.com/office/drawing/2015/9/8/chartex"
+     xmlns:docx2hub="http://transpect.io/docx2hub"
+     xmlns:extendedProps="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties"
+     xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math"
+     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+     xmlns:mml="http://www.w3.org/1998/Math/MathML"
+     xmlns:o="urn:schemas-microsoft-com:office:office"
+     xmlns:pkg="http://schemas.microsoft.com/office/2006/xmlPackage"
+     xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+     xmlns:rel="http://schemas.openxmlformats.org/package/2006/relationships"
+     xmlns:tr="http://transpect.io"
+     xmlns:v="urn:schemas-microsoft-com:vml"
+     xmlns:ve="http://schemas.openxmlformats.org/markup-compatibility/2006"
+     xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"
+     xmlns:w10="urn:schemas-microsoft-com:office:word"
+     xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml"
+     xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml"
+     xmlns:w16cid="http://schemas.microsoft.com/office/word/2016/wordml/cid"
+     xmlns:w16se="http://schemas.microsoft.com/office/word/2015/wordml/symex"
+     xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml"
+     xmlns:word200x="http://schemas.microsoft.com/office/word/2003/wordml"
+     xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"
+     xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing"
+     xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas"
+     xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup"
+     xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk"
+     xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape"
+     xmlns:wx="http://schemas.microsoft.com/office/word/2003/auxHint"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:xs="http://www.w3.org/2001/XMLSchema"
+     xml:lang="vi-VN"
+     version="5.1-variant le-tex_Hub-1.2"
+     css:version="3.0-variant le-tex_Hub-1.2"
+     css:rule-selection-attribute="role">
+   <info>
+      <keywordset role="hub">
+         <keyword role="formatting-deviations-only">true</keyword>
+         <keyword role="source-type">docx</keyword>
+         <keyword role="source-dir-uri">file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/</keyword>
+         <keyword role="archive-dir-uri">file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/</keyword>
+         <keyword role="archive-uri">file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx</keyword>
+         <keyword role="archive-uri-local">file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx</keyword>
+         <keyword role="source-basename">test</keyword>
+         <keyword role="source-application">Microsoft Office Word</keyword>
+         <keyword role="mathtype2mml">ole</keyword>
+      </keywordset>
+      <keywordset role="docProps">
+         <keyword role="dc:title"/>
+         <keyword role="dc:subject"/>
+         <keyword role="dc:creator">Hoang Tien Son 20227065</keyword>
+         <keyword role="cp:keywords"/>
+         <keyword role="dc:description"/>
+         <keyword role="cp:lastModifiedBy">Lĩnh Vũ Hồng</keyword>
+         <keyword role="cp:revision">58</keyword>
+         <keyword role="dcterms:created">2025-11-13T04:33:00Z</keyword>
+         <keyword role="dcterms:modified">2025-11-19T04:00:00Z</keyword>
+         <keyword role="extendedProps:Template">Normal.dotm</keyword>
+         <keyword role="extendedProps:TotalTime">179</keyword>
+         <keyword role="extendedProps:Pages">1</keyword>
+         <keyword role="extendedProps:Words">34</keyword>
+         <keyword role="extendedProps:Characters">198</keyword>
+         <keyword role="extendedProps:Application">Microsoft Office Word</keyword>
+         <keyword role="extendedProps:DocSecurity">0</keyword>
+         <keyword role="extendedProps:Lines">1</keyword>
+         <keyword role="extendedProps:Paragraphs">1</keyword>
+         <keyword role="extendedProps:ScaleCrop">false</keyword>
+         <keyword role="extendedProps:Company"/>
+         <keyword role="extendedProps:LinksUpToDate">false</keyword>
+         <keyword role="extendedProps:CharactersWithSpaces">231</keyword>
+         <keyword role="extendedProps:SharedDoc">false</keyword>
+         <keyword role="extendedProps:HyperlinksChanged">false</keyword>
+         <keyword role="extendedProps:AppVersion">16.0000</keyword>
+      </keywordset>
+      <keywordset role="custom-meta">
+         <keyword role="ContentTypeId">0x01010058204C4178FE984FA67573495BBC3FF6</keyword>
+         <keyword role="MTWinEqns">true</keyword>
+      </keywordset>
+      <css:rules>
+         <css:rule layout-type="para"
+                   native-name="MTDisplayEquation"
+                   css:font-size="10pt"
+                   css:font-family="Aptos"
+                   xml:lang="vi-VN"
+                   css:margin-bottom="0pt"
+                   name="MTDisplayEquation">
+            <tabs>
+               <tab align="center" horizontal-position="226pt"/>
+               <tab align="right" horizontal-position="451pt"/>
+            </tabs>
+         </css:rule>
+      </css:rules>
+   </info>
+   <w:docRels>
+      <Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"
+                     xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/word/_rels/document.xml.rels">
+         <Relationship Id="rId3"
+                       Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/customXml"
+                       Target="../customXml/item3.xml"/>
+         <Relationship Id="rId2"
+                       Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/customXml"
+                       Target="../customXml/item2.xml"/>
+         <Relationship Id="rId16"
+                       Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/theme"
+                       Target="theme/theme1.xml"/>
+         <Relationship Id="rId1"
+                       Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/customXml"
+                       Target="../customXml/item1.xml"/>
+         <Relationship Id="rId6"
+                       Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/webSettings"
+                       Target="webSettings.xml"/>
+         <Relationship Id="rId5"
+                       Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/settings"
+                       Target="settings.xml"/>
+         <Relationship Id="rId15"
+                       Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/fontTable"
+                       Target="fontTable.xml"/>
+         <Relationship Id="rId4"
+                       Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles"
+                       Target="styles.xml"/>
+      </Relationships>
+   </w:docRels>
+   <w:fonts xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml"
+            xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex"
+            xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du"
+            xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash"
+            xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock"
+            xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/word/fontTable.xml"
+            mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du">
+      <w:font w:name="Arial">
+         <w:panose1 w:val="020B0604020202020204"/>
+         <w:charset w:val="A3"/>
+         <w:family w:val="swiss"/>
+         <w:pitch w:val="variable"/>
+         <w:sig w:usb0="E0002EFF"
+                w:usb1="C000785B"
+                w:usb2="00000009"
+                w:usb3="00000000"
+                w:csb0="000001FF"
+                w:csb1="00000000"/>
+      </w:font>
+      <w:font w:name="Times New Roman">
+         <w:panose1 w:val="02020603050405020304"/>
+         <w:charset w:val="A3"/>
+         <w:family w:val="roman"/>
+         <w:pitch w:val="variable"/>
+         <w:sig w:usb0="E0002EFF"
+                w:usb1="C000785B"
+                w:usb2="00000009"
+                w:usb3="00000000"
+                w:csb0="000001FF"
+                w:csb1="00000000"/>
+      </w:font>
+   </w:fonts>
+   <w:settings xml:base="file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx.tmp/word/settings.xml"
+               mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du">
+      <w:zoom w:percent="100"/>
+      <w:doNotDisplayPageBoundaries/>
+      <w:proofState w:grammar="clean"/>
+      <w:defaultTabStop w:val="720"/>
+      <w:characterSpacingControl w:val="doNotCompress"/>
+      <w:compat>
+         <w:compatSetting w:name="compatibilityMode"
+                          w:uri="http://schemas.microsoft.com/office/word"
+                          w:val="15"/>
+         <w:compatSetting w:name="overrideTableStyleFontSizeAndJustification"
+                          w:uri="http://schemas.microsoft.com/office/word"
+                          w:val="1"/>
+         <w:compatSetting w:name="enableOpenTypeFeatures"
+                          w:uri="http://schemas.microsoft.com/office/word"
+                          w:val="1"/>
+         <w:compatSetting w:name="doNotFlipMirrorIndents"
+                          w:uri="http://schemas.microsoft.com/office/word"
+                          w:val="1"/>
+         <w:compatSetting w:name="differentiateMultirowTableHeaders"
+                          w:uri="http://schemas.microsoft.com/office/word"
+                          w:val="1"/>
+         <w:compatSetting w:name="useWord2013TrackBottomHyphenation"
+                          w:uri="http://schemas.microsoft.com/office/word"
+                          w:val="0"/>
+      </w:compat>
+      <w:rsids>
+         <w:rsidRoot w:val="00526795"/>
+         <w:rsid w:val="00022A2A"/>
+         <w:rsid w:val="0007726E"/>
+         <w:rsid w:val="000B02E1"/>
+         <w:rsid w:val="000E0261"/>
+         <w:rsid w:val="000E4375"/>
+         <w:rsid w:val="000E5693"/>
+         <w:rsid w:val="00157129"/>
+         <w:rsid w:val="00170E07"/>
+         <w:rsid w:val="001D2E99"/>
+         <w:rsid w:val="001E63D4"/>
+         <w:rsid w:val="002312FF"/>
+         <w:rsid w:val="0024791D"/>
+         <w:rsid w:val="00266FC6"/>
+         <w:rsid w:val="0027428C"/>
+         <w:rsid w:val="002A6CA5"/>
+         <w:rsid w:val="002E3E15"/>
+         <w:rsid w:val="003002B4"/>
+         <w:rsid w:val="00391511"/>
+         <w:rsid w:val="00394840"/>
+         <w:rsid w:val="003B4D84"/>
+         <w:rsid w:val="003D1C7B"/>
+         <w:rsid w:val="003D3D57"/>
+         <w:rsid w:val="00425B98"/>
+         <w:rsid w:val="00426C93"/>
+         <w:rsid w:val="004302AE"/>
+         <w:rsid w:val="0043235F"/>
+         <w:rsid w:val="004418C8"/>
+         <w:rsid w:val="004451A5"/>
+         <w:rsid w:val="00467B68"/>
+         <w:rsid w:val="00472BD1"/>
+         <w:rsid w:val="004B538B"/>
+         <w:rsid w:val="004C6F8A"/>
+         <w:rsid w:val="004D413D"/>
+         <w:rsid w:val="004F34F1"/>
+         <w:rsid w:val="00526795"/>
+         <w:rsid w:val="005526E5"/>
+         <w:rsid w:val="00554745"/>
+         <w:rsid w:val="005B3D9D"/>
+         <w:rsid w:val="005D149D"/>
+         <w:rsid w:val="005E6DBB"/>
+         <w:rsid w:val="005E7FA0"/>
+         <w:rsid w:val="00635573"/>
+         <w:rsid w:val="0063768B"/>
+         <w:rsid w:val="00687C14"/>
+         <w:rsid w:val="00701662"/>
+         <w:rsid w:val="00726A09"/>
+         <w:rsid w:val="007513FB"/>
+         <w:rsid w:val="00765090"/>
+         <w:rsid w:val="007D26F4"/>
+         <w:rsid w:val="00803AC4"/>
+         <w:rsid w:val="00831CEB"/>
+         <w:rsid w:val="00850FED"/>
+         <w:rsid w:val="00917951"/>
+         <w:rsid w:val="00935262"/>
+         <w:rsid w:val="00942165"/>
+         <w:rsid w:val="00956BE2"/>
+         <w:rsid w:val="0096006E"/>
+         <w:rsid w:val="00966D55"/>
+         <w:rsid w:val="009A7510"/>
+         <w:rsid w:val="009D55E3"/>
+         <w:rsid w:val="00A27B8C"/>
+         <w:rsid w:val="00A405B0"/>
+         <w:rsid w:val="00A745CF"/>
+         <w:rsid w:val="00A86B5E"/>
+         <w:rsid w:val="00AA343F"/>
+         <w:rsid w:val="00B218B6"/>
+         <w:rsid w:val="00B220BC"/>
+         <w:rsid w:val="00B35D9E"/>
+         <w:rsid w:val="00B54001"/>
+         <w:rsid w:val="00B85CF5"/>
+         <w:rsid w:val="00B87355"/>
+         <w:rsid w:val="00BA5C4E"/>
+         <w:rsid w:val="00BB0750"/>
+         <w:rsid w:val="00BF2F8E"/>
+         <w:rsid w:val="00BF476C"/>
+         <w:rsid w:val="00C97FC3"/>
+         <w:rsid w:val="00CA594C"/>
+         <w:rsid w:val="00CB1BAF"/>
+         <w:rsid w:val="00CC337C"/>
+         <w:rsid w:val="00D10627"/>
+         <w:rsid w:val="00D34AC6"/>
+         <w:rsid w:val="00D7636D"/>
+         <w:rsid w:val="00D80878"/>
+         <w:rsid w:val="00DC3760"/>
+         <w:rsid w:val="00E11584"/>
+         <w:rsid w:val="00E32A5B"/>
+         <w:rsid w:val="00E4284B"/>
+         <w:rsid w:val="00E45FF3"/>
+         <w:rsid w:val="00E60F60"/>
+         <w:rsid w:val="00EF2350"/>
+         <w:rsid w:val="00F13AEE"/>
+         <w:rsid w:val="00F279E6"/>
+         <w:rsid w:val="00F5384C"/>
+         <w:rsid w:val="00F909E8"/>
+         <w:rsid w:val="00F90EA6"/>
+         <w:rsid w:val="00FB38AA"/>
+         <w:rsid w:val="00FF3512"/>
+      </w:rsids>
+      <m:mathPr>
+         <m:mathFont m:val="Cambria Math"/>
+         <m:brkBin m:val="before"/>
+         <m:brkBinSub m:val="--"/>
+         <m:smallFrac m:val="0"/>
+         <m:dispDef/>
+         <m:lMargin m:val="0"/>
+         <m:rMargin m:val="0"/>
+         <m:defJc m:val="centerGroup"/>
+         <m:wrapIndent m:val="1440"/>
+         <m:intLim m:val="subSup"/>
+         <m:naryLim m:val="undOvr"/>
+      </m:mathPr>
+      <w:themeFontLang w:val="vi-VN"/>
+      <w:clrSchemeMapping w:bg1="light1"
+                          w:t1="dark1"
+                          w:bg2="light2"
+                          w:t2="dark2"
+                          w:accent1="accent1"
+                          w:accent2="accent2"
+                          w:accent3="accent3"
+                          w:accent4="accent4"
+                          w:accent5="accent5"
+                          w:accent6="accent6"
+                          w:hyperlink="hyperlink"
+                          w:followedHyperlink="followedHyperlink"/>
+      <w:shapeDefaults>
+         <o:shapedefaults v:ext="edit" spidmax="1026"/>
+         <o:shapelayout v:ext="edit">
+            <o:idmap v:ext="edit" data="1"/>
+         </o:shapelayout>
+      </w:shapeDefaults>
+      <w:decimalSymbol w:val="."/>
+      <w:listSeparator w:val=","/>
+      <w14:docId w14:val="222D0082"/>
+      <w15:chartTrackingRefBased/>
+      <w15:docId w15:val="{1155C73E-281E-4745-B921-2B0E0BBB0C5F}"/>
+   </w:settings>
+   <w:p xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink"
+        xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d"
+        xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex"
+        xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex"
+        xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex"
+        xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex"
+        xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex"
+        xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex"
+        xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex"
+        xmlns:oel="http://schemas.microsoft.com/office/2019/extlst"
+        xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml"
+        xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex"
+        xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du"
+        xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash"
+        xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock"
+        w14:paraId="03452936"
+        w14:textId="69572658"
+        css:margin-bottom="0pt">
+      <w:r css:font-family="Times New Roman"
+           docx2hub:map-from="Times New Roman"
+           css:font-size="13pt"
+           css:font-weight="bold">
+         <w:t xml:space="preserve">Question 1: </w:t>
+      </w:r>
+      <w:r css:font-family="Times New Roman"
+           docx2hub:map-from="Times New Roman"
+           css:font-size="13pt">
+         <w:t xml:space="preserve">The function </w:t>
+      </w:r>
+      <w:r css:top="3pt" css:position="relative">
+         <w:object w:dxaOrig="200" w:dyaOrig="279" w14:anchorId="29C7F2DC">
+            <v:shapetype id="_x0000_t75"
+                         coordsize="21600,21600"
+                         o:spt="75"
+                         o:preferrelative="t"
+                         path="m@4@5l@4@11@9@11@9@5xe"
+                         filled="f"
+                         stroked="f">
+               <v:stroke joinstyle="miter"/>
+               <v:formulas>
+                  <v:f eqn="if lineDrawn pixelLineWidth 0"/>
+                  <v:f eqn="sum @0 1 0"/>
+                  <v:f eqn="sum 0 0 @1"/>
+                  <v:f eqn="prod @2 1 2"/>
+                  <v:f eqn="prod @3 21600 pixelWidth"/>
+                  <v:f eqn="prod @3 21600 pixelHeight"/>
+                  <v:f eqn="sum @0 0 1"/>
+                  <v:f eqn="prod @6 1 2"/>
+                  <v:f eqn="prod @7 21600 pixelWidth"/>
+                  <v:f eqn="sum @8 21600 0"/>
+                  <v:f eqn="prod @7 21600 pixelHeight"/>
+                  <v:f eqn="sum @10 21600 0"/>
+               </v:formulas>
+               <v:path o:extrusionok="f" gradientshapeok="t" o:connecttype="rect"/>
+               <o:lock v:ext="edit" aspectratio="t"/>
+            </v:shapetype>
+            <mml:math class="ole">
+               <mml:mi>h</mml:mi>
+            </mml:math>
+         </w:object>
+      </w:r>
+      <w:r css:font-family="Times New Roman"
+           docx2hub:map-from="Times New Roman"
+           css:font-size="13pt">
+         <w:t xml:space="preserve"> is defined by: </w:t>
+      </w:r>
+      <w:r css:top="16pt" css:position="relative">
+         <w:object w:dxaOrig="9999" w:dyaOrig="780" w14:anchorId="2573B42D">
+            <mml:math class="ole">
+               <mml:mi>h</mml:mi>
+               <mml:mfenced close=")" open="(" separators="">
+                  <mml:mi>x</mml:mi>
+               </mml:mfenced>
+               <mml:mn> </mml:mn>
+               <mml:mo>=</mml:mo>
+               <mml:mn> </mml:mn>
+               <mml:mfrac>
+                  <mml:mrow>
+                     <mml:mn>8</mml:mn>
+                     <mml:msup>
+                        <mml:mi>x</mml:mi>
+                        <mml:mn>2</mml:mn>
+                     </mml:msup>
+                  </mml:mrow>
+                  <mml:mrow>
+                     <mml:msup>
+                        <mml:mi>x</mml:mi>
+                        <mml:mn>2</mml:mn>
+                     </mml:msup>
+                     <mml:mo>−</mml:mo>
+                     <mml:mn>9</mml:mn>
+                     <mml:msup>
+                        <mml:mi>k</mml:mi>
+                        <mml:mn>2</mml:mn>
+                     </mml:msup>
+                  </mml:mrow>
+               </mml:mfrac>
+               <mml:mn> </mml:mn>
+               <mml:mo>−</mml:mo>
+               <mml:mn> </mml:mn>
+               <mml:mfrac>
+                  <mml:mrow>
+                     <mml:mn>4</mml:mn>
+                     <mml:mi>x</mml:mi>
+                     <mml:mo>−</mml:mo>
+                     <mml:msqrt>
+                        <mml:mn>2</mml:mn>
+                     </mml:msqrt>
+                  </mml:mrow>
+                  <mml:mrow>
+                     <mml:mi>x</mml:mi>
+                     <mml:mo>+</mml:mo>
+                     <mml:mn>3</mml:mn>
+                     <mml:mi>k</mml:mi>
+                  </mml:mrow>
+               </mml:mfrac>
+               <mml:msqrt>
+                  <mml:mn>2</mml:mn>
+               </mml:msqrt>
+               <mml:msqrt>
+                  <mml:mn>2</mml:mn>
+               </mml:msqrt>
+               <mml:mfrac>
+                  <mml:mrow>
+                     <mml:mi>n</mml:mi>
+                     <mml:mo>!</mml:mo>
+                  </mml:mrow>
+                  <mml:mrow>
+                     <mml:mi>r</mml:mi>
+                     <mml:mo>!</mml:mo>
+                     <mml:mfenced close=")" open="(" separators="">
+                        <mml:mi>n</mml:mi>
+                        <mml:mo>−</mml:mo>
+                        <mml:mi>r</mml:mi>
+                     </mml:mfenced>
+                     <mml:mo>!</mml:mo>
+                  </mml:mrow>
+               </mml:mfrac>
+               <mml:mfrac>
+                  <mml:mrow>
+                     <mml:mo>−</mml:mo>
+                     <mml:mi>b</mml:mi>
+                     <mml:mo>±</mml:mo>
+                     <mml:msqrt>
+                        <mml:msup>
+                           <mml:mi>b</mml:mi>
+                           <mml:mn>2</mml:mn>
+                        </mml:msup>
+                        <mml:mo>−</mml:mo>
+                        <mml:mn>4</mml:mn>
+                        <mml:mi>a</mml:mi>
+                        <mml:mi>c</mml:mi>
+                     </mml:msqrt>
+                  </mml:mrow>
+                  <mml:mrow>
+                     <mml:mn>2</mml:mn>
+                     <mml:mi>a</mml:mi>
+                  </mml:mrow>
+               </mml:mfrac>
+               <mml:msqrt>
+                  <mml:msup>
+                     <mml:mi>b</mml:mi>
+                     <mml:mn>2</mml:mn>
+                  </mml:msup>
+                  <mml:mo>−</mml:mo>
+                  <mml:mn>4</mml:mn>
+                  <mml:mi>a</mml:mi>
+                  <mml:mi>c</mml:mi>
+               </mml:msqrt>
+               <mml:munder>
+                  <mml:mi>lim</mml:mi>
+                  <mml:mrow>
+                     <mml:mi>x</mml:mi>
+                     <mml:mo>→</mml:mo>
+                     <mml:mo>∞</mml:mo>
+                  </mml:mrow>
+               </mml:munder>
+               <mml:msqrt>
+                  <mml:msup>
+                     <mml:mi>a</mml:mi>
+                     <mml:mn>2</mml:mn>
+                  </mml:msup>
+                  <mml:mo>+</mml:mo>
+                  <mml:msup>
+                     <mml:mi>b</mml:mi>
+                     <mml:mn>2</mml:mn>
+                  </mml:msup>
+               </mml:msqrt>
+               <mml:mn>4</mml:mn>
+               <mml:mfenced close="[" open="]" separators="">
+                  <mml:mn>4</mml:mn>
+               </mml:mfenced>
+               <mml:mo>∞</mml:mo>
+               <mml:mfenced close="]" open="[" separators="">
+                  <mml:mn>0,1</mml:mn>
+               </mml:mfenced>
+               <mml:mi fontfamily="Euclid Math Two" mathvariant="bold">ℤ</mml:mi>
+               <mml:mi fontfamily="Euclid Math Two">𝕜𝔽𝕊𝔄𝔐</mml:mi>
+            </mml:math>
+         </w:object>
+      </w:r>
+      <w:r xml:lang="en-US"
+           css:font-family="Times New Roman"
+           docx2hub:map-from="Times New Roman"
+           css:font-size="13pt">
+         <w:t xml:space="preserve"> ?</w:t>
+      </w:r>
+   </w:p>
+   <w:p xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink"
+        xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d"
+        xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex"
+        xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex"
+        xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex"
+        xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex"
+        xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex"
+        xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex"
+        xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex"
+        xmlns:oel="http://schemas.microsoft.com/office/2019/extlst"
+        xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml"
+        xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex"
+        xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du"
+        xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash"
+        xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock"
+        w14:paraId="2131BEFA"
+        w14:textId="10AB0933"
+        css:margin-bottom="0pt">
+      <w:r css:font-family="Times New Roman"
+           docx2hub:map-from="Times New Roman"
+           css:font-size="13pt"
+           css:font-weight="bold">
+         <w:t>Correct Answer:</w:t>
+      </w:r>
+      <w:r xml:lang="en-US"
+           css:font-family="Times New Roman"
+           docx2hub:map-from="Times New Roman"
+           css:font-size="13pt">
+         <w:t>_32 or 33_</w:t>
+      </w:r>
+   </w:p>
+   <w:p xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink"
+        xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d"
+        xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex"
+        xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex"
+        xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex"
+        xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex"
+        xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex"
+        xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex"
+        xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex"
+        xmlns:oel="http://schemas.microsoft.com/office/2019/extlst"
+        xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml"
+        xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex"
+        xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du"
+        xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash"
+        xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock"
+        w14:paraId="69FF6307"
+        w14:textId="77777777"
+        css:margin-bottom="0pt"/>
+   <w:p xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink"
+        xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d"
+        xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex"
+        xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex"
+        xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex"
+        xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex"
+        xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex"
+        xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex"
+        xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex"
+        xmlns:oel="http://schemas.microsoft.com/office/2019/extlst"
+        xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml"
+        xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex"
+        xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du"
+        xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash"
+        xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock"
+        w14:paraId="05870001"
+        w14:textId="77777777"
+        css:margin-bottom="0pt"
+        css:text-align="center">
+      <w:r css:font-family="Times New Roman"
+           docx2hub:map-from="Times New Roman"
+           css:font-size="13pt"
+           css:font-weight="bold">
+         <w:t>Explanation:</w:t>
+      </w:r>
+   </w:p>
+   <w:p xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink"
+        xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d"
+        xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex"
+        xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex"
+        xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex"
+        xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex"
+        xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex"
+        xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex"
+        xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex"
+        xmlns:oel="http://schemas.microsoft.com/office/2019/extlst"
+        xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml"
+        xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex"
+        xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du"
+        xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash"
+        xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock"
+        w14:paraId="2717DCEA"
+        w14:textId="77777777"
+        css:margin-bottom="0pt"/>
+   <w:p xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink"
+        xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d"
+        xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex"
+        xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex"
+        xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex"
+        xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex"
+        xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex"
+        xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex"
+        xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex"
+        xmlns:oel="http://schemas.microsoft.com/office/2019/extlst"
+        xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml"
+        xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex"
+        xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du"
+        xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash"
+        xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock"
+        w14:paraId="0195265C"
+        w14:textId="77777777"
+        css:margin-bottom="0pt">
+      <w:r css:font-family="Times New Roman"
+           docx2hub:map-from="Times New Roman"
+           css:font-size="13pt">
+         <w:t>So:</w:t>
+      </w:r>
+   </w:p>
+   <w:p xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink"
+        xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d"
+        xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex"
+        xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex"
+        xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex"
+        xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex"
+        xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex"
+        xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex"
+        xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex"
+        xmlns:oel="http://schemas.microsoft.com/office/2019/extlst"
+        xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml"
+        xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex"
+        xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du"
+        xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash"
+        xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock"
+        w14:paraId="51ED3C36"
+        w14:textId="43BB21F4"
+        role="MTDisplayEquation">
+      <w:r>
+         <w:tab/>
+      </w:r>
+      <w:r css:top="16pt" css:position="relative">
+         <w:object w:dxaOrig="8680" w:dyaOrig="760" w14:anchorId="699B080E">
+            <mml:math class="ole">
+               <mml:mi>h</mml:mi>
+               <mml:mfenced close=")" open="(" separators="">
+                  <mml:mi>x</mml:mi>
+               </mml:mfenced>
+               <mml:mo>=</mml:mo>
+               <mml:mfrac>
+                  <mml:mrow>
+                     <mml:mn>8</mml:mn>
+                     <mml:msup>
+                        <mml:mi>x</mml:mi>
+                        <mml:mn>2</mml:mn>
+                     </mml:msup>
+                     <mml:mo>−</mml:mo>
+                     <mml:mn>4</mml:mn>
+                     <mml:mi>x</mml:mi>
+                     <mml:mfenced close=")" open="(" separators="">
+                        <mml:mi>x</mml:mi>
+                        <mml:mo>−</mml:mo>
+                        <mml:mn>3</mml:mn>
+                        <mml:mi>k</mml:mi>
+                     </mml:mfenced>
+                  </mml:mrow>
+                  <mml:mrow>
+                     <mml:mfenced close=")" open="(" separators="">
+                        <mml:mi>x</mml:mi>
+                        <mml:mo>−</mml:mo>
+                        <mml:mn>3</mml:mn>
+                        <mml:mi>k</mml:mi>
+                     </mml:mfenced>
+                     <mml:mfenced close=")" open="(" separators="">
+                        <mml:mi>x</mml:mi>
+                        <mml:mo>+</mml:mo>
+                        <mml:mn>3</mml:mn>
+                        <mml:mi>k</mml:mi>
+                     </mml:mfenced>
+                  </mml:mrow>
+               </mml:mfrac>
+               <mml:mo>=</mml:mo>
+               <mml:mfrac>
+                  <mml:mrow>
+                     <mml:mn>8</mml:mn>
+                     <mml:msup>
+                        <mml:mi>x</mml:mi>
+                        <mml:mn>2</mml:mn>
+                     </mml:msup>
+                     <mml:mo>−</mml:mo>
+                     <mml:mn>4</mml:mn>
+                     <mml:msup>
+                        <mml:mi>x</mml:mi>
+                        <mml:mn>2</mml:mn>
+                     </mml:msup>
+                     <mml:mo>+</mml:mo>
+                     <mml:mn>12</mml:mn>
+                     <mml:mi>k</mml:mi>
+                     <mml:mi>x</mml:mi>
+                  </mml:mrow>
+                  <mml:mrow>
+                     <mml:mfenced close=")" open="(" separators="">
+                        <mml:mi>x</mml:mi>
+                        <mml:mo>−</mml:mo>
+                        <mml:mn>3</mml:mn>
+                        <mml:mi>k</mml:mi>
+                     </mml:mfenced>
+                     <mml:mfenced close=")" open="(" separators="">
+                        <mml:mi>x</mml:mi>
+                        <mml:mo>+</mml:mo>
+                        <mml:mn>3</mml:mn>
+                        <mml:mi>k</mml:mi>
+                     </mml:mfenced>
+                  </mml:mrow>
+               </mml:mfrac>
+               <mml:mo>=</mml:mo>
+               <mml:mfrac>
+                  <mml:mrow>
+                     <mml:mn>4</mml:mn>
+                     <mml:msup>
+                        <mml:mi>x</mml:mi>
+                        <mml:mn>2</mml:mn>
+                     </mml:msup>
+                     <mml:mo>+</mml:mo>
+                     <mml:mn>12</mml:mn>
+                     <mml:mi>k</mml:mi>
+                     <mml:mi>x</mml:mi>
+                  </mml:mrow>
+                  <mml:mrow>
+                     <mml:mfenced close=")" open="(" separators="">
+                        <mml:mi>x</mml:mi>
+                        <mml:mo>−</mml:mo>
+                        <mml:mn>3</mml:mn>
+                        <mml:mi>k</mml:mi>
+                     </mml:mfenced>
+                     <mml:mfenced close=")" open="(" separators="">
+                        <mml:mi>x</mml:mi>
+                        <mml:mo>+</mml:mo>
+                        <mml:mn>3</mml:mn>
+                        <mml:mi>k</mml:mi>
+                     </mml:mfenced>
+                  </mml:mrow>
+               </mml:mfrac>
+               <mml:mtext>​​</mml:mtext>
+               <mml:mo>=</mml:mo>
+               <mml:mfrac>
+                  <mml:mrow>
+                     <mml:mn>4</mml:mn>
+                     <mml:mi>x</mml:mi>
+                     <mml:mfenced close=")" open="(" separators="">
+                        <mml:mi>x</mml:mi>
+                        <mml:mo>+</mml:mo>
+                        <mml:mn>3</mml:mn>
+                        <mml:mi>k</mml:mi>
+                     </mml:mfenced>
+                  </mml:mrow>
+                  <mml:mrow>
+                     <mml:mfenced close=")" open="(" separators="">
+                        <mml:mi>x</mml:mi>
+                        <mml:mo>−</mml:mo>
+                        <mml:mn>3</mml:mn>
+                        <mml:mi>k</mml:mi>
+                     </mml:mfenced>
+                     <mml:mfenced close=")" open="(" separators="">
+                        <mml:mi>x</mml:mi>
+                        <mml:mo>+</mml:mo>
+                        <mml:mn>3</mml:mn>
+                        <mml:mi>k</mml:mi>
+                     </mml:mfenced>
+                  </mml:mrow>
+               </mml:mfrac>
+               <mml:mo>=</mml:mo>
+               <mml:mfrac>
+                  <mml:mrow>
+                     <mml:mn>4</mml:mn>
+                     <mml:mi>x</mml:mi>
+                  </mml:mrow>
+                  <mml:mrow>
+                     <mml:mn> </mml:mn>
+                     <mml:mi>x</mml:mi>
+                     <mml:mo>−</mml:mo>
+                     <mml:mn>3</mml:mn>
+                     <mml:mi>k</mml:mi>
+                  </mml:mrow>
+               </mml:mfrac>
+               <mml:mtext>​</mml:mtext>
+            </mml:math>
+         </w:object>
+      </w:r>
+   </w:p>
+   <w:p xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink"
+        xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d"
+        xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex"
+        xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex"
+        xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex"
+        xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex"
+        xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex"
+        xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex"
+        xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex"
+        xmlns:oel="http://schemas.microsoft.com/office/2019/extlst"
+        xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml"
+        xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex"
+        xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du"
+        xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash"
+        xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock"
+        w14:paraId="152BC494"
+        w14:textId="77777777"
+        css:margin-bottom="0pt">
+      <w:r css:font-family="Times New Roman"
+           docx2hub:map-from="Times New Roman"
+           css:font-size="13pt">
+         <w:t>Now x=21</w:t>
+      </w:r>
+      <w:r css:font-family="Times New Roman"
+           docx2hub:map-from="Times New Roman"
+           css:font-size="13pt"
+           css:font-style="italic">
+         <w:t>k</w:t>
+      </w:r>
+      <w:r css:font-family="Times New Roman"
+           docx2hub:map-from="Times New Roman"
+           css:font-size="13pt">
+         <w:t>​:</w:t>
+      </w:r>
+   </w:p>
+   <w:p xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink"
+        xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d"
+        xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex"
+        xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex"
+        xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex"
+        xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex"
+        xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex"
+        xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex"
+        xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex"
+        xmlns:oel="http://schemas.microsoft.com/office/2019/extlst"
+        xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml"
+        xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex"
+        xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du"
+        xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash"
+        xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock"
+        w14:paraId="4B21225A"
+        w14:textId="55891B81"
+        role="MTDisplayEquation">
+      <w:bookmarkStart w:id="0" w:name="MTBlankEqn"/>
+      <w:r>
+         <w:tab/>
+      </w:r>
+      <w:r css:top="27pt" css:position="relative">
+         <w:object w:dxaOrig="5020" w:dyaOrig="1200" w14:anchorId="0B92BEE7">
+            <mml:math class="ole">
+               <mml:mi>h</mml:mi>
+               <mml:mfenced close=")" open="(" separators="">
+                  <mml:mfrac>
+                     <mml:mrow>
+                        <mml:mn>21</mml:mn>
+                        <mml:mi>k</mml:mi>
+                     </mml:mrow>
+                     <mml:mn>5</mml:mn>
+                  </mml:mfrac>
+               </mml:mfenced>
+               <mml:mo>=</mml:mo>
+               <mml:mfrac>
+                  <mml:mrow>
+                     <mml:mn>4</mml:mn>
+                     <mml:mo>⋅</mml:mo>
+                     <mml:mfrac>
+                        <mml:mrow>
+                           <mml:mn>21</mml:mn>
+                           <mml:mi>k</mml:mi>
+                        </mml:mrow>
+                        <mml:mn>5</mml:mn>
+                     </mml:mfrac>
+                  </mml:mrow>
+                  <mml:mrow>
+                     <mml:mfrac>
+                        <mml:mrow>
+                           <mml:mn>21</mml:mn>
+                           <mml:mi>k</mml:mi>
+                        </mml:mrow>
+                        <mml:mn>5</mml:mn>
+                     </mml:mfrac>
+                     <mml:mo>−</mml:mo>
+                     <mml:mn>3</mml:mn>
+                     <mml:mi>k</mml:mi>
+                  </mml:mrow>
+               </mml:mfrac>
+               <mml:mo>=</mml:mo>
+               <mml:mfrac>
+                  <mml:mfrac>
+                     <mml:mrow>
+                        <mml:mn>84</mml:mn>
+                        <mml:mi>k</mml:mi>
+                     </mml:mrow>
+                     <mml:mn>5</mml:mn>
+                  </mml:mfrac>
+                  <mml:mrow>
+                     <mml:mfrac>
+                        <mml:mrow>
+                           <mml:mn>21</mml:mn>
+                           <mml:mi>k</mml:mi>
+                        </mml:mrow>
+                        <mml:mn>5</mml:mn>
+                     </mml:mfrac>
+                     <mml:mo>−</mml:mo>
+                     <mml:mfrac>
+                        <mml:mrow>
+                           <mml:mn>15</mml:mn>
+                           <mml:mi>k</mml:mi>
+                        </mml:mrow>
+                        <mml:mn>5</mml:mn>
+                     </mml:mfrac>
+                  </mml:mrow>
+               </mml:mfrac>
+               <mml:mo>=</mml:mo>
+               <mml:mfrac>
+                  <mml:mfrac>
+                     <mml:mrow>
+                        <mml:mn>84</mml:mn>
+                        <mml:mi>k</mml:mi>
+                     </mml:mrow>
+                     <mml:mn>5</mml:mn>
+                  </mml:mfrac>
+                  <mml:mfrac>
+                     <mml:mrow>
+                        <mml:mn>6</mml:mn>
+                        <mml:mi>k</mml:mi>
+                     </mml:mrow>
+                     <mml:mn>5</mml:mn>
+                  </mml:mfrac>
+               </mml:mfrac>
+               <mml:mo>=</mml:mo>
+               <mml:mfrac>
+                  <mml:mrow>
+                     <mml:mn>84</mml:mn>
+                     <mml:mi>k</mml:mi>
+                  </mml:mrow>
+                  <mml:mrow>
+                     <mml:mn>6</mml:mn>
+                     <mml:mi>k</mml:mi>
+                  </mml:mrow>
+               </mml:mfrac>
+               <mml:mo>=</mml:mo>
+               <mml:mn>14</mml:mn>
+            </mml:math>
+         </w:object>
+      </w:r>
+      <w:bookmarkEnd w:id="0"/>
+   </w:p>
+   <w:p xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink"
+        xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d"
+        xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex"
+        xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex"
+        xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex"
+        xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex"
+        xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex"
+        xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex"
+        xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex"
+        xmlns:oel="http://schemas.microsoft.com/office/2019/extlst"
+        xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml"
+        xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex"
+        xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du"
+        xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash"
+        xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock"
+        w14:paraId="512FC690"
+        w14:textId="77777777"
+        css:margin-bottom="0pt">
+      <w:r css:font-family="Times New Roman"
+           docx2hub:map-from="Times New Roman"
+           css:font-size="13pt"
+           css:font-weight="bold">
+         <w:t>Correct Answer: </w:t>
+      </w:r>
+      <w:r css:font-family="Times New Roman"
+           docx2hub:map-from="Times New Roman"
+           css:font-size="13pt">
+         <w:t>D. 14</w:t>
+      </w:r>
+   </w:p>
+   <w:p xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink"
+        xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d"
+        xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex"
+        xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex"
+        xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex"
+        xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex"
+        xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex"
+        xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex"
+        xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex"
+        xmlns:oel="http://schemas.microsoft.com/office/2019/extlst"
+        xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml"
+        xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex"
+        xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du"
+        xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash"
+        xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock"
+        w14:paraId="1F39601B"
+        w14:textId="77777777"/>
+   <w:sectPr>
+      <w:pgSz css:width="595.3pt" css:height="841.9pt"/>
+      <w:pgMar w:top="1440"
+               w:right="1440"
+               w:bottom="1440"
+               w:left="1440"
+               w:header="708"
+               w:footer="708"
+               w:gutter="0"/>
+      <w:cols w:space="708"/>
+      <w:docGrid w:linePitch="360"/>
+   </w:sectPr>
+</hub>

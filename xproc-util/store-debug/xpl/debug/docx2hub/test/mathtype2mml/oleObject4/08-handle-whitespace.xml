@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" xmlns:tr="http://transpect.io">
+   <mrow>
+      <mi mathsize="100%" mathvariant="italic">h</mi>
+      <mfenced close=")" open="(" separators="">
+         <mrow>
+            <mfrac>
+               <mrow>
+                  <mn mathsize="100%" mathvariant="normal">2</mn>
+                  <mn mathsize="100%" mathvariant="normal">1</mn>
+                  <mi mathsize="100%" mathvariant="italic">k</mi>
+               </mrow>
+               <mrow>
+                  <mn mathsize="100%" mathvariant="normal">5</mn>
+               </mrow>
+            </mfrac>
+         </mrow>
+      </mfenced>
+      <mo mathsize="100%" mathvariant="normal">=</mo>
+      <mfrac>
+         <mrow>
+            <mn mathsize="100%" mathvariant="normal">4</mn>
+            <mo mathsize="100%" mathvariant="normal">⋅</mo>
+            <mfrac>
+               <mrow>
+                  <mn mathsize="100%" mathvariant="normal">2</mn>
+                  <mn mathsize="100%" mathvariant="normal">1</mn>
+                  <mi mathsize="100%" mathvariant="italic">k</mi>
+               </mrow>
+               <mrow>
+                  <mn mathsize="100%" mathvariant="normal">5</mn>
+               </mrow>
+            </mfrac>
+         </mrow>
+         <mrow>
+            <mfrac>
+               <mrow>
+                  <mn mathsize="100%" mathvariant="normal">2</mn>
+                  <mn mathsize="100%" mathvariant="normal">1</mn>
+                  <mi mathsize="100%" mathvariant="italic">k</mi>
+               </mrow>
+               <mrow>
+                  <mn mathsize="100%" mathvariant="normal">5</mn>
+               </mrow>
+            </mfrac>
+            <mo mathsize="100%" mathvariant="normal">−</mo>
+            <mn mathsize="100%" mathvariant="normal">3</mn>
+            <mi mathsize="100%" mathvariant="italic">k</mi>
+         </mrow>
+      </mfrac>
+      <mo mathsize="100%" mathvariant="normal">=</mo>
+      <mfrac>
+         <mrow>
+            <mfrac>
+               <mrow>
+                  <mn mathsize="100%" mathvariant="normal">8</mn>
+                  <mn mathsize="100%" mathvariant="normal">4</mn>
+                  <mi mathsize="100%" mathvariant="italic">k</mi>
+               </mrow>
+               <mrow>
+                  <mn mathsize="100%" mathvariant="normal">5</mn>
+               </mrow>
+            </mfrac>
+         </mrow>
+         <mrow>
+            <mfrac>
+               <mrow>
+                  <mn mathsize="100%" mathvariant="normal">2</mn>
+                  <mn mathsize="100%" mathvariant="normal">1</mn>
+                  <mi mathsize="100%" mathvariant="italic">k</mi>
+               </mrow>
+               <mrow>
+                  <mn mathsize="100%" mathvariant="normal">5</mn>
+               </mrow>
+            </mfrac>
+            <mo mathsize="100%" mathvariant="normal">−</mo>
+            <mfrac>
+               <mrow>
+                  <mn mathsize="100%" mathvariant="normal">1</mn>
+                  <mn mathsize="100%" mathvariant="normal">5</mn>
+                  <mi mathsize="100%" mathvariant="italic">k</mi>
+               </mrow>
+               <mrow>
+                  <mn mathsize="100%" mathvariant="normal">5</mn>
+               </mrow>
+            </mfrac>
+         </mrow>
+      </mfrac>
+      <mo mathsize="100%" mathvariant="normal">=</mo>
+      <mfrac>
+         <mrow>
+            <mfrac>
+               <mrow>
+                  <mn mathsize="100%" mathvariant="normal">8</mn>
+                  <mn mathsize="100%" mathvariant="normal">4</mn>
+                  <mi mathsize="100%" mathvariant="italic">k</mi>
+               </mrow>
+               <mrow>
+                  <mn mathsize="100%" mathvariant="normal">5</mn>
+               </mrow>
+            </mfrac>
+         </mrow>
+         <mrow>
+            <mfrac>
+               <mrow>
+                  <mn mathsize="100%" mathvariant="normal">6</mn>
+                  <mi mathsize="100%" mathvariant="italic">k</mi>
+               </mrow>
+               <mrow>
+                  <mn mathsize="100%" mathvariant="normal">5</mn>
+               </mrow>
+            </mfrac>
+         </mrow>
+      </mfrac>
+      <mo mathsize="100%" mathvariant="normal">=</mo>
+      <mfrac>
+         <mrow>
+            <mn mathsize="100%" mathvariant="normal">8</mn>
+            <mn mathsize="100%" mathvariant="normal">4</mn>
+            <mi mathsize="100%" mathvariant="italic">k</mi>
+         </mrow>
+         <mrow>
+            <mn mathsize="100%" mathvariant="normal">6</mn>
+            <mi mathsize="100%" mathvariant="italic">k</mi>
+         </mrow>
+      </mfrac>
+      <mo mathsize="100%" mathvariant="normal">=</mo>
+      <mn mathsize="100%" mathvariant="normal">1</mn>
+      <mn mathsize="100%" mathvariant="normal">4</mn>
+   </mrow>
+</math>

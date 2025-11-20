@@ -1,0 +1,15 @@
+Error on line 1 column 1 of test.docx:
+  SXXP0003   Error reported by XML parser: Content is not allowed in prolog.: Content is not
+  allowed in prolog.
+[main] ERROR com.xmlcalabash.util.DefaultXProcMessageListener - xproc-util/load/xpl/load.xpl:0:load-error:Could not load file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx (file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/xproc-util/load/xpl/load.xpl) dtd-validate=false
+[main] ERROR com.xmlcalabash.util.DefaultXProcMessageListener - xproc-util/load/xpl/load.xpl:0:load-error:Could not load file:///C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/test.docx (file:/C:/Users/vulin/Downloads/docx2tex-1.10-release/docx2tex/xproc-util/load/xpl/load.xpl) dtd-validate=false
+Warning at xsl:function on line 229 column 6 of sym.xsl:
+   The option xsl:function/@saxon:memo-function is ignored because it requires a Saxon-PE license
+Warning at xsl:output on line 88 column 7 of main.xsl:
+  XTSE0090  Unrecognized attribute in Saxon namespace: saxon:suppress-indentation
+[main] ERROR com.xmlcalabash.util.DefaultXProcMessageListener - err:XC0050:XC0050
+[main] ERROR com.xmlcalabash.util.DefaultXProcMessageListener - err:XC0050:XC0050
+[main] ERROR com.xmlcalabash.util.DefaultXProcMessageListener - err:XC0050:XC0050
+[main] ERROR com.xmlcalabash.util.DefaultXProcMessageListener - err:XC0050:XC0050
+[main] ERROR com.xmlcalabash.util.DefaultXProcMessageListener - err:XC0050:XC0050
+[main] ERROR com.xmlcalabash.drivers.Main - It is a dynamic error if the URI scheme is not supported or the step cannot store to the specified location.

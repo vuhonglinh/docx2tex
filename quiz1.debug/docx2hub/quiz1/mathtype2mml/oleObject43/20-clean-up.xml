@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+   <mn xmlns:tr="http://transpect.io">0</mn>
+   <mo xmlns:tr="http://transpect.io">.</mo>
+   <mn xmlns:tr="http://transpect.io">27</mn>
+   <mfenced xmlns:tr="http://transpect.io" close="〉" open="〈" separators="">
+      <mn>1,1</mn>
+      <mo>/</mo>
+      <mn>0</mn>
+      <mo>.</mo>
+      <mn>27</mn>
+   </mfenced>
+   <mn xmlns:tr="http://transpect.io">1</mn>
+</math>

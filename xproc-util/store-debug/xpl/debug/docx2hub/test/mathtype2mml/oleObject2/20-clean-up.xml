@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+   <mi xmlns:tr="http://transpect.io">h</mi>
+   <mfenced xmlns:tr="http://transpect.io" close=")" open="(" separators="">
+      <mi>x</mi>
+   </mfenced>
+   <mn xmlns:tr="http://transpect.io"> </mn>
+   <mo xmlns:tr="http://transpect.io">=</mo>
+   <mn xmlns:tr="http://transpect.io"> </mn>
+   <mfrac xmlns:tr="http://transpect.io">
+      <mrow>
+         <mn>8</mn>
+         <msup>
+            <mi>x</mi>
+            <mn>2</mn>
+         </msup>
+      </mrow>
+      <mrow>
+         <msup>
+            <mi>x</mi>
+            <mn>2</mn>
+         </msup>
+         <mo>−</mo>
+         <mn>9</mn>
+         <msup>
+            <mi>k</mi>
+            <mn>2</mn>
+         </msup>
+      </mrow>
+   </mfrac>
+   <mn xmlns:tr="http://transpect.io"> </mn>
+   <mo xmlns:tr="http://transpect.io">−</mo>
+   <mn xmlns:tr="http://transpect.io"> </mn>
+   <mfrac xmlns:tr="http://transpect.io">
+      <mrow>
+         <mn>4</mn>
+         <mi>x</mi>
+         <mo>−</mo>
+         <msqrt>
+            <mn>2</mn>
+         </msqrt>
+      </mrow>
+      <mrow>
+         <mi>x</mi>
+         <mo>+</mo>
+         <mn>3</mn>
+         <mi>k</mi>
+      </mrow>
+   </mfrac>
+   <msqrt xmlns:tr="http://transpect.io">
+      <mn>2</mn>
+   </msqrt>
+   <msqrt xmlns:tr="http://transpect.io">
+      <mn>2</mn>
+   </msqrt>
+   <mfrac xmlns:tr="http://transpect.io">
+      <mrow>
+         <mi>n</mi>
+         <mo>!</mo>
+      </mrow>
+      <mrow>
+         <mi>r</mi>
+         <mo>!</mo>
+         <mfenced close=")" open="(" separators="">
+            <mi>n</mi>
+            <mo>−</mo>
+            <mi>r</mi>
+         </mfenced>
+         <mo>!</mo>
+      </mrow>
+   </mfrac>
+   <mfrac xmlns:tr="http://transpect.io">
+      <mrow>
+         <mo>−</mo>
+         <mi>b</mi>
+         <mo>±</mo>
+         <msqrt>
+            <msup>
+               <mi>b</mi>
+               <mn>2</mn>
+            </msup>
+            <mo>−</mo>
+            <mn>4</mn>
+            <mi>a</mi>
+            <mi>c</mi>
+         </msqrt>
+      </mrow>
+      <mrow>
+         <mn>2</mn>
+         <mi>a</mi>
+      </mrow>
+   </mfrac>
+   <msqrt xmlns:tr="http://transpect.io">
+      <msup>
+         <mi>b</mi>
+         <mn>2</mn>
+      </msup>
+      <mo>−</mo>
+      <mn>4</mn>
+      <mi>a</mi>
+      <mi>c</mi>
+   </msqrt>
+   <munder>
+      <mi xmlns:tr="http://transpect.io">lim</mi>
+      <mrow xmlns:tr="http://transpect.io">
+         <mi>x</mi>
+         <mo>→</mo>
+         <mo>∞</mo>
+      </mrow>
+   </munder>
+   <msqrt xmlns:tr="http://transpect.io">
+      <msup>
+         <mi>a</mi>
+         <mn>2</mn>
+      </msup>
+      <mo>+</mo>
+      <msup>
+         <mi>b</mi>
+         <mn>2</mn>
+      </msup>
+   </msqrt>
+   <mn xmlns:tr="http://transpect.io">4</mn>
+   <mfenced xmlns:tr="http://transpect.io" close="[" open="]" separators="">
+      <mn>4</mn>
+   </mfenced>
+   <mo xmlns:tr="http://transpect.io">∞</mo>
+   <mfenced xmlns:tr="http://transpect.io" close="]" open="[" separators="">
+      <mn>0,1</mn>
+   </mfenced>
+   <mi xmlns:tr="http://transpect.io"
+       fontfamily="Euclid Math Two"
+       mathvariant="bold">ℤ</mi>
+   <mi xmlns:tr="http://transpect.io" fontfamily="Euclid Math Two">𝕜𝔽𝕊𝔄𝔐</mi>
+</math>

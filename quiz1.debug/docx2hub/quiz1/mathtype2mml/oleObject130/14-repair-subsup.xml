@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" xmlns:tr="http://transpect.io">
+   <mrow>
+      <mi mathsize="100%" mathvariant="italic">H</mi>
+      <mi mathsize="100%" mathvariant="italic">e</mi>
+      <mi mathsize="100%" mathvariant="italic">i</mi>
+      <mi mathsize="100%" mathvariant="italic">g</mi>
+      <mi mathsize="100%" mathvariant="italic">h</mi>
+      <mi mathsize="100%" mathvariant="italic">t</mi>
+      <mn mathsize="100%" mathvariant="normal"> </mn>
+      <mfenced close=")" open="(" separators="">
+         <mrow>
+            <mi mathsize="100%" mathvariant="italic">h</mi>
+         </mrow>
+      </mfenced>
+      <mn mathsize="100%" mathvariant="normal"> </mn>
+      <mo mathsize="100%" mathvariant="normal">=</mo>
+      <mn mathsize="100%" mathvariant="normal"> </mn>
+      <mi mathsize="100%" mathvariant="italic">u</mi>
+      <mi mathsize="100%" mathvariant="italic">n</mi>
+      <mi mathsize="100%" mathvariant="italic">k</mi>
+      <mi mathsize="100%" mathvariant="italic">n</mi>
+      <mi mathsize="100%" mathvariant="italic">o</mi>
+      <mi mathsize="100%" mathvariant="italic">w</mi>
+      <mi mathsize="100%" mathvariant="italic">n</mi>
+   </mrow>
+</math>

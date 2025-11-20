@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" xmlns:tr="http://transpect.io">
+   <mrow>
+      <mi mathsize="100%" mathvariant="italic">A</mi>
+      <mi mathsize="100%" mathvariant="italic">r</mi>
+      <mi mathsize="100%" mathvariant="italic">e</mi>
+      <mi mathsize="100%" mathvariant="italic">a</mi>
+      <mn mathsize="100%" mathvariant="normal"> </mn>
+      <mi mathsize="100%" mathvariant="italic">o</mi>
+      <mi mathsize="100%" mathvariant="italic">f</mi>
+      <mn mathsize="100%" mathvariant="normal"> </mn>
+      <mi mathsize="100%" mathvariant="italic">e</mi>
+      <mi mathsize="100%" mathvariant="italic">a</mi>
+      <mi mathsize="100%" mathvariant="italic">c</mi>
+      <mi mathsize="100%" mathvariant="italic">h</mi>
+      <mn mathsize="100%" mathvariant="normal"> </mn>
+      <mo mathsize="100%" mathvariant="normal">=</mo>
+      <mn mathsize="100%" mathvariant="normal"> </mn>
+      <mfrac>
+         <mrow>
+            <mn mathsize="100%" mathvariant="normal">1</mn>
+         </mrow>
+         <mrow>
+            <mn mathsize="100%" mathvariant="normal">2</mn>
+         </mrow>
+      </mfrac>
+      <mo mathsize="100%" mathvariant="normal">×</mo>
+      <mn mathsize="100%" mathvariant="normal">5</mn>
+      <mo mathsize="100%" mathvariant="normal">×</mo>
+      <msqrt>
+         <mrow>
+            <mn mathsize="100%" mathvariant="normal">1</mn>
+            <mn mathsize="100%" mathvariant="normal">4</mn>
+            <mn mathsize="100%" mathvariant="normal">6</mn>
+         </mrow>
+      </msqrt>
+      <mo mathsize="100%" mathvariant="normal">=</mo>
+      <mn mathsize="100%" mathvariant="normal">2</mn>
+      <mn mathsize="100%" mathvariant="normal">.</mn>
+      <mn mathsize="100%" mathvariant="normal">5</mn>
+      <msqrt>
+         <mrow>
+            <mn mathsize="100%" mathvariant="normal">1</mn>
+            <mn mathsize="100%" mathvariant="normal">4</mn>
+            <mn mathsize="100%" mathvariant="normal">6</mn>
+         </mrow>
+      </msqrt>
+   </mrow>
+</math>

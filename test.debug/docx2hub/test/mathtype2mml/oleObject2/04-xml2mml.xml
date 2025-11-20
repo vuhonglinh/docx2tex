@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" xmlns:tr="http://transpect.io">
+   <mrow>
+      <mi mathvariant="italic"
+          fontfamily="Times New Roman Euclid Math Two"
+          default-font=""
+          mathsize="100%">h</mi>
+      <mfenced separators="" open="(" close=")">
+         <mrow>
+            <mi mathvariant="italic"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">x</mi>
+         </mrow>
+      </mfenced>
+      <mn mathvariant="normal"
+          fontfamily="Times New Roman Euclid Math Two"
+          default-font=""
+          mathsize="100%"> </mn>
+      <mo mathvariant="normal"
+          font-position="003D"
+          fontfamily="Symbol Euclid Fraktur"
+          default-font=""
+          mathsize="100%">=</mo>
+      <mn mathvariant="normal"
+          fontfamily="Times New Roman Euclid Math Two"
+          default-font=""
+          mathsize="100%"> </mn>
+      <mfrac>
+         <mrow>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">8</mn>
+            <mi mathvariant="italic"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">x</mi>
+            <msup>
+               <mrow>
+                  <mn mathvariant="normal"
+                      fontfamily="Times New Roman Euclid Math Two"
+                      default-font="">2</mn>
+               </mrow>
+            </msup>
+         </mrow>
+         <mrow>
+            <mi mathvariant="italic"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">x</mi>
+            <msup>
+               <mrow>
+                  <mn mathvariant="normal"
+                      fontfamily="Times New Roman Euclid Math Two"
+                      default-font="">2</mn>
+               </mrow>
+            </msup>
+            <mo mathvariant="normal"
+                font-position="002D"
+                fontfamily="Symbol Euclid Fraktur"
+                default-font=""
+                mathsize="100%">−</mo>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">9</mn>
+            <mi mathvariant="italic"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">k</mi>
+            <msup>
+               <mrow>
+                  <mn mathvariant="normal"
+                      fontfamily="Times New Roman Euclid Math Two"
+                      default-font="">2</mn>
+               </mrow>
+            </msup>
+         </mrow>
+      </mfrac>
+      <mn mathvariant="normal"
+          fontfamily="Times New Roman Euclid Math Two"
+          default-font=""
+          mathsize="100%"> </mn>
+      <mo mathvariant="normal"
+          font-position="002D"
+          fontfamily="Symbol Euclid Fraktur"
+          default-font=""
+          mathsize="100%">−</mo>
+      <mn mathvariant="normal"
+          fontfamily="Times New Roman Euclid Math Two"
+          default-font=""
+          mathsize="100%"> </mn>
+      <mfrac>
+         <mrow>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">4</mn>
+            <mi mathvariant="italic"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">x</mi>
+            <mo mathvariant="normal"
+                font-position="002D"
+                fontfamily="Symbol Euclid Fraktur"
+                default-font=""
+                mathsize="100%">−</mo>
+            <msqrt>
+               <mrow>
+                  <mn mathvariant="normal"
+                      fontfamily="Times New Roman Euclid Math Two"
+                      default-font=""
+                      mathsize="100%">2</mn>
+               </mrow>
+            </msqrt>
+         </mrow>
+         <mrow>
+            <mi mathvariant="italic"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">x</mi>
+            <mo mathvariant="normal"
+                font-position="002B"
+                fontfamily="Symbol Euclid Fraktur"
+                default-font=""
+                mathsize="100%">+</mo>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">3</mn>
+            <mi mathvariant="italic"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">k</mi>
+         </mrow>
+      </mfrac>
+      <msqrt>
+         <mrow>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">2</mn>
+         </mrow>
+      </msqrt>
+      <msqrt>
+         <mrow>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">2</mn>
+         </mrow>
+      </msqrt>
+      <mfrac>
+         <mrow>
+            <mi mathvariant="italic"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">n</mi>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">!</mn>
+         </mrow>
+         <mrow>
+            <mi mathvariant="italic"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">r</mi>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">!</mn>
+            <mfenced separators="" open="(" close=")">
+               <mrow>
+                  <mi mathvariant="italic"
+                      fontfamily="Times New Roman Euclid Math Two"
+                      default-font=""
+                      mathsize="100%">n</mi>
+                  <mo mathvariant="normal"
+                      font-position="002D"
+                      fontfamily="Symbol Euclid Fraktur"
+                      default-font=""
+                      mathsize="100%">−</mo>
+                  <mi mathvariant="italic"
+                      fontfamily="Times New Roman Euclid Math Two"
+                      default-font=""
+                      mathsize="100%">r</mi>
+               </mrow>
+            </mfenced>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">!</mn>
+         </mrow>
+      </mfrac>
+      <mfrac>
+         <mrow>
+            <mo mathvariant="normal"
+                font-position="002D"
+                fontfamily="Symbol Euclid Fraktur"
+                default-font=""
+                mathsize="100%">−</mo>
+            <mi mathvariant="italic"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">b</mi>
+            <mo mathvariant="normal"
+                font-position="00B1"
+                fontfamily="Symbol Euclid Fraktur"
+                default-font=""
+                mathsize="100%">±</mo>
+            <msqrt>
+               <mrow>
+                  <mi mathvariant="italic"
+                      fontfamily="Times New Roman Euclid Math Two"
+                      default-font=""
+                      mathsize="100%">b</mi>
+                  <msup>
+                     <mrow>
+                        <mn mathvariant="normal"
+                            fontfamily="Times New Roman Euclid Math Two"
+                            default-font="">2</mn>
+                     </mrow>
+                  </msup>
+                  <mo mathvariant="normal"
+                      font-position="002D"
+                      fontfamily="Symbol Euclid Fraktur"
+                      default-font=""
+                      mathsize="100%">−</mo>
+                  <mn mathvariant="normal"
+                      fontfamily="Times New Roman Euclid Math Two"
+                      default-font=""
+                      mathsize="100%">4</mn>
+                  <mi mathvariant="italic"
+                      fontfamily="Times New Roman Euclid Math Two"
+                      default-font=""
+                      mathsize="100%">a</mi>
+                  <mi mathvariant="italic"
+                      fontfamily="Times New Roman Euclid Math Two"
+                      default-font=""
+                      mathsize="100%">c</mi>
+               </mrow>
+            </msqrt>
+         </mrow>
+         <mrow>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">2</mn>
+            <mi mathvariant="italic"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">a</mi>
+         </mrow>
+      </mfrac>
+      <msqrt>
+         <mrow>
+            <mi mathvariant="italic"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">b</mi>
+            <msup>
+               <mrow>
+                  <mn mathvariant="normal"
+                      fontfamily="Times New Roman Euclid Math Two"
+                      default-font="">2</mn>
+               </mrow>
+            </msup>
+            <mo mathvariant="normal"
+                font-position="002D"
+                fontfamily="Symbol Euclid Fraktur"
+                default-font=""
+                mathsize="100%">−</mo>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">4</mn>
+            <mi mathvariant="italic"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">a</mi>
+            <mi mathvariant="italic"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">c</mi>
+         </mrow>
+      </msqrt>
+      <munderover>
+         <mrow>
+            <mn mathvariant="normal"
+                start-function=""
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font="">l</mn>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font="">i</mn>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font="">m</mn>
+         </mrow>
+         <mrow>
+            <mi mathvariant="italic"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font="">x</mi>
+            <mo mathvariant="normal"
+                font-position="00AE"
+                fontfamily="Symbol Euclid Fraktur"
+                default-font="">→</mo>
+            <mo mathvariant="normal"
+                font-position="00A5"
+                fontfamily="Symbol Euclid Fraktur"
+                default-font="">∞</mo>
+         </mrow>
+         <mrow/>
+      </munderover>
+      <msqrt>
+         <mrow>
+            <mi mathvariant="italic"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">a</mi>
+            <msup>
+               <mrow>
+                  <mn mathvariant="normal"
+                      fontfamily="Times New Roman Euclid Math Two"
+                      default-font="">2</mn>
+               </mrow>
+            </msup>
+            <mo mathvariant="normal"
+                font-position="002B"
+                fontfamily="Symbol Euclid Fraktur"
+                default-font=""
+                mathsize="100%">+</mo>
+            <mi mathvariant="italic"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">b</mi>
+            <msup>
+               <mrow>
+                  <mn mathvariant="normal"
+                      fontfamily="Times New Roman Euclid Math Two"
+                      default-font="">2</mn>
+               </mrow>
+            </msup>
+         </mrow>
+      </msqrt>
+      <mn mathvariant="normal"
+          fontfamily="Times New Roman Euclid Math Two"
+          default-font=""
+          mathsize="100%">4</mn>
+      <mfenced separators="" open="]" close="[">
+         <mrow>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">4</mn>
+         </mrow>
+      </mfenced>
+      <mo mathvariant="normal"
+          font-position="00A5"
+          fontfamily="Symbol Euclid Fraktur"
+          default-font=""
+          mathsize="100%">∞</mo>
+      <mfenced separators="" open="[" close="]">
+         <mrow>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">0</mn>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">,</mn>
+            <mn mathvariant="normal"
+                fontfamily="Times New Roman Euclid Math Two"
+                default-font=""
+                mathsize="100%">1</mn>
+         </mrow>
+      </mfenced>
+      <mi font-position="005A"
+          mathsize="100%"
+          mathvariant="bold"
+          fontfamily="Euclid Math Two">ℤ</mi>
+      <mi font-position="006B"
+          mathsize="100%"
+          mathvariant="normal"
+          fontfamily="Euclid Math Two"></mi>
+      <mi font-position="0046"
+          mathsize="100%"
+          mathvariant="normal"
+          fontfamily="Euclid Math Two"></mi>
+      <mi font-position="0053"
+          mathsize="100%"
+          mathvariant="normal"
+          fontfamily="Euclid Math Two"></mi>
+      <mi font-position="0041"
+          mathsize="100%"
+          mathvariant="normal"
+          fontfamily="Euclid Fraktur"></mi>
+      <mi font-position="004D"
+          mathsize="100%"
+          mathvariant="normal"
+          fontfamily="Euclid Fraktur"></mi>
+   </mrow>
+</math>

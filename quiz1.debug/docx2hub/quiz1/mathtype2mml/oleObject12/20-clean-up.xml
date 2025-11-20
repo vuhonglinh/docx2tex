@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+   <mi xmlns:tr="http://transpect.io">x</mi>
+   <mo xmlns:tr="http://transpect.io">=</mo>
+   <mfrac xmlns:tr="http://transpect.io">
+      <mrow>
+         <mn>8</mn>
+         <mo>±</mo>
+         <msqrt>
+            <mn>64</mn>
+            <mo>+</mo>
+            <mn>200</mn>
+         </msqrt>
+      </mrow>
+      <mn>4</mn>
+   </mfrac>
+   <mo xmlns:tr="http://transpect.io">=</mo>
+   <mfrac xmlns:tr="http://transpect.io">
+      <mrow>
+         <mn>8</mn>
+         <mo>±</mo>
+         <msqrt>
+            <mn>264</mn>
+         </msqrt>
+      </mrow>
+      <mn>4</mn>
+   </mfrac>
+   <mo xmlns:tr="http://transpect.io">=</mo>
+   <mfrac xmlns:tr="http://transpect.io">
+      <mrow>
+         <mn>8</mn>
+         <mo>±</mo>
+         <mn>2</mn>
+         <msqrt>
+            <mn>66</mn>
+         </msqrt>
+      </mrow>
+      <mn>4</mn>
+   </mfrac>
+   <mo xmlns:tr="http://transpect.io">=</mo>
+   <mn xmlns:tr="http://transpect.io">2</mn>
+   <mo xmlns:tr="http://transpect.io">±</mo>
+   <mfrac xmlns:tr="http://transpect.io">
+      <msqrt>
+         <mn>66</mn>
+      </msqrt>
+      <mn>2</mn>
+   </mfrac>
+</math>

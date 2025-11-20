@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" xmlns:tr="http://transpect.io">
+   <mrow>
+      <mi mathvariant="italic" mathsize="100%">f</mi>
+      <mfenced close=")" open="(" separators="">
+         <mrow>
+            <mi mathvariant="italic" mathsize="100%">x</mi>
+         </mrow>
+      </mfenced>
+   </mrow>
+</math>

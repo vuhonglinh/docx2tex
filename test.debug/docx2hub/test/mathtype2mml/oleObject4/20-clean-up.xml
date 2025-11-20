@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+   <mi xmlns:tr="http://transpect.io">h</mi>
+   <mfenced xmlns:tr="http://transpect.io" close=")" open="(" separators="">
+      <mfrac>
+         <mrow>
+            <mn>21</mn>
+            <mi>k</mi>
+         </mrow>
+         <mn>5</mn>
+      </mfrac>
+   </mfenced>
+   <mo xmlns:tr="http://transpect.io">=</mo>
+   <mfrac xmlns:tr="http://transpect.io">
+      <mrow>
+         <mn>4</mn>
+         <mo>⋅</mo>
+         <mfrac>
+            <mrow>
+               <mn>21</mn>
+               <mi>k</mi>
+            </mrow>
+            <mn>5</mn>
+         </mfrac>
+      </mrow>
+      <mrow>
+         <mfrac>
+            <mrow>
+               <mn>21</mn>
+               <mi>k</mi>
+            </mrow>
+            <mn>5</mn>
+         </mfrac>
+         <mo>−</mo>
+         <mn>3</mn>
+         <mi>k</mi>
+      </mrow>
+   </mfrac>
+   <mo xmlns:tr="http://transpect.io">=</mo>
+   <mfrac xmlns:tr="http://transpect.io">
+      <mfrac>
+         <mrow>
+            <mn>84</mn>
+            <mi>k</mi>
+         </mrow>
+         <mn>5</mn>
+      </mfrac>
+      <mrow>
+         <mfrac>
+            <mrow>
+               <mn>21</mn>
+               <mi>k</mi>
+            </mrow>
+            <mn>5</mn>
+         </mfrac>
+         <mo>−</mo>
+         <mfrac>
+            <mrow>
+               <mn>15</mn>
+               <mi>k</mi>
+            </mrow>
+            <mn>5</mn>
+         </mfrac>
+      </mrow>
+   </mfrac>
+   <mo xmlns:tr="http://transpect.io">=</mo>
+   <mfrac xmlns:tr="http://transpect.io">
+      <mfrac>
+         <mrow>
+            <mn>84</mn>
+            <mi>k</mi>
+         </mrow>
+         <mn>5</mn>
+      </mfrac>
+      <mfrac>
+         <mrow>
+            <mn>6</mn>
+            <mi>k</mi>
+         </mrow>
+         <mn>5</mn>
+      </mfrac>
+   </mfrac>
+   <mo xmlns:tr="http://transpect.io">=</mo>
+   <mfrac xmlns:tr="http://transpect.io">
+      <mrow>
+         <mn>84</mn>
+         <mi>k</mi>
+      </mrow>
+      <mrow>
+         <mn>6</mn>
+         <mi>k</mi>
+      </mrow>
+   </mfrac>
+   <mo xmlns:tr="http://transpect.io">=</mo>
+   <mn xmlns:tr="http://transpect.io">14</mn>
+</math>

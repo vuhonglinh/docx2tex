@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+   <mo xmlns:tr="http://transpect.io">∠</mo>
+   <mi xmlns:tr="http://transpect.io">B</mi>
+   <mi xmlns:tr="http://transpect.io">A</mi>
+   <mi xmlns:tr="http://transpect.io">D</mi>
+   <mo xmlns:tr="http://transpect.io">=</mo>
+   <mn xmlns:tr="http://transpect.io">90</mn>
+   <mtext xmlns:tr="http://transpect.io">∘</mtext>
+</math>

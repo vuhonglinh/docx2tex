@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" xmlns:tr="http://transpect.io">
+   <mrow>
+      <mi mathvariant="italic" mathsize="100%">B</mi>
+      <mi mathvariant="italic" mathsize="100%">a</mi>
+      <mi mathvariant="italic" mathsize="100%">s</mi>
+      <mi mathvariant="italic" mathsize="100%">e</mi>
+      <mn mathvariant="normal" mathsize="100%"> </mn>
+      <mfenced close=")" open="(" separators="">
+         <mrow>
+            <mi mathvariant="italic" mathsize="100%">b</mi>
+            <mn mathvariant="normal" mathsize="100%">,</mn>
+            <mn mathvariant="normal" mathsize="100%"> </mn>
+            <mi mathvariant="italic" mathsize="100%">w</mi>
+            <mi mathvariant="italic" mathsize="100%">h</mi>
+            <mi mathvariant="italic" mathsize="100%">i</mi>
+            <mi mathvariant="italic" mathsize="100%">c</mi>
+            <mi mathvariant="italic" mathsize="100%">h</mi>
+            <mn mathvariant="normal" mathsize="100%"> </mn>
+            <mi mathvariant="italic" mathsize="100%">i</mi>
+            <mi mathvariant="italic" mathsize="100%">s</mi>
+            <mn mathvariant="normal" mathsize="100%"> </mn>
+            <mi mathvariant="italic" mathsize="100%">A</mi>
+            <mi mathvariant="italic" mathsize="100%">C</mi>
+         </mrow>
+      </mfenced>
+      <mn mathvariant="normal" mathsize="100%"> </mn>
+      <mo mathvariant="normal" mathsize="100%">=</mo>
+      <mn mathvariant="normal" mathsize="100%"> </mn>
+      <mn mathvariant="normal" mathsize="100%">1</mn>
+      <mn mathvariant="normal" mathsize="100%">0</mn>
+   </mrow>
+</math>

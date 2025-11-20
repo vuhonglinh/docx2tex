@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+   <mn xmlns:tr="http://transpect.io">10</mn>
+   <msqrt xmlns:tr="http://transpect.io">
+      <mn>127</mn>
+      <mo>.</mo>
+      <mn>25</mn>
+   </msqrt>
+   <mtext xmlns:tr="http://transpect.io">​</mtext>
+</math>

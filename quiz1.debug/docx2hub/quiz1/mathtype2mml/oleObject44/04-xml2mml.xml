@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" xmlns:tr="http://transpect.io">
+   <mrow>
+      <mi mathvariant="italic"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%">b</mi>
+      <mo mathvariant="normal"
+          font-position="003E"
+          fontfamily="Symbol"
+          default-font=""
+          mathsize="100%">&gt;</mo>
+      <mi mathvariant="italic"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%">a</mi>
+      <mo mathvariant="normal"
+          font-position="003E"
+          fontfamily="Symbol"
+          default-font=""
+          mathsize="100%">&gt;</mo>
+      <mn mathvariant="normal"
+          fontfamily="Times New Roman"
+          default-font=""
+          mathsize="100%">1</mn>
+   </mrow>
+</math>
